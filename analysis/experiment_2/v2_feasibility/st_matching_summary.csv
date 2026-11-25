@@ -1,0 +1,4 @@
+tier,STs_with_both_classes,NHP_in_shared_STs,HP_in_shared_STs,NHP_with_unknown_ST,pairs_within_ST,pairs_within_ST_one_per_project
+T0_all,24,48,240,8,47,33
+T2_checkm_compl>=99_contam<=2,18,36,172,6,35,25
+T4_contigs<=10,18,36,170,5,35,25

@@ -1,0 +1,692 @@
+label,genome_id,genome_name,assembly_accession,isolation_source,collection_date,isolation_country,in_current_100,project,platform_raw,platform_tech,assembler,mlst_st,contigs_n,chromosomes_n,checkm_compl,checkm_contam,T0_all,T1_has_assembly_accession,T2_checkm_compl>=99_contam<=2,T3_single_chromosome,T4_contigs<=10
+HP,1038927.31,Escherichia coli O104:H4 strain FDAARGOS_348,GCA_002209105.2,stool,2009,USA,False,PRJNA231221,PacBio,PacBio,smrt,ST678,3,1,100.0,1.5,True,True,True,True,True
+HP,1038927.40,Escherichia coli O104:H4 strain FDAARGOS_349,GCA_002983645.1,stool,2001,Germany,False,PRJNA231221,PacBio; Illumina,Illumina+PacBio,smrt,ST678,5,1,100.0,0.0,True,True,True,True,True
+HP,1038927.45,Escherichia coli O104:H4 strain FWSEC0009,GCA_005014075.1,clinical: human (homo sapiens),2011,Germany,True,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST678,4,1,99.93,0.14,True,True,True,True,True
+HP,1078021.3,Escherichia coli O113:H21 strain FWSEC0010,GCA_005014055.1,clinical: human (homo sapiens),1991,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST223,4,1,99.93,0.15,True,True,True,True,True
+HP,1078032.3,Escherichia coli O45:H2 strain FWSEC0003,GCA_005037845.2,clinical: human (homo sapiens),2005,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,unknown,3,1,99.93,0.58,True,True,True,True,True
+HP,1200752.3,Escherichia coli NCCP15648,GCA_003433275.1,stool,2001,South Korea,False,PRJNA168631,HiSeq2000,Illumina,clc genomics workbench,ST678,4,1,100.0,0.0,True,True,True,True,True
+HP,1446600.3,Escherichia coli O15:H18 ST69,GCA_024662075.1,cerebrospinal fluid,2020-09-28,Italy,False,PRJNA867133,Illumina iSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST69,2,1,100.0,0.1,True,True,True,True,True
+HP,155864.210,Escherichia coli O157:H7 str. EDL933,GCA_003028715.1,urine,2016-12-06,Pakistan,False,PRJNA389368,Illumina MiSeq,Illumina,spades,ST453,1,1,96.8,1.5,True,True,False,False,False
+HP,155864.360,Escherichia coli O157:H7 str. EDL933,,missing,,,False,PRJNA639799,Illumina MiSeq; Oxford Nanopore GridION,Illumina+ONT,unicycler,ST11,3,1,100.0,0.0,True,False,False,False,False
+HP,2048778.3,Escherichia coli O178:H19 strain 2012C-4431,GCA_002741595.1,stool,2012-10-18,,False,PRJNA218110,PacBio,PacBio,hgap,unknown,4,1,100.0,0.0,True,True,True,True,True
+HP,2072463.10,Escherichia coli O78 strain 3,GCA_020217445.1,sputum,2016-05-05,China,False,PRJNA765063,Illumina HiSeq 4000 platform,Illumina,soapdenovo,ST57,2,1,99.97,0.04,True,True,True,True,True
+HP,2126982.6,Escherichia coli O18:H1 strain CFSAN067215,GCA_004771135.1,missing,2000,USA,False,PRJNA230969,PacBio,PacBio,hgap,ST73,4,1,99.97,0.06,True,True,True,True,True
+HP,244319.350,Escherichia coli O26:H11 strain FWSEC0001,GCA_005037725.2,clinical: human (homo sapiens),2002,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST21,4,1,99.97,0.38,True,True,True,True,True
+HP,2592065.4,Escherichia coli O1:H42 strain CLSC36,GCA_006777045.1,urine from healthy adult with cystitis,2005-09-26,Canada,False,PRJNA551561,PacBio,PacBio,hgap,ST648,2,1,99.97,0.36,True,True,True,True,True
+HP,2697517.3,Escherichia coli O84:H7 strain Trh52,GCA_016803935.1,feces,2002,Norway,False,PRJNA593384,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST28,2,1,99.97,0.04,True,True,True,True,True
+HP,2810409.4,Escherichia coli H20 strain MIN6,GCA_017570685.1,wound,2017-09-06,Poland,False,PRJNA700422,Illumina MiSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler hybrid assembly,ST533,9,1,99.93,0.17,True,True,True,True,True
+HP,2848143.3,Escherichia coli O85:H1 strain 03-3638,GCA_018986775.1,missing,2003,Canada,False,PRJNA735700,Illumina MiSeq/NextSeq and Oxford,Illumina,unicycler (normal mode) using pe illumina,ST706,4,1,99.97,0.38,True,True,True,True,True
+HP,2969654.4,Escherichia coli O7:H15 strain ST70,GCA_024599975.1,blood,2020-09-30,Italy,False,PRJNA864658,Illumina iSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST70,2,1,99.56,1.41,True,True,True,True,True
+NHP,316435.29,Escherichia coli Nissle 1917,GCA_003546975.1,feces; stool,1917,Germany,True,PRJNA397210,PacBio,PacBio,hgap,ST73,3,1,100.0,0.4,True,True,True,True,True
+NHP,316435.58,Escherichia coli Nissle 1917,GCA_019967895.1,stool,2020,Germany,False,PRJNA722272,Illumina NextSeq,Illumina,spades,ST73,3,1,99.67,0.12,True,True,True,True,True
+HP,364106.45,Escherichia coli UTI89,GCA_014930875.1,urine,2018-09-20,India,False,PRJNA666979,Illumina MiSeq,Illumina,breseq,ST95,1,1,99.97,0.12,True,True,True,True,True
+HP,373045.6,Escherichia coli O111:NM strain FWSEC0005,GCA_005037805.2,clinical: human (homo sapiens),2000,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST16,1,1,99.06,0.08,True,True,True,True,True
+HP,376725.3,Escherichia coli O103:H2 strain FWSEC0007,GCA_005037795.2,clinical: human (homo sapiens),2004,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST17,2,1,99.93,0.28,True,True,True,True,True
+HP,386585.154,Escherichia coli O157:H7 str. Sakai,GCA_000008865.2,human intestinal microflora,1996,Japan,False,PRJNA226,unknown,unknown,unknown,ST11,3,1,100.0,0.0,True,True,True,True,True
+HP,498388.3,Escherichia coli C strain C,GCA_002079225.1,,2016-04-01,USA,False,PRJNA380607,PacBio,PacBio,hgap assembly,ST1721,1,1,100.0,0.4,True,True,True,True,True
+HP,562.102131,Escherichia coli Ec-050-T5-ESBL,GCA_022759745.1,stool,2018,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST167,10,1,100.0,0.0,True,True,True,True,True
+HP,562.102132,Escherichia coli Ec-050-T5-MAC,GCA_022759725.1,stool,2018,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST167,10,1,100.0,0.0,True,True,True,True,True
+HP,562.102133,Escherichia coli Ec-050-T20-MAC,GCA_022759765.1,stool,2018,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST167,10,1,100.0,0.0,True,True,True,True,True
+HP,562.102134,Escherichia coli Ec-050-T20-ESBL,GCA_022759785.1,stool,2018,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST167,10,1,100.0,0.0,True,True,True,True,True
+HP,562.102135,Escherichia coli Ec-042-T5-MAC,GCA_022759825.1,stool,2019,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST410,6,1,100.0,0.0,True,True,True,True,True
+HP,562.102136,Escherichia coli Ec-050-T0,GCA_022759805.1,stool,2018,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST167,10,1,100.0,0.0,True,True,True,True,True
+HP,562.102137,Escherichia coli Ec-042-T5-ESBL,GCA_022759845.1,stool,2019,Switzerland,True,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST410,6,1,100.0,0.0,True,True,True,True,True
+HP,562.102138,Escherichia coli Ec-042-T20-ESBL,GCA_022759885.1,stool,2019,Switzerland,True,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST410,6,1,100.0,0.0,True,True,True,True,True
+HP,562.102139,Escherichia coli Ec-042-T20-MAC,GCA_022759865.1,stool,2019,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST410,6,1,99.9,0.0,True,True,True,True,True
+HP,562.102140,Escherichia coli Ec-042-T0,GCA_022759905.1,stool,2019,Switzerland,False,PRJNA769291,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST410,6,1,100.0,0.0,True,True,True,True,True
+HP,562.102351,Escherichia coli EC6868,GCA_022918835.1,vaginal secretion,2021-12,China,False,PRJNA822684,Illumina HiSeq; PacBio,Illumina+PacBio,hgap,ST69,3,1,100.0,0.0,True,True,True,True,True
+HP,562.102352,Escherichia coli w264,GCA_022919055.1,vaginal secretion,2021-12,China,False,PRJNA822691,Illumina HiSeq; PacBio,Illumina+PacBio,hgap,unknown,2,1,100.0,0.0,True,True,True,True,True
+HP,562.102792,Escherichia coli EC9682,GCA_022982975.1,vaginal secretion,2021-10,China,False,PRJNA824219,Illumina HiSeq; PacBio,Illumina+PacBio,hgap,ST95,3,1,100.0,0.0,True,True,True,True,True
+HP,562.102816,Escherichia coli 779,GCA_023024425.1,urine,2016-11-03,China,False,PRJNA776738,Oxford Nanopore GridION; Illumina HiSeq,Illumina+ONT,unicycler,ST2480,9,1,100.0,0.0,True,True,True,True,True
+HP,562.103951,Escherichia coli EC6563,GCA_023100765.1,urine,2020-11-25,China,False,PRJNA827647,Oxford Nanopore,ONT,unicycler,ST3941,4,1,100.0,0.1,True,True,True,True,True
+HP,562.104048,Escherichia coli EC6622,GCA_023238365.1,urine,2021,China,False,PRJNA832063,Illumina HiSeq; PacBio,Illumina+PacBio,hgap,ST58,3,1,100.0,0.0,True,True,True,True,True
+HP,562.104233,Escherichia coli UPEC-245U/190328,GCA_023376095.1,bladder epithelial biopsy from 30-year-old female patient with recurrent urinary tract infection,2019-03-28,Mexico,False,PRJNA610084,Illumina HiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST295,7,1,100.0,0.0,True,True,True,True,True
+HP,562.107118,Escherichia coli EC20017429,GCA_023921205.1,missing,2017-04-29,Canada,False,PRJNA698617,Nanopore Technology,ONT,unicycler,ST17,6,1,100.0,0.0,True,True,True,True,True
+HP,562.108529,Escherichia coli C31,GCA_024579775.1,urine,,Singapore,False,PRJNA863061,Illumina NovaSeq; Oxford Nanopore,Illumina+ONT,spades,ST131,4,1,100.0,0.0,True,True,True,True,True
+HP,562.108537,Escherichia coli WY517-2,GCA_024584845.1,child,1984-01-01,Nigeria,False,PRJNA320137,Illumina MiSeq 2 x 250 bp,Illumina,geneious,unknown,3,1,100.0,0.0,True,True,True,True,True
+HP,562.108540,Escherichia coli 0-4,GCA_024584885.1,adult,1979-01-01,Brazil,False,PRJNA320137,Illumina MiSeq 2 x 250 bp,Illumina,geneious,unknown,2,1,100.0,0.0,True,True,True,True,True
+HP,562.108541,Escherichia coli E21845/O/A,GCA_024585005.1,adult,1984-01-01,Thailand,False,PRJNA320137,Illumina MiSeq 2 x 250 bp,Illumina,geneious,ST1308,2,1,100.0,0.0,True,True,True,True,True
+HP,562.108542,Escherichia coli D217-5,GCA_024584925.1,child,1985-01-01,Thailand,False,PRJNA320137,Illumina MiSeq 2 x 250 bp,Illumina,geneious,unknown,2,1,100.0,0.0,True,True,True,True,True
+HP,562.108543,Escherichia coli 442/2,GCA_024584945.1,adult,1979-01-01,Brazil,False,PRJNA320137,Illumina MiSeq 2 x 250 bp,Illumina,geneious,unknown,3,1,100.0,0.1,True,True,True,True,True
+HP,562.108812,Escherichia coli SCAID WND1-2022 (119) strain SCAID WND1-2022 (119),GCA_024734835.1,bile duct discharge,2022-02,Kazakhstan,False,PRJNA754843,PacBio Sequel,PacBio,velvet,ST131,3,1,100.0,0.0,True,True,True,True,True
+HP,562.108813,Escherichia coli XH989,GCA_024735245.1,urine,2015-05-18,China,False,PRJNA868478,Illumina; Oxford Nanopore MinION,Illumina+ONT,raven,unknown,4,1,100.0,0.0,True,True,True,True,True
+HP,562.108814,Escherichia coli XH987,GCA_024735225.1,urine,2015-04-16,China,False,PRJNA868478,Oxford Nanopore MinION; Illumina,Illumina+ONT,raven,unknown,4,1,100.0,0.0,True,True,True,True,True
+HP,562.109883,Escherichia coli strain 2021CK-01784,GCA_025259645.1,rectal swab,2021-12-08,,False,PRJNA812595,Illumina MiSeq; Oxford Nanopore GridION,Illumina+ONT,unicycler,ST501,2,1,99.97,0.49,True,True,True,True,True
+HP,562.110580,Escherichia coli ECO3183,GCA_025398915.1,urine,2019-04,China,False,PRJNA880665,PacBio; Illumina,Illumina+PacBio,smrt link,ST167,3,1,100.0,0.0,True,True,True,True,True
+HP,562.110755,Escherichia coli 3045,GCA_024917235.1,blood,2019-04-25,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST44,7,1,100.0,0.0,True,True,True,True,True
+HP,562.110756,Escherichia coli 4314,GCA_024917275.1,blood,2018-11-29,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST224,2,1,100.0,0.1,True,True,True,True,True
+HP,562.110757,Escherichia coli 3059,GCA_024917375.1,blood,2019-05-22,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST38,1,1,100.0,0.0,True,True,True,True,True
+HP,562.110758,Escherichia coli 4848,GCA_024917355.1,blood,2019-01-10,USA,True,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST44,9,1,100.0,0.0,True,True,True,True,True
+HP,562.110759,Escherichia coli 2900,GCA_024917475.1,blood,2018-07-20,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST405,2,1,100.0,0.0,True,True,True,True,True
+HP,562.110760,Escherichia coli 4750,GCA_024917535.1,blood,2019-01-23,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST1193,3,1,100.0,0.0,True,True,True,True,True
+HP,562.110761,Escherichia coli 5283,GCA_024917655.1,blood,2020-02-08,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST405,6,1,100.0,0.0,True,True,True,True,True
+HP,562.110762,Escherichia coli 4621,GCA_024917715.1,blood,2019-12-22,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST68,8,1,100.0,0.0,True,True,True,True,True
+HP,562.110763,Escherichia coli 4238,GCA_024917735.1,blood,2019-09-28,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST410,7,1,100.0,0.0,True,True,True,True,True
+HP,562.110764,Escherichia coli 5270,GCA_024917795.1,blood,2019-10-22,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST167,4,1,100.0,0.2,True,True,True,True,True
+HP,562.110765,Escherichia coli 5264,GCA_024917815.1,blood,2019-09-25,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST167,4,1,100.0,0.0,True,True,True,True,True
+HP,562.110766,Escherichia coli 5444,GCA_024917955.1,blood,2019-11-07,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST44,6,1,100.0,0.1,True,True,True,True,True
+HP,562.110767,Escherichia coli 3090,GCA_024917995.1,blood,2016-10-27,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST167,6,1,100.0,0.0,True,True,True,True,True
+HP,562.110768,Escherichia coli 2779 - blood draw same patient as MB9267,GCA_024918015.1,blood draw same patient as mb9267,2019-10-28,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST405,8,1,100.0,0.0,True,True,True,True,True
+HP,562.110769,Escherichia coli 3036,GCA_024918035.1,blood,2019-09-20,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST155,4,1,99.9,0.0,True,True,True,True,True
+HP,562.110770,Escherichia coli 4973,GCA_024918135.1,blood,2020-01-09,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST648,11,1,100.0,0.0,True,True,True,True,False
+HP,562.110771,Escherichia coli 4069,GCA_024918155.1,blood,2018-01-13,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST38,1,1,100.0,0.1,True,True,True,True,True
+HP,562.110772,Escherichia coli 3985,GCA_024918195.1,blood,2018-09-07,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST156,3,1,100.0,0.0,True,True,True,True,True
+HP,562.110773,Escherichia coli 4012,GCA_024918275.1,blood,2018-08-21,USA,True,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST90,7,1,100.0,0.1,True,True,True,True,True
+HP,562.110774,Escherichia coli 961,GCA_024918295.1,blood,2018-06-18,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST617,9,1,100.0,0.0,True,True,True,True,True
+HP,562.110775,Escherichia coli ST361,GCA_024918335.1,blood,2017-02-23,USA,True,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST361,6,1,100.0,0.0,True,True,True,True,True
+HP,562.110776,Escherichia coli 3150,GCA_024918375.1,blood,2018-05-21,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST648,7,1,100.0,0.0,True,True,True,True,True
+HP,562.110777,Escherichia coli ST12468,GCA_024918755.1,blood,2017-06-13,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,unknown,3,1,100.0,0.0,True,True,True,True,True
+HP,562.110778,Escherichia coli 3359,GCA_024918775.1,blood,2016-11-20,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST450,3,1,99.6,0.0,True,True,True,True,True
+HP,562.110779,Escherichia coli 1579,GCA_024918815.1,blood,2017-01-13,USA,True,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST405,4,1,100.0,0.0,True,True,True,True,True
+HP,562.110780,Escherichia coli p10B,GCA_024918895.1,blood,2015-01/2016-07,USA,False,PRJNA603908,Oxford Nanopore GridION,ONT,flye,ST10,4,1,100.0,0.1,True,True,True,True,True
+HP,562.110781,Escherichia coli p11B,GCA_024918915.1,blood,2015-01/2016-07,USA,True,PRJNA603908,Oxford Nanopore GridION,ONT,flye,ST131,3,1,100.0,0.2,True,True,True,True,True
+NHP,562.110982,Escherichia coli B-JRPT-4119,GCA_025642235.1,human stool,2021-12-14,Sweden,False,PRJNA883762,Oxford Nanopore GridION,ONT,flye,ST93,1,1,100.0,0.1,True,True,True,True,True
+NHP,562.112383,Escherichia coli KR001_HIC_0034,GCA_025757665.1,feces,2021,South Korea,True,PRJNA798244,PacBio Sequel II,PacBio,hicanu,ST297,1,1,100.0,0.0,True,True,True,True,True
+HP,562.112391,Escherichia coli HUM3355,GCA_025782825.1,faecal sample,2012,Botswana,False,PRJNA810075,Oxford Nanopore MinION; Illumina MiSeq,Illumina+ONT,trycycler,ST361,4,1,100.0,0.0,True,True,True,True,True
+HP,562.112421,Escherichia coli EC488,GCA_025946585.1,urine,2021-08-04,China,False,PRJNA865002,Oxford Nanopore,ONT,spades,ST648,11,1,99.7,0.0,True,True,True,True,False
+HP,562.114671,Escherichia coli BH100,,urine,1974,Brazil,False,PRJNA389912,Illumina HiSeq,Illumina,spades,ST127,3,1,100.0,0.1,True,False,False,False,False
+HP,562.115253,Escherichia coli GN02050,,blood,2002,USA,True,PRJNA823807,PacBio Sequel,PacBio,hgap,ST144,8,1,100.0,0.0,True,False,False,False,False
+HP,562.115254,Escherichia coli GN02270,,blood,2004,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST69,4,1,100.0,0.0,True,False,False,False,False
+HP,562.115255,Escherichia coli GN02323,,blood,2004,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST73,4,1,100.0,0.0,True,False,False,False,False
+HP,562.115256,Escherichia coli GN02350,,blood,2005,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST12,2,1,100.0,0.1,True,False,False,False,False
+HP,562.115257,Escherichia coli GN05505,,blood,2013,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST69,4,1,100.0,0.0,True,False,False,False,False
+HP,562.115258,Escherichia coli GN04171,,blood,2011,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST131,5,1,99.9,0.1,True,False,False,False,False
+HP,562.115259,Escherichia coli GN02461,,blood,2006,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST68,5,1,100.0,0.0,True,False,False,False,False
+HP,562.115260,Escherichia coli GN06156,,blood,2014,USA,False,PRJNA823807,PacBio Sequel,PacBio,flye,ST69,4,1,100.0,0.0,True,False,False,False,False
+HP,562.115261,Escherichia coli GN04592,,blood,2012,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST69,2,1,100.0,0.0,True,False,False,False,False
+HP,562.115262,Escherichia coli GN03204,,blood,2009,USA,False,PRJNA823807,PacBio Sequel,PacBio,hgap,ST131,2,1,100.0,0.0,True,False,False,False,False
+HP,562.115271,Escherichia coli 16843,,urine,2017-06-16,Russia,False,PRJNA906551,IonTorrent,ONT,spades,ST127,1,1,99.9,1.2,True,False,False,False,False
+HP,562.115279,Escherichia coli GN03344,,blood,2010,USA,False,PRJNA823807,PacBio Sequel,PacBio,flye,ST131,8,1,100.0,0.1,True,False,False,False,False
+HP,562.115444,Escherichia coli KE26,,urine,2022-08-15,USA,False,PRJNA909323,Illumina NextSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST4713,4,1,100.0,0.0,True,False,False,False,False
+HP,562.115445,Escherichia coli KE21,,urine,2022-08-15,USA,False,PRJNA909323,Illumina NextSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST131,3,1,100.0,0.1,True,False,False,False,False
+HP,562.121921,Escherichia coli EH031,,missing,1989,Belgium,False,PRJDB14896,MinION,ONT,flye,unknown,3,1,100.0,0.0,True,False,False,False,False
+HP,562.121922,Escherichia coli H19,,missing,1967,United Kingdom,False,PRJDB14896,MinION,ONT,flye,ST21,5,1,100.0,0.0,True,False,False,False,False
+HP,562.121923,Escherichia coli 2313,,missing,2004,Japan,False,PRJDB14896,MinION,ONT,flye,ST21,3,1,100.0,0.0,True,False,False,False,False
+HP,562.121925,Escherichia coli EH2252,,missing,2013,Belgium,False,PRJDB14896,MinION,ONT,flye,ST21,5,1,100.0,0.0,True,False,False,False,False
+HP,562.121926,Escherichia coli 98E11,,missing,1998,Japan,False,PRJDB14896,MinION,ONT,flye,ST21,4,1,100.0,0.0,True,False,False,False,False
+HP,562.121927,Escherichia coli 02E060,,missing,2002,Japan,True,PRJDB14896,MinION,ONT,flye,ST21,5,1,100.0,0.0,True,False,False,False,False
+HP,562.121928,Escherichia coli 10153,,missing,1999,Japan,False,PRJDB14896,MinION,ONT,flye,ST21,6,1,100.0,0.0,True,False,False,False,False
+HP,562.121929,Escherichia coli PV0838,,missing,2008,Japan,False,PRJDB14896,MinION,ONT,flye,ST21,3,1,100.0,0.0,True,False,False,False,False
+HP,562.121930,Escherichia coli NIID080884,,missing,2008,Japan,False,PRJDB14896,MinION,ONT,flye,ST21,3,1,100.0,0.0,True,False,False,False,False
+HP,562.121960,Escherichia coli STEC1575,,patient,2021,China,False,PRJNA923774,PacBio,PacBio,spades,ST906,2,1,100.0,0.0,True,False,False,False,False
+NHP,562.121962,Escherichia coli FAH,,feces from healthy subject,,China,True,PRJNA923252,Oxford Nanopore PromethION,ONT,unicycler,ST1193,3,1,100.0,0.0,True,False,False,False,False
+HP,562.122068,Escherichia coli EC9952,,blood,2022-06,China,False,PRJNA880509,Illumina HiSeq; PacBio,Illumina+PacBio,hifiasm,unknown,3,1,100.0,0.0,True,False,False,False,False
+HP,562.122162,Escherichia coli XH2172,,blood,2020-05-17,China,False,PRJNA924115,Oxford Nanopore,ONT,unicycler,ST410,2,1,100.0,0.0,True,False,False,False,False
+HP,562.122163,Escherichia coli YL03,,missing,2020-12-17,China,False,PRJNA816326,PacBio,PacBio,falcon,ST405,5,1,100.0,0.1,True,False,False,False,False
+HP,562.124141,Escherichia coli GN4554,,urine,2021-06,Jamaica,True,PRJNA861980,Illumina MiSeq; Oxford Nanopore GridION,Illumina+ONT,unicycler,ST410,7,1,100.0,0.0,True,False,False,False,False
+HP,562.124994,Escherichia coli ST3,,blood,2022-12-06,Italy,False,PRJNA948410,Illumina iSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,unknown,3,1,100.0,0.0,True,False,False,False,False
+HP,562.126118,Escherichia coli 5132,,blood,2020-10-02,USA,False,PRJNA924946,Oxford Nanopore GridION,ONT,flye,ST1193,6,1,100.0,0.0,True,False,False,False,False
+HP,562.126119,Escherichia coli EC0430,,sputum,2022-09,China,False,PRJNA955656,Illumina NovaSeq; PacBio Sequel,Illumina+PacBio,hifiasm,ST2179,4,1,100.0,0.1,True,False,False,False,False
+HP,562.126120,Escherichia coli 4588,,blood,2018-12-21,USA,False,PRJNA924946,Oxford Nanopore GridION,ONT,flye,ST744,3,1,99.7,0.0,True,False,False,False,False
+HP,562.129227,Escherichia coli JNE141411,,feces,2014,Japan,False,PRJDB14917,Illumina MiSeq; PacBio RS II,Illumina+PacBio,unicycler,ST156,2,1,100.0,0.0,True,False,False,False,False
+HP,562.129229,Escherichia coli JNE131328,,feces,2013,Japan,False,PRJDB14917,Illumina MiSeq; PacBio Sequel IIe,Illumina+PacBio,unicycler,ST2484,5,1,100.0,0.0,True,False,False,False,False
+HP,562.129471,Escherichia coli JNE170426,,feces,2017,Japan,False,PRJDB14917,Illumina MiSeq; PacBio Sequel IIe,Illumina+PacBio,unicycler,unknown,4,1,100.0,0.0,True,False,False,False,False
+HP,562.129472,Escherichia coli JNE120393,,feces,2012,Japan,False,PRJDB14917,Illumina MiSeq; PacBio RS II,Illumina+PacBio,unicycler,ST223,8,1,100.0,0.1,True,False,False,False,False
+HP,562.129473,Escherichia coli JNE151685,,feces,2015,Japan,True,PRJDB14917,Illumina MiSeq; PacBio RS II,Illumina+PacBio,unicycler,unknown,4,1,100.0,0.0,True,False,False,False,False
+HP,562.129474,Escherichia coli JNE082640,,feces,2008,Japan,False,PRJDB14917,Illumina MiSeq; PacBio Sequel IIe,Illumina+PacBio,unicycler,ST679,6,1,100.0,0.2,True,False,False,False,False
+HP,562.129475,Escherichia coli JNE120442,,feces,2012,Japan,False,PRJDB14917,Illumina MiSeq; PacBio RS II,Illumina+PacBio,unicycler,ST657,2,1,100.0,0.0,True,False,False,False,False
+HP,562.129476,Escherichia coli JNE181771,,feces,2018,Japan,False,PRJDB14917,Illumina MiSeq; PacBio Sequel IIe,Illumina+PacBio,unicycler,ST205,3,1,100.0,0.0,True,False,False,False,False
+HP,562.131861,Escherichia coli strain_139,,urine,2021,Gaza Strip,False,PRJNA984638,Illumina,Illumina,spades,ST131,1,1,100.0,0.0,True,False,False,False,False
+HP,562.131862,Escherichia coli strain_67,,sputum,2021,Gaza Strip,False,PRJNA984638,Illumina,Illumina,spades,ST5687,1,1,98.9,0.0,True,False,False,False,False
+HP,562.131863,Escherichia coli strain_88,,urine,2021,Gaza Strip,False,PRJNA984638,Illumina,Illumina,spades,ST38,1,1,98.8,0.0,True,False,False,False,False
+HP,562.131864,Escherichia coli strain_137,,urine,2021,Gaza Strip,False,PRJNA984638,Illumina,Illumina,spades,ST1193,1,1,100.0,0.0,True,False,False,False,False
+HP,562.131871,Escherichia coli strain_32,,urine,2021,Gaza Strip,False,PRJNA984638,Illumina,Illumina,spades,ST43,1,1,99.7,0.7,True,False,False,False,False
+HP,562.131872,Escherichia coli strain_15,,urine,2021,Gaza Strip,False,PRJNA984638,Illumina,Illumina,spades,ST38,1,1,99.9,0.0,True,False,False,False,False
+HP,562.131922,Escherichia coli STEC1589,,,2021,China,False,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,ST75,2,1,100.0,0.1,True,False,False,False,False
+HP,562.131926,Escherichia coli STEC1586,,,2021,China,False,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,ST75,2,1,90.8,0.0,True,False,False,False,False
+HP,562.131927,Escherichia coli STEC1588,,,2021,China,False,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,ST2308,6,1,100.0,0.0,True,False,False,False,False
+HP,562.131928,Escherichia coli STEC1585,,,2021,China,False,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,unknown,5,1,100.0,0.2,True,False,False,False,False
+HP,562.131929,Escherichia coli STEC1587,,,2021,China,False,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,ST971,4,1,100.0,0.0,True,False,False,False,False
+HP,562.131930,Escherichia coli 1344_LBHALD,,urine,2018-01-20,Senegal,False,PRJNA987639,Illumina,Illumina,spades,ST410,5,1,100.0,0.0,True,False,False,False,False
+HP,562.131940,Escherichia coli STEC434,,,2014,China,False,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,ST937,1,1,100.0,0.0,True,False,False,False,False
+HP,562.131945,Escherichia coli STEC435,,,2013,China,True,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,ST33,4,1,100.0,0.0,True,False,False,False,False
+HP,562.131949,Escherichia coli STEC1590,,,2021,China,False,PRJNA990487,PacBio Sequel,PacBio,soapdenovo,ST75,3,1,100.0,0.1,True,False,False,False,False
+HP,562.132096,Escherichia coli MS20674,,csf,2019,Australia,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST1193,5,1,100.0,0.0,True,False,False,False,False
+HP,562.132097,Escherichia coli MS20675,,csf,2019,Australia,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST69,6,1,100.0,0.0,True,False,False,False,False
+HP,562.132102,Escherichia coli MS15236,,csf,,Sweden,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST127,3,1,100.0,0.0,True,False,False,False,False
+HP,562.132103,Escherichia coli MS21324,,blood,2020,Australia,True,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST95,2,1,100.0,0.1,True,False,False,False,False
+HP,562.132104,Escherichia coli MS21199,,csf,2019,Australia,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,unknown,6,1,100.0,0.0,True,False,False,False,False
+HP,562.132105,Escherichia coli MS15052,,csf,,Sweden,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST95,3,1,100.0,0.0,True,False,False,False,False
+HP,562.132106,Escherichia coli MS20677,,csf,2019,Australia,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST1193,3,1,100.0,0.0,True,False,False,False,False
+HP,562.132109,Escherichia coli MS20657,,blood,,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST567,3,1,99.9,0.1,True,False,False,False,False
+HP,562.132110,Escherichia coli MS15046,,csf,,Sweden,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST73,4,1,100.0,0.1,True,False,False,False,False
+HP,562.132111,Escherichia coli MS15047,,csf,,Sweden,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST48,3,1,100.0,0.0,True,False,False,False,False
+HP,562.132112,Escherichia coli MS20645,,blood,1975,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST14,3,1,100.0,0.2,True,False,False,False,False
+HP,562.132114,Escherichia coli MS20673,,csf,2019,Australia,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST95,6,1,100.0,0.0,True,False,False,False,False
+HP,562.132115,Escherichia coli MS20658,,blood,,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST12,2,1,98.8,0.1,True,False,False,False,False
+HP,562.132116,Escherichia coli MS20654,,blood,,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST95,2,1,100.0,0.0,True,False,False,False,False
+HP,562.132117,Escherichia coli MS20649,,blood,1976,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST23,4,1,100.0,0.0,True,False,False,False,False
+HP,562.132118,Escherichia coli MS20655,,blood,,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST390,3,1,99.8,0.0,True,False,False,False,False
+HP,562.132119,Escherichia coli MS20659,,blood,,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST141,2,1,99.9,0.6,True,False,False,False,False
+HP,562.132123,Escherichia coli MS20653,,blood,,Finland,False,PRJNA757133,Oxford Nanopore MiniION,ONT,flye,ST95,2,1,100.0,0.0,True,False,False,False,False
+HP,562.132138,Escherichia coli 11899A_LBHALD,,leg pus,2018-01-20,Senegal,False,PRJNA986545,Illumina,Illumina,spades,ST167,3,1,100.0,0.0,True,False,False,False,False
+HP,562.132162,Escherichia coli SM107,,urine,2022-10-26,China,False,PRJNA997113,Oxford Nanopore GridION; Illumina HiSeq,Illumina+ONT,unicycler,ST1011,7,1,100.0,0.2,True,False,False,False,False
+HP,562.13544,Escherichia coli strain MRSN352231,GCF_001886535.1,clinical,2016-07,Germany,False,PRJNA353939,PacBio; Illumina MiSeq,Illumina+PacBio,hgap,ST617,6,1,100.0,0.4,True,True,True,True,True
+HP,562.13545,Escherichia coli strain MRSN346638,GCF_001886555.1,clinical,2016-07,USA,False,PRJNA353939,PacBio; Illumina MiSeq,Illumina+PacBio,hgap,ST617,6,1,100.0,0.4,True,True,True,True,True
+HP,562.13546,Escherichia coli strain MRSN346355,GCF_001886575.1,clinical,2016-07,USA,False,PRJNA353939,PacBio; Illumina MiSeq,Illumina+PacBio,hgap,ST617,6,1,100.0,0.4,True,True,True,True,True
+HP,562.13547,Escherichia coli strain MRSN346595,GCF_001886755.1,clinical,2016-07,USA,False,PRJNA353939,PacBio; Illumina MiSeq,Illumina+PacBio,hgap,ST617,6,1,100.0,0.4,True,True,True,True,True
+HP,562.13550,Escherichia coli strain FMU073332,GCF_001888075.1,faeces; feces,1987,Mexico,False,PRJNA350704,Illumina HiSeq and PacBio RSII,Illumina+PacBio,hgap_3 in smrt analysis,ST4,5,1,100.0,0.0,True,True,True,True,True
+HP,562.13551,Escherichia coli strain 155,GCF_001890205.1,human,2012,United Kingdom,False,PRJNA336330,PacBio,PacBio,celera 8.1,ST11,2,1,100.0,0.4,True,True,True,True,True
+HP,562.13552,Escherichia coli strain 272,GCF_001890225.1,human,2013,United Kingdom,False,PRJNA336330,PacBio,PacBio,celera 8.1,ST11,2,1,99.3,0.0,True,True,True,True,True
+HP,562.13553,Escherichia coli strain 472,GCF_001890245.1,human,2012,United Kingdom,False,PRJNA336330,PacBio,PacBio,celera 8.1,ST11,2,1,100.0,0.4,True,True,True,True,True
+HP,562.13554,Escherichia coli strain 350,GCF_001890265.1,human,2011,United Kingdom,False,PRJNA336330,PacBio,PacBio,celera 8.1,ST11,2,1,100.0,0.0,True,True,True,True,True
+HP,562.13557,Escherichia coli strain 319,GCF_001890325.1,human,2012,United Kingdom,False,PRJNA336330,PacBio,PacBio,celera 8.1,ST11,2,1,100.0,0.0,True,True,True,True,True
+HP,562.13559,Escherichia coli strain MRSN346647,GCF_001890365.1,clinical,2016-07,USA,False,PRJNA353939,PacBio; Illumina MiSeq,Illumina+PacBio,hgap,ST38,3,1,100.0,0.4,True,True,True,True,True
+HP,562.14013,Escherichia coli strain 2016C-3936C1,GCF_001938625.1,,,USA,False,PRJNA218110,PacBio,PacBio,pacbio hierarchical genome assembly,ST2732,6,1,100.0,0.7,True,True,True,True,True
+HP,562.14016,Escherichia coli strain SLK172,GCF_001936315.1,faeces; feces,2015-11,China,False,PRJNA344951,unknown,unknown,unknown,ST189,3,1,99.6,0.4,True,True,True,True,True
+HP,562.15193,Escherichia coli strain Ecol_276,GCF_002011965.1,,2010,USA,False,PRJNA316786,PacBio,PacBio,hgap,ST131,5,1,100.0,0.0,True,True,True,True,True
+HP,562.15194,Escherichia coli strain Ecol_224,GCF_002011945.1,,2010,Viet Nam,False,PRJNA316786,PacBio,PacBio,hgap,ST101,9,1,100.0,0.0,True,True,True,True,True
+HP,562.15195,Escherichia coli strain Ecol_316,GCF_002011985.1,,2011,USA,False,PRJNA316786,PacBio,PacBio,hgap,ST393,4,1,100.0,0.0,True,True,True,True,True
+HP,562.15196,Escherichia coli strain Ecol_517,GCF_002012005.1,,2011,Brazil,False,PRJNA316786,PacBio,PacBio,hgap,ST410,3,1,100.0,0.4,True,True,True,True,True
+HP,562.15197,Escherichia coli strain Ecol_542,GCF_002012025.1,,2011,Viet Nam,False,PRJNA316786,PacBio,PacBio,hgap,ST131,5,1,100.0,0.4,True,True,True,True,True
+HP,562.15198,Escherichia coli strain Ecol_545,GCF_002012045.1,,2011,Viet Nam,False,PRJNA316786,PacBio,PacBio,hgap,ST38,6,1,100.0,0.0,True,True,True,True,True
+HP,562.15199,Escherichia coli strain Ecol_656,GCF_002012065.1,,2012,USA,False,PRJNA316786,PacBio,PacBio,hgap,ST131,3,1,100.0,0.4,True,True,True,True,True
+HP,562.15200,Escherichia coli strain Ecol_AZ146,GCF_002012085.1,,2012,Italy,False,PRJNA316786,PacBio,PacBio,hgap,ST131,8,1,100.0,0.0,True,True,True,True,True
+HP,562.15201,Escherichia coli strain Ecol_AZ147,GCF_002012105.1,,2012,Israel,False,PRJNA316786,PacBio,PacBio,hgap,ST540,4,1,100.0,0.4,True,True,True,True,True
+HP,562.15202,Escherichia coli strain Ecol_AZ155,GCF_002012125.1,,2013,China,False,PRJNA316786,PacBio,PacBio,hgap,ST44,5,1,100.0,0.4,True,True,True,True,True
+HP,562.15203,Escherichia coli strain Ecol_AZ159,GCF_002012145.1,,2013,Colombia,False,PRJNA316786,PacBio,PacBio,hgap,ST131,3,1,100.0,0.0,True,True,True,True,True
+HP,562.15204,Escherichia coli strain Ecol_AZ162,GCF_002012165.1,,2013,USA,False,PRJNA316786,PacBio,PacBio,hgap,ST131,3,1,100.0,0.0,True,True,True,True,True
+HP,562.15205,Escherichia coli strain Ecol_422,GCF_002012185.1,,2011,Ecuador,True,PRJNA316786,PacBio,PacBio,hgap,ST10,5,1,100.0,0.7,True,True,True,True,True
+HP,562.15206,Escherichia coli strain Ecol_867,GCF_002012205.1,,2013,Canada,False,PRJNA316786,PacBio,PacBio,hgap,ST131,4,1,100.0,0.0,True,True,True,True,True
+HP,562.15208,Escherichia coli strain Ecol_AZ153,GCF_002012245.1,,2013,China,True,PRJNA316786,PacBio,PacBio,hgap,ST131,5,1,100.0,0.0,True,True,True,True,True
+HP,562.15209,Escherichia coli strain Ecol_AZ161,GCF_002012265.1,,2013,USA,False,PRJNA316786,PacBio,PacBio,hgap,ST131,4,1,100.0,0.0,True,True,True,True,True
+HP,562.15210,Escherichia coli strain Ecol_244,GCF_002012305.1,,2010,Argentina,False,PRJNA316786,PacBio,PacBio,hgap,ST131,5,1,100.0,0.0,True,True,True,True,True
+HP,562.16465,Escherichia coli strain Z1002,GCA_002142675.1,blood,2014-09-06,China,False,PRJNA386069,PacBio,PacBio,smrtpipe,ST405,5,1,100.0,0.7,True,True,True,True,True
+HP,562.16466,Escherichia coli strain 5CRE51,GCA_002142695.1,urine,2016-01,Taiwan,True,PRJNA384104,PacBio,PacBio,celera assembler,ST617,3,1,100.0,0.7,True,True,True,True,True
+HP,562.16467,Escherichia coli strain strain Z247,GCA_002142715.1,blood,2015-09-11,China,False,PRJNA386074,PacBio,PacBio,smrtpipe,ST131,4,1,100.0,0.4,True,True,True,True,True
+HP,562.16499,Escherichia coli strain WI1 isolate,GCA_900174625.1,clinical isolate,2016,,False,PRJEB18462,unknown,unknown,unknown,ST1288,4,1,100.0,0.0,True,True,True,True,True
+HP,562.17359,Escherichia coli strain 81009,GCA_002157245.1,urine,2009-10-25,United Arab Emirates,False,PRJNA383781,PacBio,PacBio,celera assembler,ST131,2,1,100.0,0.0,True,True,True,True,True
+HP,562.17710,Escherichia coli strain EC974,GCA_002196475.1,urine; urinary tract infection,2007-08-24,Taiwan,False,PRJNA389338,PacBio,PacBio,hgap,ST219,4,1,100.0,0.7,True,True,True,True,True
+HP,562.17711,Escherichia coli strain EC1515,GCA_002196495.1,urine; urinary tract infection,2007-12-10,Taiwan,False,PRJNA389338,PacBio,PacBio,hgap,ST219,4,1,100.0,0.7,True,True,True,True,True
+HP,562.17735,Escherichia coli strain FORC_043,GCA_002214745.2,human stool,2008-06-03,South Korea,False,PRJNA338095,PacBio,PacBio,pacbio smrt analysis,ST678,1,1,100.0,0.0,True,True,True,True,True
+HP,562.19158,Escherichia coli strain PA45B,GCA_002285755.1,,2010,Australia,False,PRJNA385892,PacBio,PacBio,hgap,ST95,2,1,100.0,0.0,True,True,True,True,True
+HP,562.19192,Escherichia coli strain ETEC-2265,GCA_002302315.1,diarrheal stool,2006-03-22,Bangladesh,True,PRJNA398221,PacBio,PacBio,hgap3,ST443,3,1,100.0,0.0,True,True,True,True,True
+HP,562.19193,Escherichia coli strain ETEC-2264,GCA_002302335.1,diarrheal stool,2006-03-21,Bangladesh,False,PRJNA398221,PacBio,PacBio,hgap3,ST5305,4,1,100.0,0.0,True,True,True,True,True
+HP,562.20517,Escherichia coli strain FDAARGOS_401,GCA_002393465.1,stool,2009,Georgia,False,PRJNA231221,PacBio; Illumina,Illumina+PacBio,smrt,ST678,2,1,100.0,0.0,True,True,True,True,True
+HP,562.22326,Escherichia coli strain UFU_EC98,GCA_002736085.1,urine,2014-07-29,Brazil,False,PRJNA413419,Illumina HiSeq,Illumina,clc genomics workbench,ST156,4,1,100.0,0.4,True,True,True,True,True
+HP,562.22331,Escherichia coli strain ATCC 43886,GCA_002741295.1,"feces, human",,,False,PRJNA218110,PacBio,PacBio,hgap,ST1312,3,1,100.0,1.1,True,True,True,True,True
+HP,562.22333,Escherichia coli strain ATCC 43896,GCA_002741355.1,infant diarrheic stool,,,False,PRJNA218110,PacBio,PacBio,hgap,ST7256,4,1,100.0,0.0,True,True,True,True,True
+HP,562.22350,Escherichia coli strain BH100,GCA_002763515.1,urine,1974,Brazil,False,PRJNA389912,IonTorrent,ONT,newbler,ST127,3,1,97.4,4.4,True,True,False,False,False
+HP,562.28183,Escherichia coli strain BH100L,GCA_002887715.1,urine,1974,Brazil,False,PRJNA389912,Illumina HiSeq,Illumina,spades,ST127,1,1,96.7,1.1,True,True,False,False,False
+HP,562.28203,Escherichia coli strain BH100N,GCA_002900305.1,urine,1974,Brazil,True,PRJNA389912,Illumina HiSeq,Illumina,spades,ST127,1,1,97.8,2.6,True,True,False,False,False
+HP,562.28386,Escherichia coli strain FDAARGOS_144,GCA_002944935.1,urine,2014-03-21,USA,False,PRJNA231221,PacBio; Illumina,Illumina+PacBio,hgap3,ST538,4,1,100.0,0.7,True,True,True,True,True
+HP,562.28391,Escherichia coli strain FHI_NMBU_03,GCA_002951855.1,fecal sample,2012-09,Norway,False,PRJNA362852,Oxford Nanopore MinION; Illumina MiSeq,Illumina+ONT,canu,ST28,2,1,99.3,0.4,True,True,True,True,True
+HP,562.28405,Escherichia coli strain HS13-1,GCA_002953435.1,faecal sample,2017,China,False,PRJNA431867,MinION; Illumina NextSeq 500,Illumina+ONT,canu,ST95,4,1,100.0,0.0,True,True,True,True,True
+HP,562.28692,Escherichia coli strain 2015C-3163,GCA_003017375.1,stool,2014-06,,False,PRJNA218110,PacBio,PacBio,hgap,ST17,2,1,100.0,0.1,True,True,True,True,True
+HP,562.28693,Escherichia coli strain 2015C-3101,GCA_003017455.1,stool,2014-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST16,3,1,100.0,0.7,True,True,True,True,True
+HP,562.28695,Escherichia coli strain 2014C-4135,GCA_003017615.1,stool,2014-05,,False,PRJNA218110,PacBio,PacBio,hgap,unknown,2,1,100.0,2.0,True,True,True,True,True
+HP,562.28697,Escherichia coli strain 2013C-3033,GCA_003017765.1,stool,,,False,PRJNA218110,PacBio,PacBio,hgap,ST442,2,1,100.0,0.0,True,True,True,True,True
+HP,562.28698,Escherichia coli strain 2013C-4830,GCA_003017805.1,missing,2013-10,,False,PRJNA218110,PacBio,PacBio,hgap,ST119,3,1,100.0,3.0,True,True,False,False,False
+HP,562.28699,Escherichia coli strain 2014C-3741,GCA_003017885.1,missing,2013-10,,False,PRJNA218110,PacBio,PacBio,canu,ST13,3,1,100.0,0.4,True,True,True,True,True
+HP,562.28700,Escherichia coli strain 2014C-3051,GCA_003017915.1,stool,2013-03,,False,PRJNA218110,PacBio,PacBio,hgap,ST21,2,1,100.0,1.8,True,True,True,True,True
+HP,562.28706,Escherichia coli strain 2013C-3252,GCA_003018055.1,stool,2012-07,USA,False,PRJNA218110,PacBio,PacBio,hgap,ST21,3,1,100.0,0.4,True,True,True,True,True
+HP,562.28708,Escherichia coli strain 2013C-3492,GCA_003018075.1,stool,2013-03,,False,PRJNA218110,PacBio,PacBio,hgap,ST660,2,1,100.0,1.6,True,True,True,True,True
+HP,562.28716,Escherichia coli strain 2012C-4502,GCA_003018255.1,stool,2012-09,,False,PRJNA218110,PacBio,PacBio,hgap,ST658,2,1,100.0,1.1,True,True,True,True,True
+HP,562.28721,Escherichia coli strain 00-3076,GCA_003018355.1,urine,2000,,False,PRJNA218110,PacBio,PacBio,hgap,ST2484,2,1,100.0,0.0,True,True,True,True,True
+HP,562.28723,Escherichia coli strain 2013C-3304,GCA_003018415.1,stool,2013-01,,False,PRJNA218110,PacBio,PacBio,hgap,ST2836,4,1,100.0,1.5,True,True,True,True,True
+HP,562.28729,Escherichia coli strain 2013C-4225,GCA_003018555.1,stool,2013-04,,False,PRJNA218110,PacBio,PacBio,hgap,ST723,2,1,100.0,0.0,True,True,True,True,True
+HP,562.28731,Escherichia coli strain 2012EL-2448,GCA_003018615.1,stool,,,False,PRJNA218110,PacBio,PacBio,hgap,unknown,1,1,100.0,0.8,True,True,True,True,True
+HP,562.28736,Escherichia coli strain 2015C-3107,GCA_003018695.1,stool,2014-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST655,2,1,100.0,1.1,True,True,True,True,True
+HP,562.28745,Escherichia coli strain 2014C-3057,GCA_003018895.1,stool,2013-05,,False,PRJNA218110,PacBio,PacBio,hgap,ST21,2,1,100.0,0.7,True,True,True,True,True
+HP,562.29036,Escherichia coli strain APEC 01,GCA_003028815.1,urine,2016-12-06,Pakistan,False,PRJNA389368,Illumina MiSeq,Illumina,spades,ST167,1,1,100.0,0.0,True,True,True,True,True
+HP,562.29037,Escherichia coli strain CFT073,GCA_003028795.1,urine,2016-12-06,Pakistan,False,PRJNA389368,Illumina MiSeq,Illumina,spades,ST453,1,1,100.0,0.4,True,True,True,True,True
+HP,562.29038,Escherichia coli strain E24377A,GCA_003028775.1,urine,2016-12-06,Pakistan,False,PRJNA389368,Illumina MiSeq,Illumina,spades,ST453,1,1,100.0,0.4,True,True,True,True,True
+HP,562.29088,Escherichia coli strain MS7163,GCA_003020885.1,urine,,Slovakia,True,PRJNA427051,PacBio,PacBio,hgap,ST95,3,1,100.0,0.0,True,True,True,True,True
+HP,562.29089,Escherichia coli strain 2015C-3125,GCA_003019235.1,stool,2014-09,,False,PRJNA218110,PacBio,PacBio,hgap,ST32,3,1,100.0,1.8,True,True,True,True,True
+HP,562.29090,Escherichia coli strain 2013C-3342,GCA_003019215.1,stool,2013-02,,False,PRJNA218110,PacBio,PacBio,hgap,ST2836,2,1,100.0,0.7,True,True,True,True,True
+HP,562.29092,Escherichia coli strain 2013C-4187,GCA_003019175.1,stool,2013-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST21,2,1,100.0,0.4,True,True,True,True,True
+HP,562.29093,Escherichia coli strain 2013C-3264,GCA_003019155.1,stool,2012-08,USA,False,PRJNA218110,PacBio,PacBio,hgap,ST343,2,1,100.0,2.2,True,True,False,False,False
+HP,562.29094,Escherichia coli strain 2013C-4248,GCA_003019135.1,stool,2013-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST1967,8,1,100.0,0.0,True,True,True,True,True
+HP,562.29098,Escherichia coli strain 2014C-4423,GCA_003019055.1,stool,2014-08,,False,PRJNA218110,PacBio,PacBio,hgap,ST655,3,1,100.0,0.4,True,True,True,True,True
+HP,562.29099,Escherichia coli strain 2014C-3075,GCA_003019035.1,stool,2013-06,,False,PRJNA218110,PacBio,PacBio,hgap,ST967,2,1,100.0,0.4,True,True,True,True,True
+HP,562.29104,Escherichia coli strain 2011C-4251,GCA_003018915.1,missing,2011-07,,False,PRJNA218110,PacBio,PacBio,hgap,unknown,2,1,100.0,0.4,True,True,True,True,True
+HP,562.29105,Escherichia coli strain 05-3629,GCA_003018855.1,stool,2005-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST2602,3,1,100.0,0.0,True,True,True,True,True
+HP,562.29107,Escherichia coli strain 2013C-4991,GCA_003018815.1,stool,2013-11,,False,PRJNA218110,PacBio,PacBio,hgap,ST301,4,1,99.6,1.8,True,True,True,True,True
+HP,562.29110,Escherichia coli strain 2014C-4587,GCA_003018755.1,stool,2014-10,,False,PRJNA218110,PacBio,PacBio,hgap,ST205,2,1,100.0,0.0,True,True,True,True,True
+HP,562.29111,Escherichia coli strain 2014C-3716,GCA_003018735.1,stool,2014-04,,False,PRJNA218110,PacBio,PacBio,hgap,ST29,3,1,100.0,1.8,True,True,True,True,True
+HP,562.29112,Escherichia coli strain 2013C-3277,GCA_003018715.1,stool,2012-10,USA,False,PRJNA218110,PacBio,PacBio,hgap,ST29,4,1,100.0,2.5,True,True,False,False,False
+HP,562.29113,Escherichia coli strain 2014C-3550,GCA_003018675.1,stool,2014-04,,False,PRJNA218110,PacBio,PacBio,hgap,ST21,4,1,100.0,0.0,True,True,True,True,True
+HP,562.29114,Escherichia coli strain 2013C-3181,GCA_003018655.1,stool,2013-01,USA,False,PRJNA218110,PacBio,PacBio,hgap,ST3695,1,1,100.0,0.7,True,True,True,True,True
+HP,562.29117,Escherichia coli strain 2013C-4538,GCA_003018575.1,stool,2013-08,,False,PRJNA218110,PacBio,PacBio,hgap,ST21,2,1,100.0,0.0,True,True,True,True,True
+HP,562.29120,Escherichia coli strain 2015C-4498,GCA_003018495.1,rectal swab,2015-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST2836,2,1,100.0,1.1,True,True,True,True,True
+HP,562.29121,Escherichia coli strain 2015C-4136CT1,GCA_003018475.1,stool,2015-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST722,2,1,100.0,1.1,True,True,True,True,True
+HP,562.29122,Escherichia coli strain 97-3250,GCA_003018455.1,stool,1997-08,,False,PRJNA218110,PacBio,PacBio,hgap,ST21,3,1,100.0,0.0,True,True,True,True,True
+HP,562.29124,Escherichia coli strain 2014C-3011,GCA_003018395.1,stool,2013-12,,False,PRJNA218110,PacBio,PacBio,hgap,ST659,4,1,99.6,2.2,True,True,False,False,False
+HP,562.29125,Escherichia coli strain 2013C-4974,GCA_003018375.1,stool,2013-11,,False,PRJNA218110,PacBio,PacBio,hgap,ST342,2,1,100.0,2.5,True,True,False,False,False
+HP,562.29126,Escherichia coli strain 2013C-4282,GCA_003018335.1,stool,2013-07,,True,PRJNA218110,PacBio,PacBio,hgap,ST7083,3,1,100.0,0.0,True,True,True,True,True
+HP,562.29127,Escherichia coli strain 2013C-3513,GCA_003018315.1,missing,2013-03,,False,PRJNA218110,PacBio,PacBio,hgap,ST21,3,1,100.0,1.1,True,True,True,True,True
+HP,562.29129,Escherichia coli strain 2014C-3097,GCA_003018275.1,stool,2013-08,,False,PRJNA218110,PacBio,PacBio,hgap,ST173,3,1,100.0,0.1,True,True,True,True,True
+HP,562.29130,Escherichia coli strain 2012C-4221,GCA_003018235.1,stool,2012-09,,False,PRJNA218110,PacBio,PacBio,hgap,ST5350,3,1,100.0,1.1,True,True,True,True,True
+HP,562.29131,Escherichia coli strain 2015C-3905,GCA_003018215.1,stool,2015-06,,False,PRJNA218110,PacBio,PacBio,hgap,ST173,2,1,100.0,0.4,True,True,True,True,True
+HP,562.29132,Escherichia coli strain 2014C-3061,GCA_003018155.1,stool,2013-05,,False,PRJNA218110,PacBio,PacBio,hgap,ST300,2,1,100.0,1.8,True,True,True,True,True
+HP,562.29133,Escherichia coli strain 2014C-3338,GCA_003018095.1,stool,2013-11,,False,PRJNA218110,PacBio,PacBio,hgap,ST657,2,1,100.0,1.2,True,True,True,True,True
+HP,562.29134,Escherichia coli strain 2014C-3307,GCA_003017995.1,stool,2014-02,,False,PRJNA218110,PacBio,PacBio,hgap,ST443,3,1,100.0,2.3,True,True,False,False,False
+HP,562.29137,Escherichia coli strain 2015C-3121,GCA_003017935.1,stool,2014-08,,False,PRJNA218110,PacBio,PacBio,hgap,ST33,2,1,99.6,0.5,True,True,True,True,True
+HP,562.29138,Escherichia coli strain 2015C-3108,GCA_003017555.1,stool,2014-07,,False,PRJNA218110,PacBio,PacBio,hgap,ST16,3,1,100.0,0.7,True,True,True,True,True
+HP,562.30340,Escherichia coli strain DA33133,GCA_003180975.1,feces,,Sweden,False,PRJNA472712,PacBio; Illumina HiSeq 2000,Illumina+PacBio,clc genomics workbench,ST10,2,1,100.0,0.7,True,True,True,True,True
+HP,562.30341,Escherichia coli strain DA33137,GCA_003180995.1,,,Sweden,False,PRJNA472712,PacBio; Illumina MiSeq,Illumina+PacBio,clc genomics workbench,ST405,3,1,100.0,0.0,True,True,True,True,True
+HP,562.30342,Escherichia coli strain DA33135,GCA_003181035.1,,,Sweden,True,PRJNA472712,PacBio; Illumina HiSeq 2000,Illumina+PacBio,clc genomics workbench,ST131,3,1,100.0,0.0,True,True,True,True,True
+HP,562.30348,Escherichia coli strain H17,GCA_003194125.1,hospital,2012-10,China,False,PRJNA384272,PacBio,PacBio,smrt analysis,ST354,6,1,100.0,2.2,True,True,False,False,False
+HP,562.30349,Escherichia coli strain CCUG 70745,GCA_003194265.1,feces,2013-01-09,Sweden,False,PRJNA401330,Illumina MiSeq; PacBio,Illumina+PacBio,spades,ST648,7,1,100.0,0.0,True,True,True,True,True
+HP,562.30361,Escherichia coli strain SD134209,GCA_003203755.1,feces,2001,USA,False,PRJNA473579,PacBio; Illumina MiSeq,Illumina+PacBio,hgap,ST16,3,1,100.0,0.4,True,True,True,True,True
+HP,562.31000,Escherichia coli strain WI2 isolate,GCA_900174635.1,clinical isolate,2016,France,False,PRJEB18462,unknown,unknown,unknown,ST1288,5,1,100.0,0.4,True,True,True,True,True
+HP,562.33453,Escherichia coli strain MCJCHV-1,GCA_003344465.1,csf,2015,USA,False,PRJNA476955,PacBio,PacBio,canu,ST1193,6,1,100.0,0.0,True,True,True,True,True
+HP,562.33455,Escherichia coli strain Es_ST80_L1_NDM_10_2017,GCA_003346835.1,rectal swab,2017-10-26,United Kingdom,False,PRJNA482002,Oxford Nanopore MiniION; Illumina HiSeq,Illumina+ONT,miniasm,ST80,2,1,100.0,3.2,True,True,False,False,False
+HP,562.33462,Escherichia coli strain Es_ST410_NW1_NDM_09_2017,GCA_003351385.1,rectal swab,2017-09-28,United Kingdom,False,PRJNA482002,Oxford Nanopore MiniION; Illumina HiSeq,Illumina+ONT,miniasm,ST410,5,1,100.0,3.1,True,True,False,False,False
+HP,562.33466,Escherichia coli strain Es_ST2350_SE1_NDM_03_2018,GCA_003355175.1,rectal swab,2018-03-22,United Kingdom,False,PRJNA482002,Oxford Nanopore MiniION; Illumina HiSeq,Illumina+ONT,miniasm,ST2350,3,1,100.0,2.4,True,True,False,False,False
+HP,562.33716,Escherichia coli strain ST410,GCA_003367575.1,urine,2015-06,Ghana,False,PRJNA473419,PacBio,PacBio,hgap,ST410,2,1,100.0,2.2,True,True,False,False,False
+HP,562.34017,Escherichia coli strain FORC_069,GCA_003491165.1,human stool,2016-01-01,South Korea,False,PRJNA396801,PacBio,PacBio,smrt analysis,ST678,2,1,100.0,0.0,True,True,True,True,True
+HP,562.36160,Escherichia coli strain 118UI,GCA_003627855.1,urine,2009-01-28,Mexico,False,PRJNA492884,Illumina MiSeq and PacBio Sequel,Illumina+PacBio,unicycler,ST69,3,1,99.97,0.09,True,True,True,True,True
+HP,562.36203,Escherichia coli strain CHL5009T,GCA_003666405.1,urine,2017-10,New Zealand,False,PRJNA495393,Oxford Nanopore; Illumina MiSeq,Illumina+ONT,unicycler,ST101,8,1,99.93,0.56,True,True,True,True,True
+HP,562.38629,Escherichia coli strain 4/2-1,GCA_003856575.1,feces,2009,Sweden,False,PRJNA413669,Pacific bio + Miseq,Illumina+PacBio,clc genomics workbench,ST167,5,1,99.67,0.39,True,True,True,True,True
+HP,562.38630,Escherichia coli strain 4/0,GCA_003856615.1,uti,2009,Sweden,False,PRJNA413669,Pacific bio + Miseq,Illumina+PacBio,clc genomics workbench,ST131,4,1,99.97,0.85,True,True,True,True,True
+HP,562.38631,Escherichia coli strain 4/4,GCA_003856655.1,feces,2009,Sweden,False,PRJNA413669,Pacific bio + Miseq,Illumina+PacBio,clc genomics workbench,ST131,8,1,99.97,0.33,True,True,True,True,True
+HP,562.38632,Escherichia coli strain 2/0,GCA_003856635.1,uti,2009,Sweden,True,PRJNA413669,Pacific bio + Miseq,Illumina+PacBio,clc genomics workbench,ST131,6,1,99.97,0.33,True,True,True,True,True
+HP,562.38633,Escherichia coli strain 7/2,GCA_003856675.1,feces,2009,Sweden,True,PRJNA413669,Pacific bio + Miseq,Illumina+PacBio,clc genomics workbench,ST405,6,1,99.97,0.39,True,True,True,True,True
+HP,562.38634,Escherichia coli strain 4/1-1,GCA_003856695.1,feces,2009,Sweden,False,PRJNA413669,Pacific bio + Miseq,Illumina+PacBio,clc genomics workbench,ST131,5,1,99.97,0.33,True,True,True,True,True
+HP,562.38635,Escherichia coli strain SA186,GCA_003856995.1,urine,2012-01-13,Saudi Arabia,False,PRJNA395653,PacBio,PacBio,hgap3 smart,ST131,6,1,99.97,0.38,True,True,True,True,True
+HP,562.39125,Escherichia coli strain 504838,GCA_003956165.1,stool,2010-09-13,India,False,PRJNA421191,PacBio,PacBio,canu,ST173,3,1,99.62,0.71,True,True,True,True,True
+HP,562.39126,Escherichia coli strain 504237,GCA_003956185.1,stool,2010-03-22,India,False,PRJNA421191,PacBio,PacBio,hgap,ST443,3,1,99.93,0.41,True,True,True,True,True
+HP,562.39127,Escherichia coli strain 204446,GCA_003956205.1,stool,2010-11-03,Mali,False,PRJNA421191,PacBio,PacBio,celera assembler,ST443,3,1,99.93,0.47,True,True,True,True,True
+HP,562.39128,Escherichia coli strain 203740,GCA_003956225.1,stool,2010-03-30,Mali,False,PRJNA421191,PacBio,PacBio,hgap,ST1312,3,1,99.82,0.11,True,True,True,True,True
+HP,562.39129,Escherichia coli strain 214-4,GCA_003956245.1,stool,1974,Mexico,False,PRJNA421191,PacBio,PacBio,hgap,ST398,2,1,99.97,0.66,True,True,True,True,True
+HP,562.39130,Escherichia coli strain 510016,GCA_003956265.1,stool,2012-01-04,India,False,PRJNA421191,PacBio,PacBio,celera assembler,ST1201,5,1,99.97,0.71,True,True,True,True,True
+HP,562.39131,Escherichia coli strain 503829,GCA_003956285.1,stool,2009-10-02,India,False,PRJNA421191,PacBio,PacBio,canu,ST94,4,1,99.93,0.52,True,True,True,True,True
+HP,562.39132,Escherichia coli strain 300709,GCA_003956305.1,stool,2008-08-03,Mozambique,False,PRJNA421191,PacBio,PacBio,hgap,ST10,3,1,99.97,0.19,True,True,True,True,True
+HP,562.39133,Escherichia coli strain 103605,GCA_003956325.1,stool,2010-08-26,Gambia,False,PRJNA421191,PacBio,PacBio,canu,ST443,3,1,99.93,0.47,True,True,True,True,True
+HP,562.39134,Escherichia coli strain 720632,GCA_003956345.1,stool,2012-05-07,Pakistan,True,PRJNA421191,PacBio,PacBio,hgap,ST1564,5,1,99.97,0.33,True,True,True,True,True
+HP,562.39135,Escherichia coli strain 602354,GCA_003956365.1,stool,2009-04-08,Bangladesh,False,PRJNA421191,PacBio,PacBio,canu,ST443,2,1,99.93,0.41,True,True,True,True,True
+HP,562.39136,Escherichia coli strain 600468,GCA_003956385.1,stool,2008-04-22,Bangladesh,False,PRJNA421191,PacBio,PacBio,canu,ST517,2,1,99.93,1.03,True,True,True,True,True
+HP,562.39137,Escherichia coli strain 504239,GCA_003956405.1,stool,2010-03-22,India,False,PRJNA421191,PacBio,PacBio,canu,unknown,3,1,99.97,0.44,True,True,True,True,True
+HP,562.39138,Escherichia coli strain 504211,GCA_003956425.1,stool,2010-02-22,India,False,PRJNA421191,PacBio,PacBio,canu,ST94,4,1,99.93,0.52,True,True,True,True,True
+HP,562.39139,Escherichia coli strain 503440,GCA_003956445.1,stool,2009-06-07,India,False,PRJNA421191,PacBio,PacBio,canu,unknown,5,1,99.93,0.54,True,True,True,True,True
+HP,562.39140,Escherichia coli strain 503025,GCA_003956465.1,stool,2009-03-15,India,False,PRJNA421191,PacBio,PacBio,celera assembler,ST94,4,1,99.93,0.85,True,True,True,True,True
+HP,562.39141,Escherichia coli strain 120899,GCA_003956485.1,stool,2012-07-09,Gambia,False,PRJNA421191,PacBio,PacBio,canu,ST443,4,1,99.93,0.62,True,True,True,True,True
+HP,562.39409,Escherichia coli strain EC17GD31,GCA_003991155.1,blood,2017-03-20,Viet Nam,False,PRJNA482900,Illumina MiSeq; Oxford Nanopore MiniION,Illumina+ONT,canu,ST457,5,1,99.97,1.06,True,True,True,True,True
+HP,562.39410,Escherichia coli strain C4435,GCA_003999775.1,peritoneal fluid,2010-09-22,Mexico,False,PRJNA438133,Illumina NextSeq,Illumina,spades,ST131,1,1,99.97,0.33,True,True,True,True,True
+HP,562.39449,Escherichia coli strain E-1246,GCA_004011015.1,"outbreak at the neonatal ward at karolinska hospital, sweden",2008,Sweden,False,PRJNA427077,Illumina MiSeq; PacBio,Illumina+PacBio,clc genomics workbench,ST38,3,1,99.97,0.33,True,True,True,True,True
+HP,562.39506,Escherichia coli strain ecoli019,GCA_900618295.1,hospital,2016,Switzerland,False,PRJEB28660,unknown,unknown,unknown,ST8346,1,1,99.93,1.93,True,True,True,True,True
+HP,562.45330,Escherichia coli strain EC25,GCA_004088295.1,urine,2017-08-17,China,False,PRJNA515159,Oxford Nanopore GridION; Illumina NextSeq,Illumina+ONT,unicycler,ST410,6,1,99.01,0.33,True,True,True,True,True
+NHP,562.45389,Escherichia coli strain RS571,GCA_004114395.1,rectal swab,2018-05-16,Bangladesh,True,PRJNA509034,Oxford Nanopore MiniION,ONT,unicycler,ST648,4,1,99.93,0.2,True,True,True,True,True
+HP,562.45394,Escherichia coli strain BR03-DEC,GCA_004116595.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST2179,1,1,99.93,0.42,True,True,True,True,True
+HP,562.45395,Escherichia coli strain BR07-DEC,GCA_004116695.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST2179,3,1,99.93,0.42,True,True,True,True,True
+HP,562.45396,Escherichia coli strain BR10-DEC,GCA_004116795.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST2509,6,1,99.97,0.76,True,True,True,True,True
+HP,562.45397,Escherichia coli strain BR12-DEC,GCA_004116815.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST410,5,1,99.93,0.26,True,True,True,True,True
+HP,562.45398,Escherichia coli strain BR14-DEC,GCA_004116855.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST1193,1,1,99.97,0.39,True,True,True,True,True
+HP,562.45399,Escherichia coli strain BR25-DEC,GCA_004116875.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST641,4,1,99.93,0.18,True,True,True,True,True
+HP,562.45400,Escherichia coli strain BR29-DEC,GCA_004116895.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST224,14,1,99.97,0.1,True,True,True,True,False
+HP,562.45401,Escherichia coli strain BR32-DEC,GCA_004116915.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST617,3,1,99.67,0.04,True,True,True,True,True
+HP,562.45403,Escherichia coli strain BR64-DEC,GCA_004116935.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST224,8,1,99.97,0.16,True,True,True,True,True
+HP,562.45404,Escherichia coli strain BR43-DEC,GCA_004118895.1,urine,2015,Brazil,False,PRJNA511007,Illumina NextSeq,Illumina,a5-miseq,ST131,3,1,99.97,0.33,True,True,True,True,True
+HP,562.45430,Escherichia coli strain U13A,GCA_004135165.1,urine,2013,USA,False,PRJNA516747,PacBio RSII; Illumina NextSeq,Illumina+PacBio,hgap,ST131,7,1,99.97,0.75,True,True,True,True,True
+HP,562.45434,Escherichia coli strain U14A,GCA_004135915.1,urine,2015,USA,False,PRJNA516748,PacBio RSII; Illumina NextSeq,Illumina+PacBio,hgap,ST131,7,1,99.97,0.75,True,True,True,True,True
+HP,562.45438,Escherichia coli strain U12A,GCA_004141955.1,urine,2012,USA,False,PRJNA516746,PacBio RSII; Illumina NextSeq,Illumina+PacBio,hgap,ST131,9,1,99.97,0.75,True,True,True,True,True
+HP,562.45584,Escherichia coli strain U15A,GCA_004193755.1,urine,2015,USA,True,PRJNA516749,PacBio RSII; Illumina NextSeq,Illumina+PacBio,hgap,ST131,7,1,99.97,0.4,True,True,True,True,True
+HP,562.45679,Escherichia coli strain S65EC,GCA_004299805.1,urine,2009-11,Australia,False,PRJNA517996,PacBio RSII; Illumina,Illumina+PacBio,hgap,ST131,2,1,99.97,0.67,True,True,True,True,True
+HP,562.45704,Escherichia coli strain CFSAN027346,GCA_004358365.1,stool,1999,USA,False,PRJNA230969,PacBio RSII,PacBio,hgap,ST21,3,1,99.97,0.38,True,True,True,True,True
+HP,562.45706,Escherichia coli strain CFSAN027343,GCA_004358405.1,stool,1999,Argentina,False,PRJNA230969,PacBio RSII,PacBio,hgap,ST21,2,1,99.97,0.38,True,True,True,True,True
+HP,562.45845,Escherichia coli strain 103,GCA_004564175.1,urine,2015,USA,True,PRJNA278886,PacBio,PacBio,hgap,ST405,3,1,99.97,0.69,True,True,True,True,True
+HP,562.45973,Escherichia coli strain 28Eco12,GCA_004759025.1,urine,2013-09-05,Colombia,False,PRJNA451184,PacBio,PacBio,hgap,ST38,2,1,99.97,0.09,True,True,True,True,True
+HP,562.46197,Escherichia coli strain 382634_2f strain not applicable,GCA_004804205.1,feces,2017,,False,PRJNA315192,Oxford Nanopore MiniION,ONT,unicycler,ST122,1,1,99.97,0.04,True,True,True,True,True
+HP,562.48248,Escherichia coli strain B36,GCA_900622635.1,blood,,Australia,False,PRJEB29930,unknown,unknown,unknown,ST131,3,1,99.74,0.37,True,True,True,True,True
+HP,562.48249,Escherichia coli strain MS14385,GCA_900622655.1,blood,,Australia,False,PRJEB29930,unknown,unknown,unknown,ST648,7,1,99.62,0.64,True,True,True,True,True
+HP,562.48250,Escherichia coli strain MS14386,GCA_900622665.1,blood,,Australia,False,PRJEB29930,unknown,unknown,unknown,ST224,3,1,99.97,0.57,True,True,True,True,True
+HP,562.48251,Escherichia coli strain MS14387,GCA_900622685.1,blood,2009-09-03,Australia,False,PRJEB29930,unknown,unknown,unknown,ST69,3,1,99.97,0.09,True,True,True,True,True
+HP,562.48252,Escherichia coli strain MS14384,GCA_900622695.1,blood,,,False,PRJEB29930,unknown,unknown,unknown,ST963,2,1,99.97,0.36,True,True,True,True,True
+HP,562.50212,Escherichia coli strain Combat2C1,GCA_002951675.1,urine,2004-07,Hong Kong,False,PRJNA361032,PacBio,PacBio,hgap,ST127,2,1,99.97,0.07,True,True,True,True,True
+HP,562.50213,Escherichia coli strain Combat13F7,GCA_002951695.1,urine,2004-10,Hong Kong,False,PRJNA361032,PacBio,PacBio,hgap,ST3902,5,1,99.97,0.83,True,True,True,True,True
+HP,562.50214,Escherichia coli strain 13KWH46,GCA_002951715.1,urine,2013-05,Hong Kong,False,PRJNA361032,PacBio,PacBio,hgap,ST602,6,1,99.2,0.87,True,True,True,True,True
+HP,562.50217,Escherichia coli strain 13TMH22,GCA_002951755.1,urine,2013-05,Hong Kong,False,PRJNA361032,PacBio,PacBio,hgap,ST453,3,1,99.67,0.86,True,True,True,True,True
+HP,562.50219,Escherichia coli strain Combat11I9,GCA_002952095.1,urine,2004-10,Hong Kong,False,PRJNA361032,PacBio,PacBio,hgap,ST2847,5,1,99.97,0.08,True,True,True,True,True
+HP,562.50407,Escherichia coli strain FC853_EC,GCA_006351885.1,feces,2017,India,True,PRJNA547676,IonTorrent; MinION,ONT,canu,unknown,5,1,99.27,0.6,True,True,True,True,True
+HP,562.50492,Escherichia coli strain MSHS 472,GCA_006777065.1,urine from healthy adult with cystitis,2006-03-16,Canada,False,PRJNA551565,PacBio,PacBio,hgap,unknown,2,1,99.93,1.05,True,True,True,True,True
+HP,562.50493,Escherichia coli strain MSHS 133,GCA_006777085.1,urine from healthy adult with cystitis,2005-10-11,Canada,False,PRJNA551566,PacBio,PacBio,celera assembler,unknown,2,1,99.97,0.33,True,True,True,True,True
+HP,562.50508,Escherichia coli strain 69,GCA_007107705.1,blood,2014,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST69,4,1,99.97,0.11,True,True,True,True,True
+HP,562.50509,Escherichia coli strain 95,GCA_007107905.1,blood,2013,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST95,3,1,99.87,0.39,True,True,True,True,True
+HP,562.50510,Escherichia coli strain 131,GCA_007108085.1,blood,2012,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,3,1,99.97,0.36,True,True,True,True,True
+HP,562.50511,Escherichia coli strain 963,GCA_007108305.1,blood,2012,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST963,3,1,99.97,0.36,True,True,True,True,True
+HP,562.50512,Escherichia coli strain 95,GCA_007108505.1,blood,2010,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST95,3,1,99.89,0.11,True,True,True,True,True
+HP,562.50513,Escherichia coli strain 73,GCA_007108685.1,blood,2008,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,unknown,3,1,99.87,0.08,True,True,True,True,True
+HP,562.50514,Escherichia coli strain 131,GCA_007108845.1,blood,2008,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,3,1,99.97,0.87,True,True,True,True,True
+HP,562.50515,Escherichia coli strain 131,GCA_007109005.1,blood,2007,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,2,1,99.97,0.33,True,True,True,True,True
+HP,562.50516,Escherichia coli strain 131,GCA_007109165.1,blood,2006,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,4,1,99.97,0.51,True,True,True,True,True
+HP,562.50517,Escherichia coli strain 144,GCA_007109305.1,blood,2003,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST144,6,1,99.97,0.17,True,True,True,True,True
+HP,562.50518,Escherichia coli strain 131,GCA_007109325.1,unknown,,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,3,1,99.97,0.33,True,True,True,True,True
+HP,562.50519,Escherichia coli strain 131,GCA_007109345.1,unknown,,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,4,1,99.97,0.36,True,True,True,True,True
+HP,562.50520,Escherichia coli strain 405,GCA_007109365.1,unknown,,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST405,9,1,99.97,0.6,True,True,True,True,True
+HP,562.50521,Escherichia coli strain 131,GCA_007109385.1,unknown,,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,6,1,99.97,0.36,True,True,True,True,True
+HP,562.50522,Escherichia coli strain 131,GCA_007109425.1,unknown,,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,3,1,99.97,0.33,True,True,True,True,True
+HP,562.50523,Escherichia coli strain 3057,GCA_007109445.1,unknown,,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST3057,2,1,99.97,0.04,True,True,True,True,True
+HP,562.50524,Escherichia coli strain 131,GCA_007109465.1,unknown,,USA,False,PRJNA551684,PacBio Sequel,PacBio,hgap,ST131,3,1,99.97,0.33,True,True,True,True,True
+HP,562.50569,Escherichia coli strain UPEC132,GCA_007833875.1,urinary,1992-02-08,China,False,PRJNA543375,PacBio Sequel,PacBio,falcon,unknown,3,1,99.97,0.08,True,True,True,True,True
+HP,562.50776,Escherichia coli strain AR Bank #0349,GCA_008152105.1,missing,,,False,PRJNA554502,PacBio RSII; Illumina MiSeq,Illumina+PacBio,unicycler,ST457,2,1,99.97,0.16,True,True,True,True,True
+HP,562.50817,Escherichia coli strain ESBL 15,GCA_008370755.1,rectum,2013-08-08,Switzerland,False,PRJNA554638,Illumina MiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST40,4,1,99.93,0.1,True,True,True,True,True
+HP,562.50847,Escherichia coli strain ETEC6,GCA_008375335.1,missing,2016-09-24,Bangladesh,True,PRJNA554338,Illumina MiSeq; Oxford Nanopore MiniION,Illumina+ONT,spades,ST48,1,1,99.97,0.33,True,True,True,True,True
+NHP,562.51001,Escherichia coli strain 4928STDY7071353,GCA_902164685.1,faecal,2018,United Kingdom,True,PRJEB22252,unknown,unknown,unknown,ST95,1,1,99.67,0.08,True,True,True,True,True
+NHP,562.51002,Escherichia coli strain 4928STDY7071340,GCA_902164715.1,faecal,2018,United Kingdom,True,PRJEB22252,unknown,unknown,unknown,ST104,1,1,99.37,0.23,True,True,True,True,True
+HP,562.51580,Escherichia coli strain NZRM4169,GCA_008925965.1,missing,2003,New Zealand,False,PRJNA494713,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,562.51581,Escherichia coli strain NZRM4165,GCA_008926085.1,missing,2003,New Zealand,False,PRJNA494713,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,562.51602,Escherichia coli strain XDL,GCA_008949495.1,blood,2017-09-20,China,False,PRJNA512967,PacBio RSII,PacBio,unicycler,ST354,6,1,99.93,0.71,True,True,True,True,True
+HP,562.52507,Escherichia coli strain 04-00955,GCA_004564035.1,stool,2004,Germany,False,PRJNA514979,PacBio Sequel,PacBio,hgap,ST141,1,1,99.97,0.12,True,True,True,True,True
+HP,562.52722,Escherichia coli strain AUSMDU00014361,GCA_009650035.1,missing,2015,Australia,False,PRJNA556438,llumina NextSeq500/550 or MiSeq,Illumina,de novo,ST29,4,1,99.97,0.09,True,True,True,True,True
+HP,562.53932,Escherichia coli strain AUSMDU00002545,GCA_009664455.1,missing,2013,Australia,False,PRJNA556438,llumina NextSeq500/550 or MiSeq,Illumina,de novo,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,562.53977,Escherichia coli strain EC2,GCA_009720465.1,urine,2017-09-29,USA,False,PRJNA555326,Oxford Nanopore GridION,ONT,celera assembler,ST167,6,1,99.67,0.24,True,True,True,True,True
+HP,562.53978,Escherichia coli strain ECO2947,GCA_009720605.1,pus,2018-07-14,China,True,PRJNA590596,Illumina HiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,unknown,3,1,99.93,0.16,True,True,True,True,True
+NHP,562.54033,Escherichia coli strain P225M,GCA_009762495.1,healthy human (stool),2015,Cambodia,True,PRJNA566431,Oxford Nanopore MinION; Illumina NextSeq,Illumina+ONT,unicycler,ST10,3,1,97.98,0.04,True,True,False,False,False
+NHP,562.54034,Escherichia coli strain P276M,GCA_009762385.1,healthy human (stool),2015,Cambodia,True,PRJNA566431,Oxford Nanopore MinION; Illumina NextSeq,Illumina+ONT,unicycler,ST48,2,1,98.83,0.1,True,True,False,False,False
+HP,562.55131,Escherichia coli strain NCCP 15739,GCA_009873355.1,stool,2010-07-19,South Korea,False,PRJNA555173,PacBio; IonTorrent,ONT+PacBio,spades,unknown,2,1,99.67,0.04,True,True,True,True,True
+HP,562.55132,Escherichia coli strain NCCP 15955,GCA_009873375.1,stool,2014-01-01,South Korea,False,PRJNA555176,PacBio; IonTorrent,ONT+PacBio,spades,ST10,1,1,90.78,0.26,True,True,False,False,False
+HP,562.55133,Escherichia coli strain NCCP 14539,GCA_009873415.1,stool,2003-01-01,South Korea,False,PRJNA555167,PacBio; IonTorrent,ONT+PacBio,spades,ST16,1,1,99.26,0.08,True,True,True,True,True
+HP,562.55134,Escherichia coli strain NCCP 14540,GCA_009873435.1,stool,2003-01-01,South Korea,False,PRJNA555170,PacBio; IonTorrent,ONT+PacBio,spades,unknown,1,1,95.57,0.35,True,True,False,False,False
+NHP,562.55235,Escherichia coli strain 2EC1,GCA_009905115.1,feces,2019-01,Singapore,True,PRJNA599529,Oxford Nanopore MiniION; Illumina NovaSeq,Illumina+ONT,unicycler,ST4977,5,1,99.93,0.45,True,True,True,True,True
+NHP,562.55236,Escherichia coli strain 94EC,GCA_009905135.1,feces,2019-02,Singapore,False,PRJNA599529,Oxford Nanopore MiniION; Illumina NovaSeq,Illumina+ONT,unicycler,ST156,7,1,99.93,0.35,True,True,True,True,True
+HP,562.58133,Escherichia coli strain 201609,GCA_010092965.1,urine,2016-09,China,False,PRJNA602061,Oxford Nanopore GridION,ONT,canu,ST648,1,1,99.57,0.16,True,True,True,True,True
+HP,562.58217,Escherichia coli strain E138,GCA_010724935.1,human stool,2015-12,Japan,False,PRJDB6565,GridION; Illumina MiSeq,Illumina+ONT,flye,unknown,1,1,99.97,0.33,True,True,True,True,True
+HP,562.58218,Escherichia coli strain E302,GCA_010725305.1,human stool,2015-12-01,Japan,False,PRJDB6565,"GridION, Illumina MiSeq",Illumina+ONT,flye,ST131,1,1,99.97,0.33,True,True,True,True,True
+HP,562.58277,Escherichia coli strain 190693,GCA_011022275.1,blood culture,2016-11-15,United Kingdom,False,PRJNA607545,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST315,1,1,99.93,0.2,True,True,True,True,True
+HP,562.58366,Escherichia coli strain EC28,GCA_011044355.1,urine,2018-06-03,China,False,PRJNA607867,Oxford Nanopore GridION; Illumina NextSeq,Illumina+ONT,unicycler,ST429,6,1,99.97,0.1,True,True,True,True,True
+HP,562.59215,Escherichia coli strain 8-3-DC15,GCA_012221365.1,colonoscopy,2010,Australia,False,PRJNA616136,Illumina NextSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST270,3,1,99.57,0.2,True,True,True,True,True
+HP,562.59216,Escherichia coli strain 8-3-Ti3,GCA_012221565.1,colonoscopy,2010,Australia,False,PRJNA616136,Illumina NextSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST270,3,1,99.57,0.2,True,True,True,True,True
+NHP,562.60261,Escherichia coli strain SCU-102,GCA_012934435.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST973,1,1,99.97,0.07,True,True,True,True,True
+NHP,562.60262,Escherichia coli strain SCU-105,GCA_012934455.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST394,6,1,99.97,0.38,True,True,True,True,True
+NHP,562.60263,Escherichia coli strain SCU-108,GCA_012934475.1,rectal swab from healthy college student,2015,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST95,3,1,99.97,0.42,True,True,True,True,True
+NHP,562.60264,Escherichia coli strain SCU-109,GCA_012934495.1,rectal swab from healthy college student,2015,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST963,2,1,99.97,0.36,True,True,True,True,True
+NHP,562.60265,Escherichia coli strain SCU-111,GCA_012934515.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST491,6,1,99.82,1.13,True,True,True,True,True
+NHP,562.60266,Escherichia coli strain SCU-112,GCA_012934535.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST73,2,1,99.97,0.08,True,True,True,True,True
+NHP,562.60267,Escherichia coli strain SCU-116,GCA_012934555.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST95,6,1,99.97,0.33,True,True,True,True,True
+NHP,562.60268,Escherichia coli strain SCU-118,GCA_012934575.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST10,3,1,99.97,0.1,True,True,True,True,True
+NHP,562.60269,Escherichia coli strain SCU-124,GCA_012934635.1,rectal swab from healthy college student,2016,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST357,5,1,99.85,0.36,True,True,True,True,True
+NHP,562.60270,Escherichia coli strain SCU-123,GCA_012934615.1,rectal swab from healthy college student,2016,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST95,3,1,99.97,0.39,True,True,True,True,True
+NHP,562.60271,Escherichia coli strain SCU-122,GCA_012934595.1,rectal swab from healthy college student,2016,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST95,2,1,99.97,0.39,True,True,True,True,True
+NHP,562.60272,Escherichia coli strain SCU-152,GCA_012934675.1,rectal swab from healthy college student,2013,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST54,2,1,99.93,0.1,True,True,True,True,True
+NHP,562.60273,Escherichia coli strain SCU-125,GCA_012934655.1,rectal swab from healthy college student,2016,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST144,6,1,99.97,0.17,True,True,True,True,True
+NHP,562.60274,Escherichia coli strain SCU-301,GCA_012934695.1,rectal swab from healthy college student,,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST967,2,1,99.97,0.17,True,True,True,True,True
+NHP,562.60275,Escherichia coli strain SCU-313,GCA_012934715.1,rectal swab from healthy college student,2017,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST69,4,1,99.97,0.47,True,True,True,True,True
+NHP,562.60277,Escherichia coli strain SCU-387,GCA_012934765.1,rectal swab from healthy college student,2018,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST14,4,1,99.89,0.04,True,True,True,True,True
+NHP,562.60278,Escherichia coli strain SCU-486,GCA_012934815.1,rectal swab from healthy college student,2018,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST38,2,1,99.55,0.47,True,True,True,True,True
+NHP,562.60279,Escherichia coli strain SCU-484,GCA_012934785.1,rectal swab from healthy college student,2018,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST998,5,1,99.97,0.11,True,True,True,True,True
+HP,562.60286,Escherichia coli strain SCAID URN1-2019,GCA_012955465.1,urine,2019-03-08,Kazakhstan,False,PRJNA627194,IonTorrent,ONT,bowtie,ST998,1,1,98.59,3.62,True,True,False,False,False
+NHP,562.60288,Escherichia coli strain SCU-101,GCA_012974565.1,rectal swab from college student,2015,USA,True,PRJNA607272,Illumina MiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST1262,1,1,99.97,0.08,True,True,True,True,True
+NHP,562.60433,Escherichia coli strain SCU-482,GCA_013085025.1,rectal swab from healthy college student,2018,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST69,4,1,99.97,0.09,True,True,True,True,True
+NHP,562.60434,Escherichia coli strain SCU-306,GCA_013084945.1,rectal swab from healthy college student,,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST95,3,1,99.97,0.89,True,True,True,True,True
+NHP,562.60435,Escherichia coli strain SCU-485,GCA_013085205.1,rectal swab from healthy college student,2018,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST420,2,1,99.97,0.04,True,True,True,True,True
+NHP,562.60436,Escherichia coli strain SCU-106,GCA_013085185.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,unknown,11,1,99.78,0.1,True,True,True,True,False
+NHP,562.60437,Escherichia coli strain SCU-308,GCA_013085865.1,rectal swab from healthy college student,2017,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST58,3,1,99.87,0.41,True,True,True,True,True
+NHP,562.60438,Escherichia coli strain SCU-204,GCA_013085905.1,rectal swab from healthy college student,2013,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST1193,5,1,99.85,0.39,True,True,True,True,True
+NHP,562.61462,Escherichia coli strain SCU-318,GCA_012934735.1,rectal swab from healthy college student,,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST106,2,1,99.0,0.19,True,True,True,True,True
+NHP,562.61487,Escherichia coli strain SCU-171,GCA_013315715.1,rectal swab from healthy college student,2017,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST657,5,1,99.97,0.09,True,True,True,True,True
+NHP,562.61488,Escherichia coli strain SCU-172,GCA_013315695.1,rectal swab from healthy college student,2017,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST379,10,1,99.86,0.06,True,True,True,True,True
+NHP,562.61489,Escherichia coli strain SCU-115,GCA_013315735.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST1155,3,1,99.97,0.33,True,True,True,True,True
+NHP,562.61490,Escherichia coli strain SCU-176,GCA_013315675.1,rectal swab from healthy college student,2017,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST550,8,1,99.97,0.22,True,True,True,True,True
+NHP,562.61491,Escherichia coli strain SCU-104,GCA_013315995.1,rectal swab from healthy college student,2015,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,unknown,2,1,99.97,0.09,True,True,True,True,True
+NHP,562.61492,Escherichia coli strain SCU-316,GCA_013315755.1,rectal swab from healthy college student,2017,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST57,1,1,99.67,0.04,True,True,True,True,True
+NHP,562.61493,Escherichia coli strain SCU-390,GCA_013315875.1,rectal swab from healthy college student,2018,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,unknown,6,1,98.15,0.69,True,True,False,False,False
+NHP,562.61494,Escherichia coli strain SCU-479,GCA_013315855.1,rectal swab from healthy college student,2018,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST2279,2,1,99.21,0.62,True,True,True,True,True
+NHP,562.61495,Escherichia coli strain SCU-483,GCA_013315835.1,rectal swab from healthy college student,2018,USA,False,PRJNA624897,Illumina MiSeq; Oxford Nanopore MinION,Illumina+ONT,flye,unknown,3,1,99.14,0.04,True,True,True,True,True
+NHP,562.61496,Escherichia coli strain SCU-121,GCA_013315915.1,rectal swab from healthy college student,2016,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST91,7,1,97.31,0.14,True,True,False,False,False
+NHP,562.61497,Escherichia coli strain SCU-120,GCA_013315935.1,rectal swab from healthy college student,2016,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST648,8,1,99.31,0.58,True,True,True,True,True
+NHP,562.61498,Escherichia coli strain SCU-147,GCA_013315895.1,rectal swab from healthy college student,2013,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST1193,3,1,97.77,1.12,True,True,False,False,False
+NHP,562.61499,Escherichia coli strain SCU-113,GCA_013315975.1,rectal swab from healthy college student,2015,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,unknown,1,1,99.93,0.35,True,True,True,True,True
+HP,562.61501,Escherichia coli strain MS6193,GCA_013317085.1,clinical sample: urine,2003-2009,India,False,PRJNA580336,PacBio RSII; Illumina HiSeq,Illumina+PacBio,hgap,ST2480,4,1,99.93,0.16,True,True,True,True,True
+NHP,562.61516,Escherichia coli strain SCU-103,GCA_013341375.1,rectal swab from healthy college student,2015,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,unknown,8,1,96.72,0.19,True,True,False,False,False
+NHP,562.61517,Escherichia coli strain SCU-488,GCA_013341335.1,rectal swab from healthy college student,2018,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,unknown,5,1,99.04,0.39,True,True,True,True,True
+NHP,562.61518,Escherichia coli strain SCU-487,GCA_013341355.1,rectal swab from healthy college student,2018,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST95,3,1,98.94,0.07,True,True,False,False,False
+NHP,562.61573,Escherichia coli strain SCU-182,GCA_013344585.1,rectal swab from healthy college student,2017,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST131,7,1,99.97,0.36,True,True,True,True,True
+NHP,562.61584,Escherichia coli strain SCU-164,GCA_013347985.1,rectal swab from healthy college student,,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST38,2,1,99.95,0.13,True,True,True,True,True
+HP,562.61593,Escherichia coli strain MS6192,GCA_013357345.1,clinical sample: urine,2003-2009,India,False,PRJNA580334,PacBio RS; Illumina HiSeq,Illumina+PacBio,hgap,ST2480,5,1,99.93,0.16,True,True,True,True,True
+NHP,562.61595,Escherichia coli strain SCU-397,GCA_013358385.1,rectal swab from healthy college student,,USA,True,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST38,3,1,98.93,0.3,True,True,False,False,False
+NHP,562.61628,Escherichia coli strain SCU-321,GCA_013368055.1,rectal swab from healthy college student,2017,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,flye,ST69,1,1,98.06,0.19,True,True,False,False,False
+HP,562.61705,Escherichia coli strain EcPF40,GCA_013372305.1,urine,2019-04,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST1193,5,1,99.97,0.39,True,True,True,True,True
+HP,562.61706,Escherichia coli strain EcPF18,GCA_013372325.1,urine,2018-07,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST131,5,1,99.97,0.33,True,True,True,True,True
+HP,562.61707,Escherichia coli strain EcPF15,GCA_013372365.1,urine,2018-06,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST394,3,1,99.97,0.04,True,True,True,True,True
+HP,562.61708,Escherichia coli strain EcPF16,GCA_013372345.1,urine,2018-07,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST216,3,1,99.97,0.77,True,True,True,True,True
+HP,562.61709,Escherichia coli strain EcPF14,GCA_013372385.1,urine,2018-06,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST73,2,1,99.97,0.04,True,True,True,True,True
+HP,562.61710,Escherichia coli strain EcPF5,GCA_013372425.1,urine,2018-04,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST73,3,1,99.97,0.08,True,True,True,True,True
+HP,562.61711,Escherichia coli strain EcPF7,GCA_013372405.1,urine,2018-05,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST2279,4,1,99.97,0.69,True,True,True,True,True
+HP,562.62716,Escherichia coli strain 357900 strain not applicable,GCA_013376895.1,unknown,1985-06-10,Bangladesh,False,PRJNA320137,Illumina MiSeq,Illumina,geneious,ST2484,1,1,99.93,0.1,True,True,True,True,True
+NHP,562.62729,Escherichia coli strain M1/5,GCA_013390265.1,feces,1994,Germany,True,PRJNA630566,PacBio RS; Illumina MiSeq,Illumina+PacBio,hgap,ST550,3,1,99.97,0.39,True,True,True,True,True
+HP,562.62763,Escherichia coli strain K56-43-un,GCA_013394575.1,urine,2007,Greece,False,PRJNA630076,Illumina NextSeq; PacBio,Illumina+PacBio,unicycler,ST537,1,1,99.91,0.14,True,True,True,True,True
+HP,562.62803,Escherichia coli strain EC2,GCA_013402855.1,urinary tract,2019,Australia,False,PRJNA643009,Illumina NextSeq; Oxford Nanopore MiniION,Illumina+ONT,flye,ST10,3,1,99.82,0.09,True,True,True,True,True
+HP,562.62804,Escherichia coli strain EC1,GCA_013402895.1,urinary tract,2019,Australia,False,PRJNA643009,Oxford Nanopore MiniION; Illumina NextSeq,Illumina+ONT,flye,ST69,4,1,99.97,0.68,True,True,True,True,True
+HP,562.63039,Escherichia coli strain 2D,GCA_013425955.1,blood,2019-01-26,China,False,PRJNA608094,Illumina HiSeq; Oxford Nanopore,Illumina+ONT,unicycler,ST354,6,1,99.93,0.28,True,True,True,True,True
+HP,562.63790,Escherichia coli strain E2348/69,GCA_014117345.1,stool,1969,United Kingdom,False,PRJNA602597,Illumina HiSeq 4000; Pacbio Sequel II,Illumina+PacBio,unicycler,ST15,3,1,99.97,0.04,True,True,True,True,True
+HP,562.63852,Escherichia coli strain IDR1900005638-01-02,GCA_014169995.1,rectal swab,2019-01,USA,False,PRJNA636827,Illumina MiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST2178,3,1,99.93,0.12,True,True,True,True,True
+NHP,562.63869,Escherichia coli strain RH-001-CS,GCA_014216355.1,human feces,2017,Bangladesh,False,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST410,1,1,95.17,0.39,True,True,False,False,False
+NHP,562.63872,Escherichia coli strain RH-004-CS,GCA_014216415.1,human feces,2017,Bangladesh,False,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST226,1,1,99.94,0.39,True,True,True,True,True
+NHP,562.63874,Escherichia coli strain RH-024-CS,GCA_014216475.1,human feces,2017,Bangladesh,True,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST10,1,1,99.05,0.25,True,True,True,True,True
+NHP,562.63875,Escherichia coli strain RH-004-MS,GCA_014216455.1,human feces,2017,Bangladesh,True,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST226,1,1,99.94,0.36,True,True,True,True,True
+NHP,562.63876,Escherichia coli strain RH-024-MS,GCA_014216555.1,human feces,2017,Bangladesh,False,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST10,1,1,99.97,0.25,True,True,True,True,True
+NHP,562.63879,Escherichia coli strain RH-045-MS,GCA_014216715.1,human feces,2017,Bangladesh,True,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST226,1,1,99.67,0.36,True,True,True,True,True
+NHP,562.63882,Escherichia coli strain RH-048-MS,GCA_014216775.1,human feces,2017,Bangladesh,True,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST224,1,1,94.0,0.39,True,True,False,False,False
+NHP,562.63888,Escherichia coli strain RM-065-MS,GCA_014216915.1,human feces,2017,Bangladesh,True,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST2705,1,1,99.97,0.04,True,True,True,True,True
+NHP,562.63896,Escherichia coli strain RM-103-CS,GCA_014217075.1,human feces,2017,Bangladesh,True,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST1290,1,1,92.23,0.07,True,True,False,False,False
+NHP,562.63897,Escherichia coli strain RM-103-MS,GCA_014217095.1,human feces,2017,Bangladesh,True,PRJNA607650,Illumina NextSeq,Illumina,abyss,ST1290,1,1,96.42,0.1,True,True,False,False,False
+HP,562.64260,Escherichia coli strain N18-04097,GCA_014189395.1,rectum,2018,Canada,False,PRJNA534306,Illumina NextSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST10,2,1,99.97,0.23,True,True,True,True,True
+NHP,562.66551,Escherichia coli strain G8,GCA_014295215.1,feces from healthy individual,1954,Germany,True,PRJNA650131,Oxford Nanopore MiniION,ONT,unicycler,ST10,4,1,99.97,0.04,True,True,True,True,True
+NHP,562.66552,Escherichia coli strain G4/9,GCA_014295255.1,feces from healthy individual,1954,Germany,True,PRJNA650131,Oxford Nanopore MiniION,ONT,unicycler,ST10,2,1,99.37,0.07,True,True,True,True,True
+NHP,562.66553,Escherichia coli strain G3/10,GCA_014295275.1,feces from healthy individual,1954,Germany,False,PRJNA650131,Oxford Nanopore MiniION,ONT,unicycler,ST472,8,1,99.93,1.56,True,True,True,True,True
+NHP,562.66554,Escherichia coli strain G5,GCA_014295295.1,feces from healthy individual,1954,Germany,True,PRJNA650131,Oxford Nanopore MiniION,ONT,unicycler,ST10,8,1,99.97,0.12,True,True,True,True,True
+NHP,562.66555,Escherichia coli strain G1/2,GCA_014295315.1,feces from healthy individual,1954,Germany,False,PRJNA650131,Oxford Nanopore MiniION,ONT,unicycler,ST10,1,1,99.97,0.04,True,True,True,True,True
+HP,562.66742,Escherichia coli strain EC931,GCA_014522225.1,urine,2017-02-10,China,False,PRJNA608094,Illumina HiSeq; Oxford Nanopore MiniION,Illumina+ONT,spades,ST773,14,1,99.97,0.04,True,True,True,True,False
+HP,562.66743,Escherichia coli strain UPEC_U013,GCA_014522245.1,urine,2014-11-03,Taiwan,False,PRJNA643643,Illumina MiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST73,1,1,99.97,0.08,True,True,True,True,True
+HP,562.66849,Escherichia coli strain DA61218,GCA_014541045.1,,2017-02,Sweden,False,PRJNA662022,Illumina MiSeq,Illumina,clc ngs cell,ST73,2,1,99.87,0.08,True,True,True,True,True
+HP,562.66854,Escherichia coli strain M11957,GCA_014656605.1,feces,2019,Australia,False,PRJNA662169,Illumina NextSeq; Oxford Nanopore GridION,Illumina+ONT,flye,ST69,2,1,99.97,0.12,True,True,True,True,True
+HP,562.66855,Escherichia coli strain M00057,GCA_014656625.1,feces,2020,Australia,False,PRJNA662169,Illumina NextSeq; Oxford Nanopore GridION,Illumina+ONT,flye,ST69,2,1,99.97,0.12,True,True,True,True,True
+HP,562.66856,Escherichia coli strain HUE1,GCA_014679325.1,urinary catheter,2008,,False,PRJDB10417,Illumina MiSeq; Nanopore MinION,Illumina+ONT,unicycler,ST48,6,1,99.97,0.11,True,True,True,True,True
+HP,562.66875,Escherichia coli strain JS316,GCA_014826015.1,rectal swab,2019-12,Germany,False,PRJNA644256,Illumina; Oxford Nanopore,Illumina+ONT,unicycler,ST410,6,1,99.93,0.5,True,True,True,True,True
+HP,562.66917,Escherichia coli strain UTI89,GCA_014858525.1,urine pellicle,2018-09-20,India,False,PRJNA664911,Illumina MiSeq,Illumina,abyss,ST95,1,1,99.97,0.12,True,True,True,True,True
+HP,562.67171,Escherichia coli strain 188B,GCA_014898615.1,"blood culture, ankara",2018-02-12,Turkey,False,PRJNA666802,IonTorrent,ONT,bowtie 2,ST405,3,1,98.77,0.09,True,True,False,False,False
+HP,562.67172,Escherichia coli strain 188,GCA_014898635.1,blood sample,2018-06-12,Turkey,False,PRJNA666802,IonTorrent,ONT,bowtie 2,ST38,3,1,98.79,0.09,True,True,False,False,False
+HP,562.67248,Escherichia coli strain M7424,GCA_014962565.1,feces,2014,Australia,False,PRJNA662169,Oxford Nanopore GridION; Illumina NextSeq,Illumina+ONT,flye,ST69,4,1,99.97,0.09,True,True,True,True,True
+NHP,562.68395,Escherichia coli strain G6/7,GCA_014295235.1,feces from healthy individual,1954,Germany,False,PRJNA650131,Oxford Nanopore MiniION,ONT,unicycler,ST10,4,1,99.97,0.04,True,True,True,True,True
+HP,562.68765,Escherichia coli strain 1EC213,GCA_016432785.1,,2018-07-31,Ghana,False,PRJNA473419,Illumina MiSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST940,7,1,99.97,0.56,True,True,True,True,True
+HP,562.68766,Escherichia coli strain 1EC187,GCA_016432805.1,,2018-02-16,Ghana,False,PRJNA473419,Illumina MiSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST410,5,1,99.93,1.05,True,True,True,True,True
+HP,562.69512,Escherichia coli strain QEC11-421,GCA_016446335.1,sputum,2011,China,False,PRJNA604918,Illumina HiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST48,6,1,99.97,0.04,True,True,True,True,True
+HP,562.70502,Escherichia coli strain RIVM_C030256,GCA_016775805.1,,2019,Netherlands,True,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST69,1,1,99.97,0.09,True,True,True,True,True
+HP,562.70503,Escherichia coli strain RIVM_C029952,GCA_016775825.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.67,0.09,True,True,True,True,True
+HP,562.70504,Escherichia coli strain RIVM_C018567,GCA_016775845.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.04,True,True,True,True,True
+HP,562.70505,Escherichia coli strain RIVM_C030300,GCA_016775865.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70506,Escherichia coli strain RIVM_C030453,GCA_016775885.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70507,Escherichia coli strain RIVM_C029951,GCA_016775965.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.13,True,True,True,True,True
+HP,562.70508,Escherichia coli strain RIVM_C030371,GCA_016775985.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.09,True,True,True,True,True
+HP,562.70509,Escherichia coli strain RIVM_C029324,GCA_016775925.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.70510,Escherichia coli strain RIVM_C029020,GCA_016775945.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.09,True,True,True,True,True
+HP,562.70511,Escherichia coli strain RIVM_C030443,GCA_016775905.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST69,1,1,99.97,0.09,True,True,True,True,True
+HP,562.70512,Escherichia coli strain RIVM_C028568,GCA_016776145.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.83,0.39,True,True,True,True,True
+HP,562.70513,Escherichia coli strain RIVM_C029033,GCA_016776165.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70514,Escherichia coli strain RIVM_C029494,GCA_016776005.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST1722,1,1,99.97,0.04,True,True,True,True,True
+HP,562.70515,Escherichia coli strain RIVM_C028613,GCA_016776085.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.04,True,True,True,True,True
+HP,562.70516,Escherichia coli strain RIVM_C017997,GCA_016776065.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70517,Escherichia coli strain RIVM_C018563,GCA_016776045.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70518,Escherichia coli strain RIVM_C028497,GCA_016776125.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.70519,Escherichia coli strain RIVM_C018576,GCA_016776265.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST69,1,1,99.97,0.09,True,True,True,True,True
+HP,562.70520,Escherichia coli strain RIVM_C029042,GCA_016776105.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70521,Escherichia coli strain RIVM_C028536,GCA_016776245.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70522,Escherichia coli strain RIVM_C028724,GCA_016776225.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.70523,Escherichia coli strain RIVM_C017887,GCA_016776305.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.70524,Escherichia coli strain RIVM_C028620,GCA_016776285.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.70525,Escherichia coli strain RIVM_C018220,GCA_016776385.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70526,Escherichia coli strain RIVM_C030197,GCA_016776025.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70527,Escherichia coli strain RIVM_C028803,GCA_016776205.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.74,0.04,True,True,True,True,True
+HP,562.70528,Escherichia coli strain RIVM_C018249,GCA_016776365.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST349,1,1,99.97,0.16,True,True,True,True,True
+HP,562.70529,Escherichia coli strain RIVM_C028786,GCA_016776185.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.70530,Escherichia coli strain RIVM_C018583,GCA_016776325.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.04,True,True,True,True,True
+HP,562.70531,Escherichia coli strain RIVM_C018404,GCA_016776345.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST940,1,1,99.97,0.04,True,True,True,True,True
+HP,562.70532,Escherichia coli strain RIVM_C018699,GCA_016779865.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70533,Escherichia coli strain RIVM_C011532,GCA_016780285.1,,2016,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST361,1,1,99.93,0.2,True,True,True,True,True
+HP,562.70534,Escherichia coli strain RIVM_C012087,GCA_016780415.1,,2016,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70536,Escherichia coli strain RIVM_C018707,GCA_016780575.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.70596,Escherichia coli strain RIVM_C036689,GCA_016801475.1,,2019,Netherlands,False,PRJNA691727,Oxford Nanopore MiniION,ONT,unicycler,unknown,1,1,99.62,0.1,True,True,True,True,True
+HP,562.70601,Escherichia coli strain RUT3575,GCA_016803855.1,rectal swab of patient hospitalized for an unrelated disease,2018-11,Spain,False,PRJNA577622,Illumina Miseq andOxford Nanopore MiniION,Illumina+ONT,unicycler,ST410,5,1,99.93,0.23,True,True,True,True,True
+HP,562.70602,Escherichia coli strain FHI_NMBU_11,GCA_016803875.1,feces,2012-12,Norway,True,PRJNA362852,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST25,6,1,99.93,0.73,True,True,True,True,True
+HP,562.70603,Escherichia coli strain FHI_NMBU_10,GCA_016803915.1,feces,2012-12,Norway,False,PRJNA593384,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST829,7,1,99.93,0.45,True,True,True,True,True
+HP,562.71815,Escherichia coli strain ESC53083,GCA_016939795.1,stool,2019-09-19,Czech Republic,False,PRJNA700516,PacBio Sequel,PacBio,microbial assembly,ST131,7,1,99.92,0.33,True,True,True,True,True
+NHP,562.71836,Escherichia coli strain 99COLEC,GCA_017088405.1,feces,2019-02,Singapore,True,PRJNA599529,Illumina NovaSeq Oxford Nanopore MiniION,Illumina+ONT,unicycler,unknown,4,1,99.97,0.04,True,True,True,True,True
+NHP,562.71837,Escherichia coli strain 40EC,GCA_017088445.1,feces,2019-02,Singapore,True,PRJNA599529,Illumina NovaSeq Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST4088,10,1,99.93,0.31,True,True,True,True,True
+NHP,562.71838,Escherichia coli strain 88COLEC,GCA_017088425.1,feces,2019-02,Singapore,False,PRJNA599529,Illumina NovaSeq Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST1011,8,1,99.97,0.52,True,True,True,True,True
+NHP,562.71839,Escherichia coli strain 65COLEC,GCA_017088465.1,feces,2019-02,Singapore,False,PRJNA599529,Illumina NovaSeq Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST2705,6,1,99.97,0.08,True,True,True,True,True
+NHP,562.71840,Escherichia coli strain 30COLEC,GCA_017088485.1,feces,2019-02,Singapore,False,PRJNA599529,Illumina NovaSeq Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST2325,5,1,99.97,0.19,True,True,True,True,True
+HP,562.72254,Escherichia coli strain IR53017,GCA_017310445.1,,2015-07-01,China,False,PRJNA672237,Illumina HiSeq,Illumina,soapdenovo,ST648,5,1,99.18,1.07,True,True,True,True,True
+HP,562.72316,Escherichia coli strain EcPNK004,GCA_017352035.1,urine,2017-08,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST393,2,1,99.97,0.04,True,True,True,True,True
+HP,562.72317,Escherichia coli strain EcPNK006,GCA_017352055.1,urine,2017-08,USA,True,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST46,3,1,99.67,0.04,True,True,True,True,True
+HP,562.72318,Escherichia coli strain EcPF20,GCA_017352075.1,urine,2018-08,USA,False,PRJNA636382,"Illumina NextSeq, ONT MinION",Illumina+ONT,unicycler,ST58,3,1,99.93,0.1,True,True,True,True,True
+HP,562.72349,Escherichia coli strain UPEC129,GCA_017356665.1,urine,2011,Japan,False,PRJNA669570,PacBio RSII; Illumina HiSeq,Illumina+PacBio,unicycler,ST95,3,1,99.97,0.39,True,True,True,True,True
+HP,562.73338,Escherichia coli strain AR Bank #0346,GCA_017579865.1,missing,,,False,PRJNA554345,PacBio RSII; PacBio Sequel; Illumina,Illumina+PacBio,canu,ST744,3,1,99.3,0.04,True,True,True,True,True
+HP,562.74604,Escherichia coli strain EC-JS426,GCA_017743075.1,rectal swab,2013,Germany,False,PRJNA644256,Illumina; Oxford Nanopore,Illumina+ONT,unicycler,ST448,3,1,99.93,0.1,True,True,True,True,True
+NHP,562.74672,Escherichia coli strain SCU-101,GCA_017815815.1,rectal swab from healthy college student,2015,USA,False,PRJNA624897,"Illumina MiSeq, Oxford Nanopore MiniION",Illumina+ONT,unicycler,ST1262,4,1,99.97,0.08,True,True,True,True,True
+HP,562.74679,Escherichia coli strain ECONC427,GCA_017869465.1,urine,2019-03,USA,False,PRJNA704692,Oxford Nanopore MinION,ONT,flye,unknown,4,1,99.64,0.09,True,True,True,True,True
+HP,562.74744,Escherichia coli strain C5,GCA_018064225.1,cerebrospinal fluid from newborn infant,1975,,False,PRJNA719409,Oxford Nanopore GridION,ONT,flye,ST95,2,1,99.12,0.08,True,True,True,True,True
+HP,562.74746,Escherichia coli strain 2547,GCA_018075305.1,sputum,2018-02-08,China,False,PRJNA720498,PacBio,PacBio,clc ngs cell,ST131,3,1,99.97,0.33,True,True,True,True,True
+HP,562.74747,Escherichia coli strain EC2341,GCA_018075285.1,pus,2017-10-21,China,False,PRJNA720492,PacBio,PacBio,clc ngs cell,ST410,4,1,99.59,0.26,True,True,True,True,True
+HP,562.74755,Escherichia coli strain 3347558,GCA_018128405.1,rectal swab,2020,Switzerland,False,PRJNA698767,Illumina NovaSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST69,7,1,99.97,0.3,True,True,True,True,True
+HP,562.75631,Escherichia coli strain PK5074,GCA_017903455.1,urine sample,2019-12-17,Pakistan,False,PRJNA719724,Illumina HiSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST48,6,1,99.97,0.73,True,True,True,True,True
+HP,562.75650,Escherichia coli strain 179,GCA_018208275.1,"blood culture, ankara",2018-05-12,Turkey,False,PRJNA666983,IonTorrent,ONT,bowtie 2,ST46,3,1,99.25,0.04,True,True,True,True,True
+HP,562.75651,Escherichia coli strain 91A,GCA_018208335.1,"blood culture, ankara",2018-08-01,Turkey,False,PRJNA666983,IonTorrent,ONT,bowtie 2,ST405,3,1,98.71,0.09,True,True,False,False,False
+HP,562.75652,Escherichia coli strain 179A,GCA_018208295.1,"blood culture, ankara",2018-05-12,Turkey,False,PRJNA666802,IonTorrent,ONT,bowtie 2,ST46,3,1,99.25,0.04,True,True,True,True,True
+HP,562.75653,Escherichia coli strain 71,GCA_018208315.1,"blood culture, ankara",2018-08-01,Turkey,False,PRJNA666983,IonTorrent,ONT,bowtie 2,ST405,3,1,98.77,0.09,True,True,False,False,False
+HP,562.76357,Escherichia coli strain Survcare253,GCA_018771465.1,"urine, catheter urine",2019,Germany,False,PRJNA732846,Illumina NextSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST2851,7,1,99.93,0.59,True,True,True,True,True
+HP,562.76358,Escherichia coli strain Survcare045,GCA_018771545.1,skin swab,2018,Germany,False,PRJNA732846,Illumina NextSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST167,10,1,99.67,0.15,True,True,True,True,True
+HP,562.76359,Escherichia coli strain Survcare321,GCA_018771585.1,"urine, catheter urine",2019,Germany,False,PRJNA732846,Illumina NextSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST405,4,1,99.67,0.14,True,True,True,True,True
+HP,562.76453,Escherichia coli strain E2,GCA_018884065.1,ascitic fluid,2015,Egypt,False,PRJNA577622,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST410,5,1,99.93,0.23,True,True,True,True,True
+HP,562.76454,Escherichia coli strain B7A,GCA_018884265.1,stool,,,False,PRJNA521509,PacBio RSII,PacBio,hgap,ST94,5,1,99.97,0.11,True,True,True,True,True
+HP,562.76455,Escherichia coli strain WS3294A,GCA_018884305.1,stool,,Egypt,False,PRJNA521509,PacBio RSII,PacBio,canu,ST2484,3,1,99.97,0.19,True,True,True,True,True
+HP,562.76456,Escherichia coli strain WS4437A-1,GCA_018884325.1,stool,,Saudi Arabia,False,PRJNA521509,PacBio RSII,PacBio,canu,ST10,4,1,99.97,0.25,True,True,True,True,True
+HP,562.76457,Escherichia coli strain E7476,GCA_018884285.1,stool,,South Africa,False,PRJNA521509,PacBio RSII,PacBio,canu,ST58,2,1,99.93,0.26,True,True,True,True,True
+HP,562.76458,Escherichia coli strain 025542-1,GCA_018884345.1,stool,,Bangladesh,False,PRJNA521509,PacBio RSII,PacBio,canu,ST173,4,1,99.93,0.3,True,True,True,True,True
+HP,562.76459,Escherichia coli strain E275 a,GCA_018884485.1,stool,,Chile,False,PRJNA521509,PacBio RSII,PacBio,canu,ST4121,5,1,99.97,0.42,True,True,True,True,True
+HP,562.76460,Escherichia coli strain TW10722,GCA_018884385.1,stool,,Guinea-Bissau,False,PRJNA521509,PacBio RSII,PacBio,canu,ST443,5,1,99.62,1.61,True,True,True,True,True
+HP,562.76461,Escherichia coli strain E2528-C1,GCA_018884505.1,stool,,,False,PRJNA521509,PacBio RSII,PacBio,hgap,ST1312,4,1,99.82,0.04,True,True,True,True,True
+HP,562.76462,Escherichia coli strain WS1933D,GCA_018884365.1,stool,,Egypt,False,PRJNA521509,PacBio RSII,PacBio,canu,unknown,5,1,99.97,0.59,True,True,True,True,True
+HP,562.76463,Escherichia coli strain TW10598,GCA_018884405.1,stool,,Guinea-Bissau,True,PRJNA521509,PacBio RSII,PacBio,canu,ST4,4,1,99.97,0.84,True,True,True,True,True
+HP,562.76464,Escherichia coli strain TD225-C4,GCA_018884465.1,stool,,Mexico,False,PRJNA521509,PacBio RSII,PacBio,canu,ST410,5,1,99.93,0.62,True,True,True,True,True
+HP,562.76465,Escherichia coli strain WS0115A,GCA_018884565.1,stool,,Egypt,False,PRJNA521509,PacBio RSII,PacBio,canu,ST2368,2,1,99.97,0.19,True,True,True,True,True
+HP,562.76466,Escherichia coli strain DS26-1,GCA_018884545.1,stool,,Saudi Arabia,False,PRJNA521509,PacBio RSII,PacBio,canu,ST423,3,1,99.96,0.62,True,True,True,True,True
+HP,562.76467,Escherichia coli strain B2C,GCA_018884525.1,stool,,Viet Nam,False,PRJNA521509,PacBio RSII,PacBio,canu,ST4,5,1,99.97,0.92,True,True,True,True,True
+HP,562.76468,Escherichia coli strain LSN03-016011/A,GCA_018884585.1,stool,,Turkey,False,PRJNA521509,PacBio RSII,PacBio,hgap,ST88,2,1,99.93,0.26,True,True,True,True,True
+HP,562.77177,Escherichia coli strain ST865,GCA_019091005.1,diarrhea from outbreaks of food poisoning,2019-05-29,China,False,PRJNA739030,PacBio; Illumina HiSeq,Illumina+PacBio,unicycler,unknown,3,1,99.93,0.1,True,True,True,True,True
+HP,562.78000,Escherichia coli strain EC45,GCA_019355475.1,,2016,Ghana,False,PRJNA473419,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST410,5,1,99.93,0.77,True,True,True,True,True
+HP,562.78001,Escherichia coli strain Ec42,GCA_019355455.1,,2016,Ghana,False,PRJNA473419,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST617,6,1,99.67,0.89,True,True,True,True,True
+HP,562.78002,Escherichia coli strain Ec55,GCA_019355495.1,,2016,Ghana,False,PRJNA473419,Oxford Nanopore MiniION; Illumina MiSeq,Illumina+ONT,unicycler,ST131,5,1,99.97,0.33,True,True,True,True,True
+HP,562.78020,Escherichia coli strain M70,GCA_019428565.1,"human, urinary tract infection",2010,Czech Republic,False,PRJNA748602,Illumina MiSeq; PacBio Sequel,Illumina+PacBio,smrt link,ST131,1,1,99.97,0.37,True,True,True,True,True
+HP,562.78024,Escherichia coli strain M45,GCA_019428585.1,"human, urinary tract infection",2010,Czech Republic,False,PRJNA748602,Illumina MiSeq; PacBio Sequel,Illumina+PacBio,smrt link,ST131,1,1,99.97,0.37,True,True,True,True,True
+HP,562.78026,Escherichia coli strain M24,GCA_019428605.1,"human, urinary tract infection",2009,Czech Republic,False,PRJNA748602,Illumina MiSeq; PacBio Sequel,Illumina+PacBio,smrt link,ST131,1,1,99.97,0.37,True,True,True,True,True
+HP,562.78042,Escherichia coli strain L3452210II,GCA_019434375.1,rectal swab,2021-04,Switzerland,False,PRJNA735932,Oxford Nanopore MinION; Illumina NovaSeq,Illumina+ONT,unicycler,ST410,5,1,99.93,0.16,True,True,True,True,True
+HP,562.78057,Escherichia coli strain PK5086,GCA_019443365.1,missing,2019-12-23,Pakistan,False,PRJNA750217,Illumina HiSeq; Oxford Nanopore MinION,Illumina+ONT,unicycler,ST410,5,1,99.93,0.16,True,True,True,True,True
+HP,562.78059,Escherichia coli strain UPEC-455U/190220,GCA_019443605.1,biopsy of human bladder epithelium; bladder epithelial biopsy from 60-year-old female patient with recurrent urinary tract infection,2019-02-20,Mexico,False,PRJNA610084,Illumina HiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST1193,6,1,99.97,0.39,True,True,True,True,True
+HP,562.78060,Escherichia coli strain UPEC-774U/190308,GCA_019443685.1,biopsy of human bladder epithelium; bladder epithelial biopsy from 50-year-old female patient with recurrent urinary tract infection,2019-03-08,Mexico,False,PRJNA610084,Illumina HiSeq; Oxford Nanopore MiniION,Illumina+ONT,unicycler,ST1193,5,1,99.97,0.39,True,True,True,True,True
+HP,562.78282,Escherichia coli strain 31HGR-CBG,GCA_019614135.1,urine,2018,Mexico,False,PRJNA749581,Illumina MiniSeq,Illumina,megahit,ST44,2,1,99.55,0.19,True,True,True,True,True
+HP,562.78283,Escherichia coli strain ST866,GCA_019614825.1,outbreaks of food poisoning,2019-05-28,China,False,PRJNA739030,PacBio; Illumina HiSeq,Illumina+PacBio,unicycler,unknown,3,1,99.93,0.1,True,True,True,True,True
+HP,562.78338,Escherichia coli strain Ec1079,GCA_019720795.1,urine,2015,Ghana,True,PRJNA473419,Oxford Nanopore; MGI DNBSEQ-G400FAST,ONT,unicycler,ST410,5,1,99.93,0.56,True,True,True,True,True
+HP,562.79122,Escherichia coli strain SCAID URN1-2021 (19/278) strain SCAID URN1-2021 (19/278) strain SCAID URN1-2021 (19/278),GCA_019915505.1,urine,2021-03-26,Kazakhstan,False,PRJNA754843,PacBio Sequel,PacBio,canu,unknown,3,1,99.97,0.39,True,True,True,True,True
+HP,562.79123,Escherichia coli strain SCAID WND1-2021 (1/128) strain SCAID WND1-2021 (1/128) strain SCAID WND1-2021 (1/128),GCA_019915525.1,swab from wound,2021-02-16,Kazakhstan,False,PRJNA754843,PacBio Sequel,PacBio,canu,ST131,2,1,99.97,1.07,True,True,True,True,True
+HP,562.79124,Escherichia coli strain SCAID WND2-2021 (3/145) strain SCAID WND2-2021 (3/145) strain SCAID WND2-2021 (3/145),GCA_019915545.1,swab from wound,2021-02-16,Kazakhstan,False,PRJNA754843,PacBio Sequel,PacBio,canu,ST69,4,1,99.97,0.09,True,True,True,True,True
+HP,562.79210,Escherichia coli strain FUJ80154,GCA_019973795.1,,2019-08-21,Japan,False,PRJDB11569,MiSeq; MinION,Illumina+ONT,unicycler,ST648,7,1,99.97,0.85,True,True,True,True,True
+HP,562.79211,Escherichia coli strain FUJ80155,GCA_019973815.1,,2019-09-25,Japan,False,PRJDB11569,MiSeq; MinION,Illumina+ONT,unicycler,ST648,8,1,99.93,0.79,True,True,True,True,True
+HP,562.86574,Escherichia coli strain SCPM-O-B-9427,GCA_020808965.1,feces,2018-07-30,Russia,False,PRJNA269675,Oxford Nanopore MinION; Illumina MiSeq,Illumina+ONT,unicycler,ST678,6,1,99.93,0.49,True,True,True,True,True
+HP,562.86576,Escherichia coli strain EH41 strain not applicable,GCA_020809385.1,feces,2002,,False,PRJNA548004,"Oxford Nanopore MinION, Illumina MiSeq",Illumina+ONT,spades,unknown,3,1,99.93,0.23,True,True,True,True,True
+HP,562.86743,Escherichia coli strain RIVM_C039629,GCA_020883235.1,,2021,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,2,1,99.97,0.69,True,True,True,True,True
+HP,562.86744,Escherichia coli strain RIVM_C039227,GCA_020883255.1,,2021,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,2,1,99.97,0.69,True,True,True,True,True
+HP,562.86745,Escherichia coli strain RIVM_C039205,GCA_020883275.1,,2021,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,2,1,99.97,0.39,True,True,True,True,True
+HP,562.86746,Escherichia coli strain RIVM_C037884,GCA_020883295.1,,2020,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.86747,Escherichia coli strain RIVM_C037794,GCA_020883315.1,,2020,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.86748,Escherichia coli strain RIVM_C037791,GCA_020883335.1,,2020,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.86749,Escherichia coli strain RIVM_C037166,GCA_020883355.1,,2020,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.43,True,True,True,True,True
+HP,562.86750,Escherichia coli strain RIVM_C037134,GCA_020883375.1,,2020,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.86751,Escherichia coli strain RIVM_C036569,GCA_020883395.1,,2020,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,1,1,99.97,0.39,True,True,True,True,True
+HP,562.86845,Escherichia coli strain 127,GCA_905332355.1,hospital universitari germans trias i pujol (badalona),2018,,False,PRJEB42440,unknown,unknown,unknown,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.86846,Escherichia coli strain 127,GCA_905332365.1,hospital universitario son de espases (palma de mallorca),2018,,True,PRJEB42440,unknown,unknown,unknown,ST127,1,1,99.97,0.07,True,True,True,True,True
+HP,562.88798,Escherichia coli strain RIVM_C019217,GCA_020971745.1,,2019,,False,PRJNA774636,Oxford Nanopore MiniION,ONT,unicycler,ST38,2,1,99.97,0.69,True,True,True,True,True
+HP,562.89934,Escherichia coli STO_Bone2,GCA_021498145.1,bone infection of foot,2005-01-01,Sweden,False,PRJNA634765,PacBio RSII,PacBio,hgap,ST405,5,1,99.97,0.19,True,True,True,True,True
+HP,562.89935,Escherichia coli STO_Bone1B,GCA_021498165.1,bone infection of foot,2005-01-01,Sweden,False,PRJNA634765,PacBio RSII,PacBio,hgap,ST940,4,1,99.97,0.04,True,True,True,True,True
+HP,562.91930,Escherichia coli EC12,GCA_021378315.1,stool,2020-06-20,South Korea,False,PRJNA701164,Oxford Nanopore MinION; Illumina NovaSeq,Illumina+ONT,unicycler,ST583,3,1,99.79,0.04,True,True,True,True,True
+HP,562.91935,Escherichia coli UCS1,GCA_021383885.1,urine (recurrent uti),2019-03-17,USA,False,PRJNA765452,Illumina MiSeq,Illumina,geneious,ST131,1,1,99.97,0.37,True,True,True,True,True
+HP,562.91936,Escherichia coli UCS1.1,GCA_021383905.1,urine (asymptomatic uti),2020-05-19,USA,False,PRJNA765452,Illumina MiSeq,Illumina,geneious,ST131,1,1,99.97,0.37,True,True,True,True,True
+HP,562.92062,Escherichia coli B379,GCA_021441985.1,pus,2021-08-02,China,False,PRJNA515159,Illumina NovaSeq; Oxford Nanopore GridION,Illumina+ONT,unicycler,ST746,6,1,99.97,0.33,True,True,True,True,True
+HP,562.93985,Escherichia coli elppa1,GCA_021655655.1,blood,2019-10,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST95,5,1,99.97,0.99,True,True,True,True,True
+HP,562.94069,Escherichia coli NDM4,GCA_020149605.1,pelvic abcsess,2020,USA,False,PRJNA762553,Oxford Nanopore MiniION + Illumina MiSeq,Illumina+ONT,canu,ST167,3,1,99.67,0.09,True,True,True,True,True
+HP,562.94070,Escherichia coli NDM5,GCA_020149625.1,urine,2020,USA,False,PRJNA762553,Oxford Nanopore MiniION + Illumina MiSeq,Illumina+ONT,canu,ST167,5,1,99.67,0.33,True,True,True,True,True
+HP,562.94071,Escherichia coli NDM1,GCA_020149645.1,blood,2020,USA,False,PRJNA762553,Oxford Nanopore MiniION + Illumina MiSeq,Illumina+ONT,canu,ST90,9,1,99.93,0.1,True,True,True,True,True
+HP,562.94073,Escherichia coli NDM2,GCA_020149665.1,blood,2020,USA,False,PRJNA762553,Oxford Nanopore MiniION + Illumina MiSeq,Illumina+ONT,canu,ST10,4,1,99.67,0.45,True,True,True,True,True
+HP,562.94075,Escherichia coli NDM3,GCA_020149685.1,urine,2020,USA,True,PRJNA762553,Oxford Nanopore MiniION + Illumina MiSeq,Illumina+ONT,canu,ST167,4,1,99.67,0.09,True,True,True,True,True
+HP,562.94076,Escherichia coli NDM6,GCA_020149705.1,urine,2020,USA,False,PRJNA762553,Oxford Nanopore MiniION + Illumina MiSeq,Illumina+ONT,canu,ST167,5,1,99.31,0.98,True,True,True,True,True
+HP,562.94146,Escherichia coli NEC1,GCA_022029835.1,blood,2020-08-31,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST1284,1,1,99.37,0.04,True,True,True,True,True
+HP,562.94147,Escherichia coli NEC3,GCA_022029855.1,blood,2020-07-12,India,True,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST167,1,1,98.48,0.04,True,True,False,False,False
+HP,562.94148,Escherichia coli NEC4,GCA_022029875.1,blood,2019-10-20,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST361,1,1,99.93,0.14,True,True,True,True,True
+HP,562.94151,Escherichia coli NEC5,GCA_022029895.1,blood,2020-11-22,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST405,1,1,99.97,0.09,True,True,True,True,True
+HP,562.94155,Escherichia coli NEC6,GCA_022029915.1,blood,2020-09-01,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST127,1,1,99.81,0.07,True,True,True,True,True
+HP,562.94156,Escherichia coli NEC8,GCA_022029935.1,blood,2019-09-20,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST424,1,1,99.93,0.1,True,True,True,True,True
+HP,562.94157,Escherichia coli NEC10,GCA_022029955.1,blood,2020-09-02,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST167,1,1,99.31,0.04,True,True,True,True,True
+HP,562.94158,Escherichia coli NEC11,GCA_022029975.1,blood,2019-10-02,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST2851,1,1,99.52,0.1,True,True,True,True,True
+HP,562.94159,Escherichia coli NEC12,GCA_022029995.1,blood,2019-10-28,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,unknown,1,1,96.4,0.06,True,True,False,False,False
+HP,562.94160,Escherichia coli NEC13,GCA_022030015.1,blood,2020-11-18,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST450,1,1,99.91,0.1,True,True,True,True,True
+HP,562.94161,Escherichia coli NEC2,GCA_022030035.1,blood,2020-08-29,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST2851,1,1,99.52,0.1,True,True,True,True,True
+HP,562.94162,Escherichia coli NEC9,GCA_022030055.1,blood,2019-11-26,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST361,1,1,99.93,0.14,True,True,True,True,True
+HP,562.94163,Escherichia coli NEC14,GCA_022030995.1,blood,2019-12-23,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST131,1,1,99.97,0.33,True,True,True,True,True
+HP,562.94164,Escherichia coli NEC16,GCA_022031015.1,blood,2020-09-02,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST69,1,1,99.97,0.09,True,True,True,True,True
+HP,562.94165,Escherichia coli NEC17,GCA_022031035.1,blood,2020-03-15,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST405,1,1,99.97,0.39,True,True,True,True,True
+HP,562.94166,Escherichia coli NEC18,GCA_022031055.1,blood,2020-10-17,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST131,1,1,99.81,0.48,True,True,True,True,True
+HP,562.94167,Escherichia coli NEC19,GCA_022031075.1,blood,2020-08-24,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST73,1,1,99.97,0.08,True,True,True,True,True
+HP,562.94168,Escherichia coli NEC20,GCA_022031095.1,blood,2020-11-12,India,False,PRJNA790696,Illumina HiSeq,Illumina,unicycler,ST69,1,1,99.97,0.09,True,True,True,True,True
+HP,562.94172,Escherichia coli elppa10,GCA_020827555.1,blood,2019-12,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST58,3,1,99.93,0.65,True,True,True,True,True
+HP,562.94173,Escherichia coli elppa9,GCA_020827575.1,blood,2019-04,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST405,10,1,99.97,0.45,True,True,True,True,True
+HP,562.94174,Escherichia coli elppa8,GCA_020827595.1,blood,2019-04,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST167,6,1,99.52,0.65,True,True,True,True,True
+HP,562.94175,Escherichia coli elppa6,GCA_020827615.1,blood,2019-01,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST58,6,1,99.93,0.91,True,True,True,True,True
+HP,562.94176,Escherichia coli elppa5,GCA_020827635.1,blood,2019-11,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST405,9,1,99.97,0.04,True,True,True,True,True
+HP,562.94177,Escherichia coli elppa4,GCA_020827655.1,blood,2019-08,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST349,5,1,99.97,0.15,True,True,True,True,True
+HP,562.94178,Escherichia coli elppa2,GCA_020827895.1,blood,2019-10,Taiwan,False,PRJNA610462,Oxford Nanopore,ONT,flye,ST1485,4,1,99.42,0.14,True,True,True,True,True
+HP,562.94312,Escherichia coli STO_Bone4,GCA_021559635.1,bone infection of foot,2013-06-09,Sweden,False,PRJNA634765,PacBio RSII,PacBio,hgap,unknown,6,1,98.19,1.3,True,True,False,False,False
+HP,562.94317,Escherichia coli STO_Bone7,GCA_021562195.1,bone infection of foot,2015-10-24,Sweden,False,PRJNA634765,PacBio RSII,PacBio,hgap,unknown,5,1,98.35,0.6,True,True,False,False,False
+HP,562.96053,Escherichia coli 131,GCA_022569795.1,hospital,2017,South Africa,False,PRJNA773238,Illumina MiSeq,Illumina,spades,ST131,1,1,99.97,0.67,True,True,True,True,True
+HP,562.96077,Escherichia coli EC-14-2-9,GCA_022605345.1,sputum,2014-12-19,China,False,PRJNA814402,Illumina MiSeq,Illumina,clc ngs cell,ST167,6,1,99.67,0.24,True,True,True,True,True
+NHP,562.96286,Escherichia coli H3,GCA_022492975.1,feces,2000,Mexico,False,PRJNA293615,PacBio,PacBio,hgap,ST10,1,1,99.97,0.04,True,True,True,True,True
+NHP,562.96289,Escherichia coli H2,GCA_022493015.1,feces,1999,Mexico,True,PRJNA293615,PacBio,PacBio,hgap,ST641,1,1,99.89,0.04,True,True,True,True,True
+HP,569579.3,Escherichia coli NU14 strain NU14,GCF_002024865.1,urine,1986,USA,False,PRJNA373796,PacBio,PacBio,hgap3,ST95,1,1,100.0,0.0,True,True,True,True,True
+HP,577675.3,Escherichia coli O91:H21 strain FWSEC0008,GCA_005037775.2,clinical: human (homo sapiens),1989,Germany,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST442,2,1,99.93,0.1,True,True,True,True,True
+HP,585055.56,Escherichia coli 55989,GCA_003028695.1,urine,2016-12-06,Pakistan,False,PRJNA389368,Illumina MiSeq,Illumina,spades,ST131,1,1,100.0,0.0,True,True,True,True,True
+HP,83333.442,Escherichia coli K-12 strain MG655,GCA_003028735.1,urine,2016-12-06,Pakistan,False,PRJNA389368,Illumina MiSeq,Illumina,spades,ST453,1,1,100.0,0.4,True,True,True,True,True
+HP,83334.221,Escherichia coli O157:H7,GCA_002259555.1,fecal sample,,USA,False,PRJNA395316,PacBio,PacBio,celera assembler,ST11,4,3,100.0,0.0,True,True,True,False,False
+HP,83334.250,Escherichia coli O157:H7 strain Sakai,GCA_003028755.1,urine,2016-12-06,Pakistan,False,PRJNA389368,Illumina MiSeq,Illumina,spades,ST453,1,1,96.8,1.5,True,True,False,False,False
+HP,83334.292,Escherichia coli O157:H7 strain FWSEC0004,GCA_005037735.2,clinical: human (homo sapiens),1987,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST11,3,1,99.97,0.33,True,True,True,True,True
+HP,83334.293,Escherichia coli O157:H7 strain ECP17-1298,GCA_005885915.1,missing,,USA,False,PRJNA507262,PacBio,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.294,Escherichia coli O157:H7 strain ECP17-46,GCA_005885955.1,missing,,,False,PRJNA507262,PacBio,PacBio,hgap,ST11,2,1,99.87,0.33,True,True,True,True,True
+HP,83334.296,Escherichia coli O157:H7 strain COPRO21317,GCA_006514375.1,stools,2017-09-26,Brazil,False,PRJNA521017,IonTorrent,ONT,geneious,ST11,2,1,99.82,0.09,True,True,True,True,True
+HP,83334.297,Escherichia coli O157:H7 strain ATCC 43888,GCA_007922655.1,feces,1986,USA,False,PRJNA294158,PacBio,PacBio,hgap,ST11,3,1,99.97,0.33,True,True,True,True,True
+HP,83334.298,Escherichia coli O157:H7 strain TT12B strain not applicable,GCA_009627495.1,feces,1994-10-25,Japan,False,PRJNA530317,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.299,Escherichia coli O157:H7 strain CFSAN076619,GCA_009650175.1,human feces,1987,USA,False,PRJNA541972,Illumina MiSeq; Oxford Nanopore GridION,Illumina+ONT,spades,ST11,3,1,99.97,0.04,True,True,True,True,True
+HP,83334.340,Escherichia coli O157:H7 strain TB182A,GCA_013167255.1,missing,1991,USA,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST335,5,1,99.97,0.04,True,True,True,True,True
+HP,83334.346,Escherichia coli O157:H7 strain OK1,GCA_013167355.1,missing,1996,Japan,True,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,3,1,99.97,0.33,True,True,True,True,True
+HP,83334.354,Escherichia coli O157:H7 strain H6437,GCA_013167515.1,missing,,USA,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,3,1,99.87,0.33,True,True,True,True,True
+HP,83334.358,Escherichia coli O157:H7 strain H2495,GCA_013167535.1,missing,,USA,True,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.369,Escherichia coli O157:H7 strain E32511,GCA_013167875.1,missing,,,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,3,1,99.97,0.33,True,True,True,True,True
+HP,83334.370,Escherichia coli O157:H7 strain DEC5E,GCA_013167935.1,missing,1963,Iran,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST61,3,1,99.97,0.89,True,True,True,True,True
+HP,83334.371,Escherichia coli O157:H7 strain DEC5D,GCA_013167975.1,missing,1965,Sri Lanka,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST335,3,1,99.97,0.04,True,True,True,True,True
+HP,83334.372,Escherichia coli O157:H7 strain DEC5B,GCA_013167995.1,missing,1979,USA,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST335,5,1,99.97,0.06,True,True,True,True,True
+HP,83334.373,Escherichia coli O157:H7 strain DEC4E,GCA_013168035.1,missing,1988,Denmark,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,4,1,99.97,0.33,True,True,True,True,True
+HP,83334.374,Escherichia coli O157:H7 strain DEC5A,GCA_013168015.1,missing,1950,USA,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST335,4,1,99.67,0.04,True,True,True,True,True
+HP,83334.376,Escherichia coli O157:H7 strain ATCC 35150,GCA_013168075.1,missing,,USA,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,3,1,99.97,0.33,True,True,True,True,True
+HP,83334.377,Escherichia coli O157:H7 strain 493/89,GCA_013168115.1,missing,1989,Germany,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.379,Escherichia coli O157:H7 strain 86-24,GCA_013168095.1,missing,1986,USA,False,PRJNA528413,PacBio RSII,PacBio,hgap,ST11,4,1,99.97,0.33,True,True,True,True,True
+HP,83334.476,Escherichia coli O157:H7 strain Z1812,GCA_017165015.1,feces,2002,United Kingdom,False,PRJNA666790,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.477,Escherichia coli O157:H7 strain Z1813,GCA_017164995.1,feces,2002,United Kingdom,False,PRJNA666790,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.490,Escherichia coli O157:H7 strain Z1626,GCA_017165155.1,feces,2014,United Kingdom,False,PRJNA666790,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.515,Escherichia coli O157:H7 strain TT12A strain not applicable,GCA_017357545.1,feces,1994-10-25,Japan,False,PRJNA530317,PacBio RSII,PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.614,Escherichia coli O157:H7 strain 6535WT,GCA_021166395.1,fecal sample,2006,USA,False,PRJNA750123,"PacBio, IlluminaMiSeq",Illumina+PacBio,hgap,ST11,2,1,99.97,0.63,True,True,True,True,True
+HP,83334.615,Escherichia coli O157:H7 strain 6535NalR,GCA_021166415.1,laboratory mutant of 6535,2013,USA,False,PRJNA750123,"PacBio, IlluminaMiSeq",Illumina+PacBio,hgap,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.626,Escherichia coli O157:H7 M1300706002,GCA_021184105.1,fecal sample from patient,2013,USA,False,PRJNA750123,PacBioRSII,PacBio,hgap,ST11,2,1,99.97,0.93,True,True,True,True,True
+HP,83334.627,Escherichia coli O157:H7 M1300706001A,GCA_021184125.1,fecal sample from patient,2013,USA,False,PRJNA750123,PacBioRSII,PacBio,hgap,ST11,2,1,99.97,0.53,True,True,True,True,True
+HP,83334.637,Escherichia coli O157:H7 strain 380-94,GCA_025252445.1,clinical isolate,1994,,False,PRJNA294158,PacBio Sequel,PacBio,flye,ST11,2,1,99.97,0.33,True,True,True,True,True
+HP,83334.639,Escherichia coli O157:H7 380-94,GCA_025252445.1,clinical isolate,1994,USA,False,PRJNA294158,PacBio Sequel,PacBio,flye,ST11,2,1,100.0,0.2,True,True,True,True,True
+HP,941322.177,Escherichia coli O25b:H4-ST131 4993,GCA_024917335.1,blood,2019-06-02,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,2,1,100.0,0.0,True,True,True,True,True
+HP,941322.178,Escherichia coli O25b:H4-ST131 4224,GCA_024917455.1,blood,2019-01-10,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,4,1,100.0,0.0,True,True,True,True,True
+HP,941322.179,Escherichia coli O25b:H4-ST131 5506,GCA_024917895.1,blood,2019-11-13,USA,True,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,4,1,100.0,0.2,True,True,True,True,True
+HP,941322.180,Escherichia coli O25b:H4-ST131 751,GCA_024917975.1,blood,2019-05-06,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,5,1,100.0,0.0,True,True,True,True,True
+HP,941322.181,Escherichia coli O25b:H4-ST131 5392,GCA_024918115.1,blood,2020-02-13,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,3,1,99.8,0.0,True,True,True,True,True
+HP,941322.182,Escherichia coli O25b:H4-ST131,GCA_024918235.1,blood,2017-02-03,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,4,1,100.0,0.0,True,True,True,True,True
+HP,941322.183,Escherichia coli O25b:H4-ST131 2822,GCA_024918395.1,blood,2016-11-06,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,3,1,100.0,0.1,True,True,True,True,True
+HP,941322.184,Escherichia coli O25b:H4-ST131 4433,GCA_024918415.1,blood,2018-03-15,USA,False,PRJNA836696,Oxford Nanopore GridION,ONT,flye,ST131,1,1,100.0,0.0,True,True,True,True,True
+HP,941322.195,Escherichia coli O25b:H4-ST131,,urinary tract,2019-04-15,Armenia,False,PRJEB51925,unknown,unknown,unknown,ST131,3,1,100.0,0.1,True,False,False,False,False
+HP,941322.196,Escherichia coli O25b:H4-ST131,,urinary tract,2019-01-09,Armenia,False,PRJEB51925,unknown,unknown,unknown,ST131,3,1,100.0,0.0,True,False,False,False,False
+HP,941322.197,Escherichia coli O25b:H4-ST131,,urinary tract,2019-03-11,Armenia,False,PRJEB51925,unknown,unknown,unknown,ST131,4,1,100.0,0.0,True,False,False,False,False
+HP,941322.198,Escherichia coli O25b:H4-ST131,,urinary tract,2019-03-07,Armenia,False,PRJEB51925,unknown,unknown,unknown,ST131,2,1,100.0,0.0,True,False,False,False,False
+HP,991915.7,Escherichia coli O121:H19 strain FWSEC0006,GCA_005037715.2,clinical: human (homo sapiens),2003,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST655,2,1,99.91,0.36,True,True,True,True,True
+HP,991919.15,Escherichia coli O145:NM strain FWSEC0002,GCA_005037815.2,clinical: human (homo sapiens),2003,Canada,False,PRJNA287560,Illumina MiSeq;Oxford Nanopore MinION,Illumina+ONT,unicycler,ST32,3,1,99.82,0.64,True,True,True,True,True

@@ -1,0 +1,7 @@
+platform_tech,HP,NHP,total
+Illumina+ONT,10,32,42
+PacBio,16,3,19
+ONT,13,5,18
+Illumina,5,7,12
+Illumina+PacBio,5,1,6
+unknown,1,2,3

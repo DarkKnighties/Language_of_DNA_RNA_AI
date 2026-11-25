@@ -1,0 +1,13 @@
+scheme,representation,seed,roc_auc,genomes
+B0_exp1_random_folds,6-mer,exp1,0.7875,80
+B1_leave_project_out,6-mer,42,0.7112499999999999,80
+B1_leave_project_out,6-mer,43,0.724375,80
+B1_leave_project_out,6-mer,44,0.7187500000000001,80
+B1_leave_project_out,6-mer,45,0.740625,80
+B1_leave_project_out,6-mer,46,0.715625,80
+B0_exp1_random_folds,composition,exp1,0.5562499999999999,80
+B1_leave_project_out,composition,42,0.274375,80
+B1_leave_project_out,composition,43,0.418125,80
+B1_leave_project_out,composition,44,0.2975,80
+B1_leave_project_out,composition,45,0.295625,80
+B1_leave_project_out,composition,46,0.291875,80

@@ -1,0 +1,34 @@
+platform_raw,HP,NHP,total
+"Illumina MiSeq, Oxford Nanopore MiniION",0,26,26
+PacBio,11,2,13
+Oxford Nanopore GridION,7,0,7
+Illumina NextSeq,0,7,7
+Oxford Nanopore MiniION,2,4,6
+Illumina HiSeq,3,0,3
+unknown,1,2,3
+PacBio RSII,3,0,3
+Illumina MiSeq; Oxford Nanopore MiniION,1,1,2
+Illumina NovaSeq Oxford Nanopore MiniION,0,2,2
+Oxford Nanopore MinION; Illumina NextSeq,0,2,2
+Pacific bio + Miseq,2,0,2
+PacBio Sequel,2,0,2
+MinION,2,0,2
+Illumina NovaSeq; Oxford Nanopore MiniION,2,0,2
+Illumina MiSeq;Oxford Nanopore MinION,1,0,1
+Illumina HiSeq; Oxford Nanopore MiniION,1,0,1
+Oxford Nanopore GridION; Illumina NextSeq,1,0,1
+IonTorrent; MinION,1,0,1
+"Illumina NextSeq, ONT MinION",1,0,1
+Illumina HiSeq 4000 platform,1,0,1
+Illumina MiSeq,1,0,1
+Illumina MiSeq; Oxford Nanopore GridION,1,0,1
+Illumina MiSeq; PacBio RS II,1,0,1
+Oxford Nanopore MiniION + Illumina MiSeq,1,0,1
+Oxford Nanopore; MGI DNBSEQ-G400FAST,1,0,1
+Oxford Nanopore PromethION,0,1,1
+Oxford Nanopore MiniION; Illumina NovaSeq,0,1,1
+Oxford Nanopore MiniION; Illumina MiSeq,1,0,1
+PacBio RSII; Illumina NextSeq,1,0,1
+PacBio RS; Illumina MiSeq,0,1,1
+PacBio; Illumina HiSeq 2000,1,0,1
+PacBio Sequel II,0,1,1

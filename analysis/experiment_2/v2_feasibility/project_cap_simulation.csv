@@ -1,0 +1,11 @@
+tier,cap_per_project_per_class,HP,NHP,projects_contributing_NHP
+T0_all,1,188,15,15
+T0_all,2,259,22,15
+T0_all,3,306,26,15
+T0_all,5,372,34,15
+T0_all,10,473,47,15
+T2_checkm_compl>=99_contam<=2,1,161,13,13
+T2_checkm_compl>=99_contam<=2,2,219,19,13
+T2_checkm_compl>=99_contam<=2,3,254,23,13
+T2_checkm_compl>=99_contam<=2,5,305,31,13
+T2_checkm_compl>=99_contam<=2,10,382,40,13

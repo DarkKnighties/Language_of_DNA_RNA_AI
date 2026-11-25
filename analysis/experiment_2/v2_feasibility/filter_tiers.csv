@@ -1,0 +1,6 @@
+tier,HP,NHP,projects_HP,projects_NHP,current_100_passing
+T0_all,608,83,188,15,91
+T1_has_assembly_accession,527,82,167,14,84
+T2_checkm_compl>=99_contam<=2,500,69,161,13,72
+T3_single_chromosome,499,69,160,13,72
+T4_contigs<=10,495,68,159,13,71
