@@ -1,0 +1,11 @@
+length,shuffle,windows,identical_to_source,share_identical
+200,mono,30000,0,0.0
+200,di,30000,0,0.0
+200,tri,30000,0,0.0
+200,tetra,30000,0,0.0
+200,penta,30000,0,0.0
+500,mono,15000,0,0.0
+500,di,15000,0,0.0
+500,tri,15000,0,0.0
+500,tetra,15000,0,0.0
+500,penta,15000,0,0.0
