@@ -1,0 +1,736 @@
+Experiment 4 run started Sat Nov 21 03:24:16 UTC 2026
+lang_common selftest passed.
+=== 01_build_corpus  03:24:18
+Genomes: 100 ({'train': 80, 'test': 20}); windows {1000: 400}; k = 1..8; genes: 1000
+  [  1/100] ECOLI_001: 4,816,573 bp, L1000=400, genes 1000
+  [  2/100] ECOLI_002: 5,304,260 bp, L1000=400, genes 1000
+  [  3/100] ECOLI_003: 4,642,465 bp, L1000=400, genes 1000
+  [  4/100] ECOLI_004: 5,253,091 bp, L1000=400, genes 1000
+  [  5/100] ECOLI_005: 5,319,417 bp, L1000=400, genes 1000
+  [  6/100] ECOLI_006: 5,319,464 bp, L1000=400, genes 1000
+  [  7/100] ECOLI_007: 5,084,854 bp, L1000=400, genes 1000
+  [  8/100] ECOLI_008: 4,622,134 bp, L1000=400, genes 1000
+  [  9/100] ECOLI_009: 5,078,039 bp, L1000=400, genes 1000
+  [ 10/100] ECOLI_010: 4,956,679 bp, L1000=400, genes 1000
+  [ 11/100] ECOLI_011: 5,086,785 bp, L1000=400, genes 1000
+  [ 12/100] ECOLI_012: 5,069,694 bp, L1000=400, genes 1000
+  [ 13/100] ECOLI_013: 5,044,635 bp, L1000=400, genes 1000
+  [ 14/100] ECOLI_014: 4,808,210 bp, L1000=400, genes 1000
+  [ 15/100] ECOLI_015: 5,288,136 bp, L1000=400, genes 1000
+  [ 16/100] ECOLI_016: 4,595,260 bp, L1000=400, genes 1000
+  [ 17/100] ECOLI_017: 5,245,988 bp, L1000=400, genes 1000
+  [ 18/100] ECOLI_018: 5,535,361 bp, L1000=400, genes 1000
+  [ 19/100] ECOLI_019: 5,256,426 bp, L1000=400, genes 1000
+  [ 20/100] ECOLI_020: 5,546,857 bp, L1000=400, genes 1000
+  [ 21/100] ECOLI_021: 5,282,735 bp, L1000=400, genes 1000
+  [ 22/100] ECOLI_022: 5,147,113 bp, L1000=400, genes 1000
+  [ 23/100] ECOLI_023: 5,442,997 bp, L1000=400, genes 1000
+  [ 24/100] ECOLI_024: 5,209,051 bp, L1000=400, genes 1000
+  [ 25/100] ECOLI_025: 5,084,986 bp, L1000=400, genes 1000
+  [ 26/100] ECOLI_026: 4,790,657 bp, L1000=400, genes 1000
+  [ 27/100] ECOLI_027: 5,014,932 bp, L1000=400, genes 1000
+  [ 28/100] ECOLI_028: 4,925,441 bp, L1000=400, genes 1000
+  [ 29/100] ECOLI_029: 5,468,527 bp, L1000=400, genes 1000
+  [ 30/100] ECOLI_030: 5,348,132 bp, L1000=400, genes 1000
+  [ 31/100] ECOLI_031: 5,138,413 bp, L1000=400, genes 1000
+  [ 32/100] ECOLI_032: 5,560,677 bp, L1000=400, genes 1000
+  [ 33/100] ECOLI_033: 4,702,137 bp, L1000=400, genes 1000
+  [ 34/100] ECOLI_034: 5,106,755 bp, L1000=400, genes 1000
+  [ 35/100] ECOLI_035: 5,370,033 bp, L1000=400, genes 1000
+  [ 36/100] ECOLI_036: 5,215,799 bp, L1000=400, genes 1000
+  [ 37/100] ECOLI_037: 4,947,804 bp, L1000=400, genes 1000
+  [ 38/100] ECOLI_038: 5,303,425 bp, L1000=400, genes 1000
+  [ 39/100] ECOLI_039: 5,565,139 bp, L1000=400, genes 1000
+  [ 40/100] ECOLI_040: 5,501,497 bp, L1000=400, genes 1000
+  [ 41/100] ECOLI_041: 5,131,774 bp, L1000=400, genes 1000
+  [ 42/100] ECOLI_042: 4,700,614 bp, L1000=400, genes 1000
+  [ 43/100] ECOLI_043: 5,292,507 bp, L1000=400, genes 1000
+  [ 44/100] ECOLI_044: 4,848,076 bp, L1000=400, genes 1000
+  [ 45/100] ECOLI_045: 5,059,444 bp, L1000=400, genes 1000
+  [ 46/100] ECOLI_046: 5,049,881 bp, L1000=400, genes 1000
+  [ 47/100] ECOLI_047: 5,052,732 bp, L1000=400, genes 1000
+  [ 48/100] ECOLI_048: 5,588,988 bp, L1000=400, genes 1000
+  [ 49/100] ECOLI_049: 5,404,155 bp, L1000=400, genes 1000
+  [ 50/100] ECOLI_050: 5,116,904 bp, L1000=400, genes 1000
+  [ 51/100] ECOLI_051: 5,819,666 bp, L1000=400, genes 1000
+  [ 52/100] ECOLI_052: 4,886,452 bp, L1000=400, genes 1000
+  [ 53/100] ECOLI_053: 5,179,171 bp, L1000=400, genes 1000
+  [ 54/100] ECOLI_054: 5,882,574 bp, L1000=400, genes 1000
+  [ 55/100] ECOLI_055: 5,289,801 bp, L1000=400, genes 1000
+  [ 56/100] ECOLI_056: 5,079,785 bp, L1000=400, genes 1000
+  [ 57/100] ECOLI_057: 4,622,527 bp, L1000=400, genes 1000
+  [ 58/100] ECOLI_058: 4,673,472 bp, L1000=400, genes 1000
+  [ 59/100] ECOLI_059: 4,521,148 bp, L1000=400, genes 1000
+  [ 60/100] ECOLI_060: 5,367,348 bp, L1000=400, genes 1000
+  [ 61/100] ECOLI_061: 4,868,589 bp, L1000=400, genes 1000
+  [ 62/100] ECOLI_062: 4,698,183 bp, L1000=400, genes 1000
+  [ 63/100] ECOLI_063: 5,167,467 bp, L1000=400, genes 1000
+  [ 64/100] ECOLI_064: 5,203,410 bp, L1000=400, genes 1000
+  [ 65/100] ECOLI_065: 5,357,129 bp, L1000=400, genes 1000
+  [ 66/100] ECOLI_066: 4,798,984 bp, L1000=400, genes 1000
+  [ 67/100] ECOLI_067: 4,954,894 bp, L1000=400, genes 1000
+  [ 68/100] ECOLI_068: 5,617,931 bp, L1000=400, genes 1000
+  [ 69/100] ECOLI_069: 4,787,332 bp, L1000=400, genes 1000
+  [ 70/100] ECOLI_070: 5,348,866 bp, L1000=400, genes 1000
+  [ 71/100] ECOLI_071: 5,428,728 bp, L1000=400, genes 1000
+  [ 72/100] ECOLI_072: 5,056,674 bp, L1000=400, genes 1000
+  [ 73/100] ECOLI_073: 5,227,536 bp, L1000=400, genes 1000
+  [ 74/100] ECOLI_074: 4,808,193 bp, L1000=400, genes 1000
+  [ 75/100] ECOLI_075: 5,254,905 bp, L1000=400, genes 1000
+  [ 76/100] ECOLI_076: 5,109,488 bp, L1000=400, genes 1000
+  [ 77/100] ECOLI_077: 5,083,259 bp, L1000=400, genes 1000
+  [ 78/100] ECOLI_078: 5,295,885 bp, L1000=400, genes 1000
+  [ 79/100] ECOLI_079: 5,008,304 bp, L1000=400, genes 1000
+  [ 80/100] ECOLI_080: 4,863,332 bp, L1000=400, genes 1000
+  [ 81/100] ECOLI_081: 5,202,081 bp, L1000=400, genes 1000
+  [ 82/100] ECOLI_082: 5,192,998 bp, L1000=400, genes 1000
+  [ 83/100] ECOLI_083: 5,545,145 bp, L1000=400, genes 1000
+  [ 84/100] ECOLI_084: 5,128,015 bp, L1000=400, genes 1000
+  [ 85/100] ECOLI_085: 5,360,188 bp, L1000=400, genes 1000
+  [ 86/100] ECOLI_086: 5,025,250 bp, L1000=400, genes 1000
+  [ 87/100] ECOLI_087: 5,330,963 bp, L1000=400, genes 1000
+  [ 88/100] ECOLI_088: 5,252,746 bp, L1000=400, genes 1000
+  [ 89/100] ECOLI_089: 5,083,774 bp, L1000=400, genes 1000
+  [ 90/100] ECOLI_090: 5,060,858 bp, L1000=400, genes 1000
+  [ 91/100] ECOLI_091: 4,778,506 bp, L1000=400, genes 1000
+  [ 92/100] ECOLI_092: 5,507,015 bp, L1000=400, genes 1000
+  [ 93/100] ECOLI_093: 4,889,620 bp, L1000=400, genes 1000
+  [ 94/100] ECOLI_094: 4,809,253 bp, L1000=400, genes 1000
+  [ 95/100] ECOLI_095: 5,116,034 bp, L1000=400, genes 1000
+  [ 96/100] ECOLI_096: 5,179,775 bp, L1000=400, genes 1000
+  [ 97/100] ECOLI_097: 4,955,381 bp, L1000=400, genes 1000
+  [ 98/100] ECOLI_098: 5,457,692 bp, L1000=400, genes 1000
+  [ 99/100] ECOLI_099: 5,198,425 bp, L1000=400, genes 1000
+  [100/100] ECOLI_100: 5,072,327 bp, L1000=400, genes 1000
+
+Genes per genome: median 4897; coding fraction median 0.877
+Done in 3.2 min. Outputs in data/processed/experiment_4/
+=== 02_word_statistics  03:27:29
+Genomes: 100 (80 train used for statistics); k up to 8
+A. Vocabulary and sparsity ...
+B. Rank-frequency ...
+C. Entropy ...
+D. Common, rare and surprising words ...
+E. Disease words ...
+  k=6: 2080 words tested; p<0.001: 41; q<0.05: 41; class-exclusive: 0
+  k=8: 32896 words tested; p<0.001: 366; q<0.05: 44; class-exclusive: 0
+F. Class statistics ...
+
+ k  possible_words  canonical_words  observed_in_200bp  observed_in_1000bp  observed_in_10000bp  observed_in_100000bp  observed_in_genome  mean_count_per_word_genome
+ 1               4                2              1.000               1.000                1.000                 1.000               1.000                 2548385.000
+ 2              16               10              1.000               1.000                1.000                 1.000               1.000                  509676.600
+ 3              64               32              0.987               1.000                1.000                 1.000               1.000                  159273.812
+ 4             256              136              0.704               0.978                0.998                 1.000               1.000                   37476.162
+ 5            1024              512              0.298               0.776                0.995                 1.000               1.000                    9954.598
+ 6            4096             2080              0.087               0.349                0.930                 0.998               1.000                    2450.361
+ 7           16384             8192              0.023               0.110                0.614                 0.982               1.000                     622.161
+ 8           65536            32896              0.006               0.029                0.241                 0.833               1.000                     154.935
+
+ k  h_k_genome_median  HP_vs_NHP_p
+ 1             1.9999       0.0151
+ 2             1.9824       0.1049
+ 3             1.9640       0.2023
+ 4             1.9518       0.0525
+ 5             1.9445       0.0438
+ 6             1.9381       0.0876
+ 7             1.9330       0.2127
+ 8             1.9266       0.3581
+
+ k  words_tested  significant_real  significant_null_median  significant_null_95pct  share_of_null_at_or_above_real  exclusive_real  exclusive_null_median
+ 6          2080                41                      2.0                   71.25                            0.13               0                    0.0
+ 8         32896               366                     62.5                 1839.00                            0.26               0                    0.0
+
+Outputs written to analysis/experiment_4/word_statistics/
+=== 03_embeddings  03:28:19
+Building corpora (training genomes only) ...
+Training word2vec ...
+  codon: 80,000 sentences, 24,466,066 tokens, vocab 64 (139s)
+  codon_control: 80,000 sentences, 24,466,066 tokens, vocab 64 (144s)
+  genome_k3: 96,000 sentences, 31,936,000 tokens, vocab 64 (172s)
+  genome_k4: 128,000 sentences, 31,904,000 tokens, vocab 256 (211s)
+  genome_k6: 192,000 sentences, 31,840,000 tokens, vocab 4096 (255s)
+
+                  corpus  mean_cos_synonymous  mean_cos_other  T1_auc_synonymous  T1_p  T1_auc_same_first_two_letters  T1_nn_hit_rate  T1_nn_chance  T2_auc_same_aa_class
+              codon text                0.931           0.922              0.610 0.000                          0.589           0.373         0.049                 0.535
+codon control (shuffled)                0.979           0.977              0.584 0.004                          0.538           0.203         0.049                 0.578
+         genome text k=3                0.961           0.951              0.696 0.000                          0.392           0.271         0.049                 0.549
+
+         corpus  T3_mean_cos_revcomp  T3_mean_cos_random  T3_auc_revcomp
+genome text k=3                0.952               0.952           0.515
+genome text k=4                0.653               0.661           0.492
+genome text k=6                0.264               0.241           0.539
+
+Done in 16.3 min. Outputs in analysis/experiment_4/embeddings/
+=== 04_transformer  03:44:40
+Device: cuda, torch 2.11.0+cu128
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs tri: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7046 | val AUC 0.5042 (20s)
+  epoch  2: loss 0.6968 | val AUC 0.5034 (18s)
+  epoch  3: loss 0.6956 | val AUC 0.5041 (17s)
+  epoch  4: loss 0.6944 | val AUC 0.5038 (18s)
+  epoch  5: loss 0.6937 | val AUC 0.5028 (18s)
+  epoch  6: loss 0.6938 | val AUC 0.5018 (19s)
+  TEST AUC 0.500 [0.497, 0.503]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== kmer transformer (0.41 M params) L=200 real vs tri: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.6828 | val AUC 0.8523 (18s)
+  epoch  2: loss 0.4522 | val AUC 0.9313 (18s)
+  epoch  3: loss 0.3565 | val AUC 0.9402 (18s)
+  epoch  4: loss 0.3273 | val AUC 0.9437 (18s)
+  epoch  5: loss 0.3087 | val AUC 0.9450 (19s)
+  epoch  6: loss 0.2967 | val AUC 0.9464 (18s)
+  epoch  7: loss 0.2855 | val AUC 0.9470 (18s)
+  epoch  8: loss 0.2787 | val AUC 0.9475 (18s)
+  epoch  9: loss 0.2706 | val AUC 0.9483 (18s)
+  epoch 10: loss 0.2646 | val AUC 0.9486 (17s)
+  epoch 11: loss 0.2577 | val AUC 0.9479 (18s)
+  epoch 12: loss 0.2514 | val AUC 0.9472 (17s)
+  epoch 13: loss 0.2447 | val AUC 0.9471 (18s)
+  epoch 14: loss 0.2323 | val AUC 0.9472 (18s)
+  epoch 15: loss 0.2263 | val AUC 0.9473 (17s)
+  TEST AUC 0.940 [0.935, 0.944]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs tetra: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7047 | val AUC 0.5005 (18s)
+  epoch  2: loss 0.6968 | val AUC 0.5025 (17s)
+  epoch  3: loss 0.6955 | val AUC 0.5021 (18s)
+  epoch  4: loss 0.6943 | val AUC 0.5015 (17s)
+  epoch  5: loss 0.6936 | val AUC 0.5017 (18s)
+  epoch  6: loss 0.6937 | val AUC 0.5002 (17s)
+  epoch  7: loss 0.6938 | val AUC 0.5011 (18s)
+  TEST AUC 0.498 [0.495, 0.500]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== kmer transformer (0.41 M params) L=200 real vs tetra: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7159 | val AUC 0.6470 (18s)
+  epoch  2: loss 0.6602 | val AUC 0.7688 (17s)
+  epoch  3: loss 0.5788 | val AUC 0.8101 (18s)
+  epoch  4: loss 0.5400 | val AUC 0.8218 (17s)
+  epoch  5: loss 0.5191 | val AUC 0.8303 (18s)
+  epoch  6: loss 0.5023 | val AUC 0.8361 (17s)
+  epoch  7: loss 0.4910 | val AUC 0.8395 (18s)
+  epoch  8: loss 0.4810 | val AUC 0.8405 (17s)
+  epoch  9: loss 0.4704 | val AUC 0.8405 (18s)
+  epoch 10: loss 0.4642 | val AUC 0.8405 (17s)
+  epoch 11: loss 0.4586 | val AUC 0.8427 (18s)
+  epoch 12: loss 0.4491 | val AUC 0.8431 (18s)
+  epoch 13: loss 0.4441 | val AUC 0.8452 (17s)
+  epoch 14: loss 0.4332 | val AUC 0.8436 (18s)
+  epoch 15: loss 0.4278 | val AUC 0.8429 (17s)
+  epoch 16: loss 0.4215 | val AUC 0.8432 (18s)
+  epoch 17: loss 0.4123 | val AUC 0.8417 (17s)
+  epoch 18: loss 0.4039 | val AUC 0.8401 (18s)
+  TEST AUC 0.836 [0.828, 0.844]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs penta: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7044 | val AUC 0.4934 (17s)
+  epoch  2: loss 0.6969 | val AUC 0.4953 (19s)
+  epoch  3: loss 0.6955 | val AUC 0.4985 (17s)
+  epoch  4: loss 0.6944 | val AUC 0.4984 (18s)
+  epoch  5: loss 0.6935 | val AUC 0.4990 (18s)
+  epoch  6: loss 0.6937 | val AUC 0.5000 (17s)
+  epoch  7: loss 0.6937 | val AUC 0.4993 (18s)
+  epoch  8: loss 0.6938 | val AUC 0.5020 (17s)
+  epoch  9: loss 0.6937 | val AUC 0.5002 (18s)
+  epoch 10: loss 0.6937 | val AUC 0.5003 (17s)
+  epoch 11: loss 0.6937 | val AUC 0.5008 (18s)
+  epoch 12: loss 0.6935 | val AUC 0.5009 (17s)
+nohup: ignoring input
+=== 04_transformer  19:45:09
+bash: line 5: python: command not found
+nohup: ignoring input
+=== 04_transformer  19:48:39
+Device: cuda, torch 2.11.0+cu128
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs tri: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7046 | val AUC 0.5069 (21s)
+  epoch  2: loss 0.6968 | val AUC 0.4990 (18s)
+  epoch  3: loss 0.6956 | val AUC 0.5010 (18s)
+  epoch  4: loss 0.6944 | val AUC 0.4997 (19s)
+  epoch  5: loss 0.6936 | val AUC 0.5000 (18s)
+  epoch  6: loss 0.6938 | val AUC 0.5004 (19s)
+  TEST AUC 0.502 [0.497, 0.507]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== kmer transformer (0.41 M params) L=200 real vs tri: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.6828 | val AUC 0.8523 (18s)
+  epoch  2: loss 0.4529 | val AUC 0.9310 (18s)
+  epoch  3: loss 0.3563 | val AUC 0.9403 (19s)
+  epoch  4: loss 0.3273 | val AUC 0.9437 (18s)
+  epoch  5: loss 0.3085 | val AUC 0.9451 (19s)
+  epoch  6: loss 0.2966 | val AUC 0.9466 (18s)
+  epoch  7: loss 0.2858 | val AUC 0.9470 (18s)
+  epoch  8: loss 0.2784 | val AUC 0.9474 (19s)
+  epoch  9: loss 0.2700 | val AUC 0.9481 (18s)
+  epoch 10: loss 0.2644 | val AUC 0.9482 (19s)
+  epoch 11: loss 0.2580 | val AUC 0.9475 (18s)
+  epoch 12: loss 0.2518 | val AUC 0.9466 (19s)
+  epoch 13: loss 0.2446 | val AUC 0.9467 (18s)
+  epoch 14: loss 0.2331 | val AUC 0.9473 (18s)
+  epoch 15: loss 0.2268 | val AUC 0.9474 (19s)
+  TEST AUC 0.940 [0.935, 0.944]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs tetra: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7047 | val AUC 0.4973 (18s)
+  epoch  2: loss 0.6969 | val AUC 0.5023 (19s)
+  epoch  3: loss 0.6956 | val AUC 0.5029 (18s)
+  epoch  4: loss 0.6944 | val AUC 0.5018 (18s)
+  epoch  5: loss 0.6936 | val AUC 0.5019 (19s)
+  epoch  6: loss 0.6937 | val AUC 0.5006 (18s)
+  epoch  7: loss 0.6938 | val AUC 0.5014 (19s)
+  epoch  8: loss 0.6938 | val AUC 0.5021 (18s)
+  TEST AUC 0.497 [0.494, 0.499]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== kmer transformer (0.41 M params) L=200 real vs tetra: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7159 | val AUC 0.6470 (19s)
+  epoch  2: loss 0.6602 | val AUC 0.7688 (18s)
+  epoch  3: loss 0.5789 | val AUC 0.8102 (19s)
+  epoch  4: loss 0.5399 | val AUC 0.8219 (18s)
+  epoch  5: loss 0.5189 | val AUC 0.8306 (19s)
+  epoch  6: loss 0.5020 | val AUC 0.8362 (18s)
+  epoch  7: loss 0.4910 | val AUC 0.8396 (18s)
+  epoch  8: loss 0.4812 | val AUC 0.8409 (19s)
+  epoch  9: loss 0.4702 | val AUC 0.8408 (18s)
+  epoch 10: loss 0.4645 | val AUC 0.8416 (19s)
+  epoch 11: loss 0.4576 | val AUC 0.8422 (18s)
+  epoch 12: loss 0.4488 | val AUC 0.8430 (19s)
+  epoch 13: loss 0.4432 | val AUC 0.8453 (18s)
+  epoch 14: loss 0.4331 | val AUC 0.8433 (18s)
+  epoch 15: loss 0.4274 | val AUC 0.8436 (19s)
+  epoch 16: loss 0.4206 | val AUC 0.8426 (18s)
+  epoch 17: loss 0.4109 | val AUC 0.8437 (19s)
+  epoch 18: loss 0.4049 | val AUC 0.8415 (18s)
+  TEST AUC 0.836 [0.828, 0.843]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs penta: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7045 | val AUC 0.4922 (18s)
+  epoch  2: loss 0.6968 | val AUC 0.4998 (19s)
+  epoch  3: loss 0.6954 | val AUC 0.4989 (18s)
+  epoch  4: loss 0.6944 | val AUC 0.4987 (19s)
+  epoch  5: loss 0.6935 | val AUC 0.4979 (18s)
+  epoch  6: loss 0.6937 | val AUC 0.4987 (19s)
+  epoch  7: loss 0.6937 | val AUC 0.5000 (18s)
+  epoch  8: loss 0.6938 | val AUC 0.5008 (18s)
+  epoch  9: loss 0.6937 | val AUC 0.4994 (19s)
+  epoch 10: loss 0.6937 | val AUC 0.5010 (17s)
+  epoch 11: loss 0.6936 | val AUC 0.5039 (19s)
+  epoch 12: loss 0.6935 | val AUC 0.5060 (18s)
+  epoch 13: loss 0.6936 | val AUC 0.5057 (18s)
+  epoch 14: loss 0.6934 | val AUC 0.5088 (17s)
+  epoch 15: loss 0.6934 | val AUC 0.5042 (19s)
+  epoch 16: loss 0.6934 | val AUC 0.4995 (18s)
+  epoch 17: loss 0.6935 | val AUC 0.4999 (19s)
+  epoch 18: loss 0.6933 | val AUC 0.4967 (18s)
+  epoch 19: loss 0.6933 | val AUC 0.4950 (19s)
+  TEST AUC 0.492 [0.485, 0.499]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== kmer transformer (0.41 M params) L=200 real vs penta: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7185 | val AUC 0.5136 (19s)
+  epoch  2: loss 0.6965 | val AUC 0.5190 (19s)
+  epoch  3: loss 0.6954 | val AUC 0.5249 (17s)
+  epoch  4: loss 0.6944 | val AUC 0.5335 (19s)
+  epoch  5: loss 0.6937 | val AUC 0.5460 (18s)
+  epoch  6: loss 0.6933 | val AUC 0.5548 (18s)
+  epoch  7: loss 0.6921 | val AUC 0.5585 (19s)
+  epoch  8: loss 0.6870 | val AUC 0.5712 (18s)
+  epoch  9: loss 0.6828 | val AUC 0.5821 (19s)
+  epoch 10: loss 0.6821 | val AUC 0.5873 (18s)
+  epoch 11: loss 0.6811 | val AUC 0.5912 (19s)
+  epoch 12: loss 0.6781 | val AUC 0.5996 (18s)
+  epoch 13: loss 0.6766 | val AUC 0.6011 (18s)
+  epoch 14: loss 0.6747 | val AUC 0.6051 (19s)
+  epoch 15: loss 0.6730 | val AUC 0.6073 (18s)
+  epoch 16: loss 0.6701 | val AUC 0.6106 (19s)
+  epoch 17: loss 0.6701 | val AUC 0.6113 (18s)
+  epoch 18: loss 0.6680 | val AUC 0.6126 (19s)
+  epoch 19: loss 0.6667 | val AUC 0.6119 (18s)
+  epoch 20: loss 0.6634 | val AUC 0.6129 (18s)
+  epoch 21: loss 0.6616 | val AUC 0.6118 (19s)
+  epoch 22: loss 0.6591 | val AUC 0.6124 (18s)
+  epoch 23: loss 0.6565 | val AUC 0.6118 (19s)
+  epoch 24: loss 0.6527 | val AUC 0.6114 (18s)
+  epoch 25: loss 0.6505 | val AUC 0.6109 (19s)
+  TEST AUC 0.603 [0.595, 0.609]
+
+           model  length          task  test_auc  ci_low  ci_high  best_val_auc  epochs_run  params  minutes
+  transformer_nt     200   real_vs_tri     0.502   0.497    0.507         0.507           6  147201    1.942
+transformer_kmer     200   real_vs_tri     0.940   0.935    0.944         0.948          15  408769    4.674
+  transformer_nt     200 real_vs_tetra     0.497   0.494    0.499         0.503           8  147201    2.491
+transformer_kmer     200 real_vs_tetra     0.836   0.828    0.843         0.845          18  408769    5.518
+  transformer_nt     200 real_vs_penta     0.492   0.485    0.499         0.509          19  147201    5.776
+transformer_kmer     200 real_vs_penta     0.603   0.595    0.609         0.613          25  408769    7.619
+
+Outputs written to analysis/experiment_4/transformer/
+=== 05_representation_grid  20:16:51
+=== Disease task (HP vs NHP) ===
+  bow_k3        LR   S1 random genome folds     AUC 0.539 [0.39, 0.67] (1s)
+  bow_k3        LR   S2 projects held out       AUC 0.194 [0.10, 0.28] (1s)
+  bow_k3        LR   S3 lab + lineage held out  AUC 0.436 [0.31, 0.58] (1s)
+  bow_k3        LR   S4 held-out test genomes   AUC 0.270
+  bow_k3        Tree S1 random genome folds     AUC 0.536 [0.40, 0.67] (1s)
+  bow_k3        Tree S2 projects held out       AUC 0.177 [0.09, 0.28] (1s)
+  bow_k3        Tree S3 lab + lineage held out  AUC 0.430 [0.32, 0.54] (2s)
+  bow_k3        Tree S4 held-out test genomes   AUC 0.560
+  bow_k3        RF   S1 random genome folds     AUC 0.557 [0.43, 0.66] (7s)
+  bow_k3        RF   S2 projects held out       AUC 0.198 [0.10, 0.32] (7s)
+  bow_k3        RF   S3 lab + lineage held out  AUC 0.429 [0.29, 0.55] (13s)
+  bow_k3        RF   S4 held-out test genomes   AUC 0.330
+  bow_k3        MLP  S1 random genome folds     AUC 0.517 [0.40, 0.65] (4s)
+  bow_k3        MLP  S2 projects held out       AUC 0.173 [0.09, 0.27] (3s)
+  bow_k3        MLP  S3 lab + lineage held out  AUC 0.423 [0.30, 0.56] (7s)
+  bow_k3        MLP  S4 held-out test genomes   AUC 0.240
+  tfidf_k3      LR   S1 random genome folds     AUC 0.542 [0.42, 0.65] (1s)
+  tfidf_k3      LR   S2 projects held out       AUC 0.194 [0.11, 0.28] (0s)
+  tfidf_k3      LR   S3 lab + lineage held out  AUC 0.438 [0.30, 0.56] (1s)
+  tfidf_k3      LR   S4 held-out test genomes   AUC 0.260
+  tfidf_k3      Tree S1 random genome folds     AUC 0.546 [0.42, 0.68] (2s)
+  tfidf_k3      Tree S2 projects held out       AUC 0.202 [0.12, 0.32] (2s)
+  tfidf_k3      Tree S3 lab + lineage held out  AUC 0.414 [0.29, 0.54] (4s)
+  tfidf_k3      Tree S4 held-out test genomes   AUC 0.480
+  tfidf_k3      RF   S1 random genome folds     AUC 0.609 [0.48, 0.74] (8s)
+  tfidf_k3      RF   S2 projects held out       AUC 0.188 [0.10, 0.29] (8s)
+  tfidf_k3      RF   S3 lab + lineage held out  AUC 0.431 [0.30, 0.55] (16s)
+  tfidf_k3      RF   S4 held-out test genomes   AUC 0.300
+  tfidf_k3      MLP  S1 random genome folds     AUC 0.502 [0.36, 0.64] (5s)
+  tfidf_k3      MLP  S2 projects held out       AUC 0.204 [0.10, 0.31] (4s)
+  tfidf_k3      MLP  S3 lab + lineage held out  AUC 0.417 [0.30, 0.54] (6s)
+  tfidf_k3      MLP  S4 held-out test genomes   AUC 0.250
+  bow_k6        LR   S1 random genome folds     AUC 0.708 [0.60, 0.82] (4s)
+  bow_k6        LR   S2 projects held out       AUC 0.201 [0.11, 0.32] (7s)
+  bow_k6        LR   S3 lab + lineage held out  AUC 0.456 [0.34, 0.57] (15s)
+  bow_k6        LR   S4 held-out test genomes   AUC 0.460
+  bow_k6        Tree S1 random genome folds     AUC 0.520 [0.40, 0.66] (8s)
+  bow_k6        Tree S2 projects held out       AUC 0.174 [0.10, 0.27] (11s)
+  bow_k6        Tree S3 lab + lineage held out  AUC 0.435 [0.28, 0.57] (24s)
+  bow_k6        Tree S4 held-out test genomes   AUC 0.520
+  bow_k6        RF   S1 random genome folds     AUC 0.554 [0.43, 0.69] (20s)
+  bow_k6        RF   S2 projects held out       AUC 0.155 [0.09, 0.25] (21s)
+  bow_k6        RF   S3 lab + lineage held out  AUC 0.426 [0.28, 0.57] (44s)
+  bow_k6        RF   S4 held-out test genomes   AUC 0.670
+  bow_k6        MLP  S1 random genome folds     AUC 0.592 [0.47, 0.71] (34s)
+  bow_k6        MLP  S2 projects held out       AUC 0.193 [0.10, 0.30] (30s)
+  bow_k6        MLP  S3 lab + lineage held out  AUC 0.473 [0.35, 0.59] (50s)
+  bow_k6        MLP  S4 held-out test genomes   AUC 0.520
+  tfidf_k6      LR   S1 random genome folds     AUC 0.706 [0.61, 0.80] (5s)
+  tfidf_k6      LR   S2 projects held out       AUC 0.201 [0.11, 0.31] (8s)
+  tfidf_k6      LR   S3 lab + lineage held out  AUC 0.462 [0.35, 0.59] (15s)
+  tfidf_k6      LR   S4 held-out test genomes   AUC 0.440
+  tfidf_k6      Tree S1 random genome folds     AUC 0.604 [0.45, 0.72] (30s)
+  tfidf_k6      Tree S2 projects held out       AUC 0.164 [0.08, 0.26] (30s)
+  tfidf_k6      Tree S3 lab + lineage held out  AUC 0.446 [0.31, 0.58] (64s)
+  tfidf_k6      Tree S4 held-out test genomes   AUC 0.440
+  tfidf_k6      RF   S1 random genome folds     AUC 0.589 [0.45, 0.73] (29s)
+  tfidf_k6      RF   S2 projects held out       AUC 0.165 [0.09, 0.26] (29s)
+  tfidf_k6      RF   S3 lab + lineage held out  AUC 0.414 [0.30, 0.53] (65s)
+  tfidf_k6      RF   S4 held-out test genomes   AUC 0.690
+  tfidf_k6      MLP  S1 random genome folds     AUC 0.564 [0.45, 0.70] (40s)
+  tfidf_k6      MLP  S2 projects held out       AUC 0.214 [0.11, 0.30] (28s)
+  tfidf_k6      MLP  S3 lab + lineage held out  AUC 0.448 [0.35, 0.58] (52s)
+  tfidf_k6      MLP  S4 held-out test genomes   AUC 0.480
+  tfidf_k8      LR   S1 random genome folds     AUC 0.487 [0.36, 0.61] (7s)
+  tfidf_k8      LR   S2 projects held out       AUC 0.160 [0.07, 0.25] (9s)
+  tfidf_k8      LR   S3 lab + lineage held out  AUC 0.411 [0.30, 0.53] (18s)
+  tfidf_k8      LR   S4 held-out test genomes   AUC 0.500
+  tfidf_k8      Tree S1 random genome folds     AUC 0.627 [0.49, 0.75] (31s)
+  tfidf_k8      Tree S2 projects held out       AUC 0.172 [0.09, 0.26] (32s)
+  tfidf_k8      Tree S3 lab + lineage held out  AUC 0.408 [0.27, 0.53] (66s)
+  tfidf_k8      Tree S4 held-out test genomes   AUC 0.450
+  tfidf_k8      MLP  S1 random genome folds     AUC 0.512 [0.39, 0.62] (215s)
+  tfidf_k8      MLP  S2 projects held out       AUC 0.182 [0.10, 0.31] (137s)
+  tfidf_k8      MLP  S3 lab + lineage held out  AUC 0.432 [0.30, 0.57] (370s)
+  tfidf_k8      MLP  S4 held-out test genomes   AUC 0.530
+  w2v_k3        LR   S1 random genome folds     AUC 0.649 [0.54, 0.76] (1s)
+  w2v_k3        LR   S2 projects held out       AUC 0.192 [0.10, 0.31] (1s)
+  w2v_k3        LR   S3 lab + lineage held out  AUC 0.448 [0.32, 0.57] (2s)
+  w2v_k3        LR   S4 held-out test genomes   AUC 0.390
+  w2v_k3        Tree S1 random genome folds     AUC 0.555 [0.43, 0.67] (2s)
+  w2v_k3        Tree S2 projects held out       AUC 0.182 [0.10, 0.27] (2s)
+  w2v_k3        Tree S3 lab + lineage held out  AUC 0.431 [0.30, 0.57] (3s)
+  w2v_k3        Tree S4 held-out test genomes   AUC 0.800
+  w2v_k3        RF   S1 random genome folds     AUC 0.630 [0.49, 0.75] (7s)
+  w2v_k3        RF   S2 projects held out       AUC 0.182 [0.09, 0.27] (6s)
+  w2v_k3        RF   S3 lab + lineage held out  AUC 0.406 [0.29, 0.51] (14s)
+  w2v_k3        RF   S4 held-out test genomes   AUC 0.590
+  w2v_k3        MLP  S1 random genome folds     AUC 0.624 [0.50, 0.74] (3s)
+  w2v_k3        MLP  S2 projects held out       AUC 0.205 [0.10, 0.29] (3s)
+  w2v_k3        MLP  S3 lab + lineage held out  AUC 0.436 [0.32, 0.59] (6s)
+  w2v_k3        MLP  S4 held-out test genomes   AUC 0.450
+  w2v_k4        LR   S1 random genome folds     AUC 0.669 [0.54, 0.80] (0s)
+  w2v_k4        LR   S2 projects held out       AUC 0.199 [0.10, 0.31] (1s)
+  w2v_k4        LR   S3 lab + lineage held out  AUC 0.444 [0.32, 0.57] (8s)
+  w2v_k4        LR   S4 held-out test genomes   AUC 0.420
+  w2v_k4        Tree S1 random genome folds     AUC 0.515 [0.37, 0.64] (3s)
+  w2v_k4        Tree S2 projects held out       AUC 0.182 [0.10, 0.27] (3s)
+  w2v_k4        Tree S3 lab + lineage held out  AUC 0.405 [0.29, 0.51] (6s)
+  w2v_k4        Tree S4 held-out test genomes   AUC 0.590
+  w2v_k4        RF   S1 random genome folds     AUC 0.493 [0.37, 0.62] (7s)
+  w2v_k4        RF   S2 projects held out       AUC 0.156 [0.07, 0.24] (8s)
+  w2v_k4        RF   S3 lab + lineage held out  AUC 0.409 [0.30, 0.56] (17s)
+  w2v_k4        RF   S4 held-out test genomes   AUC 0.460
+  w2v_k4        MLP  S1 random genome folds     AUC 0.592 [0.49, 0.72] (4s)
+  w2v_k4        MLP  S2 projects held out       AUC 0.175 [0.08, 0.27] (6s)
+  w2v_k4        MLP  S3 lab + lineage held out  AUC 0.456 [0.31, 0.57] (11s)
+  w2v_k4        MLP  S4 held-out test genomes   AUC 0.630
+  w2v_k6        LR   S1 random genome folds     AUC 0.531 [0.39, 0.64] (2s)
+  w2v_k6        LR   S2 projects held out       AUC 0.174 [0.09, 0.28] (2s)
+  w2v_k6        LR   S3 lab + lineage held out  AUC 0.420 [0.29, 0.57] (7s)
+  w2v_k6        LR   S4 held-out test genomes   AUC 0.390
+  w2v_k6        Tree S1 random genome folds     AUC 0.463 [0.34, 0.58] (3s)
+  w2v_k6        Tree S2 projects held out       AUC 0.141 [0.06, 0.23] (3s)
+  w2v_k6        Tree S3 lab + lineage held out  AUC 0.456 [0.33, 0.59] (7s)
+  w2v_k6        Tree S4 held-out test genomes   AUC 0.420
+  w2v_k6        RF   S1 random genome folds     AUC 0.512 [0.40, 0.64] (9s)
+  w2v_k6        RF   S2 projects held out       AUC 0.174 [0.10, 0.27] (8s)
+  w2v_k6        RF   S3 lab + lineage held out  AUC 0.402 [0.29, 0.52] (19s)
+  w2v_k6        RF   S4 held-out test genomes   AUC 0.480
+  w2v_k6        MLP  S1 random genome folds     AUC 0.546 [0.41, 0.67] (6s)
+  w2v_k6        MLP  S2 projects held out       AUC 0.169 [0.09, 0.25] (4s)
+  w2v_k6        MLP  S3 lab + lineage held out  AUC 0.408 [0.28, 0.56] (15s)
+  w2v_k6        MLP  S4 held-out test genomes   AUC 0.390
+  w2v_tfidf_k6  LR   S1 random genome folds     AUC 0.530 [0.39, 0.67] (3s)
+  w2v_tfidf_k6  LR   S2 projects held out       AUC 0.175 [0.09, 0.26] (3s)
+  w2v_tfidf_k6  LR   S3 lab + lineage held out  AUC 0.428 [0.31, 0.58] (8s)
+  w2v_tfidf_k6  LR   S4 held-out test genomes   AUC 0.410
+  w2v_tfidf_k6  Tree S1 random genome folds     AUC 0.444 [0.32, 0.57] (4s)
+  w2v_tfidf_k6  Tree S2 projects held out       AUC 0.169 [0.10, 0.26] (4s)
+  w2v_tfidf_k6  Tree S3 lab + lineage held out  AUC 0.382 [0.26, 0.51] (8s)
+  w2v_tfidf_k6  Tree S4 held-out test genomes   AUC 0.400
+  w2v_tfidf_k6  RF   S1 random genome folds     AUC 0.503 [0.36, 0.61] (10s)
+  w2v_tfidf_k6  RF   S2 projects held out       AUC 0.176 [0.09, 0.27] (10s)
+  w2v_tfidf_k6  RF   S3 lab + lineage held out  AUC 0.386 [0.27, 0.49] (19s)
+  w2v_tfidf_k6  RF   S4 held-out test genomes   AUC 0.390
+  w2v_tfidf_k6  MLP  S1 random genome folds     AUC 0.549 [0.43, 0.71] (7s)
+  w2v_tfidf_k6  MLP  S2 projects held out       AUC 0.189 [0.09, 0.29] (7s)
+  w2v_tfidf_k6  MLP  S3 lab + lineage held out  AUC 0.441 [0.33, 0.58] (17s)
+  w2v_tfidf_k6  MLP  S4 held-out test genomes   AUC 0.390
+
+=== Real vs shuffled (200 bp) ===
+  tetra  bow_k3        LR   AUC 0.500 [0.500, 0.500] (1s)
+  tetra  bow_k3        Tree AUC 0.500 [0.500, 0.500] (2s)
+  tetra  bow_k3        RF   AUC 0.500 [0.500, 0.500] (8s)
+  tetra  bow_k3        MLP  AUC 0.500 [0.500, 0.500] (3s)
+  tetra  tfidf_k3      LR   AUC 0.500 [0.500, 0.500] (1s)
+  tetra  tfidf_k3      Tree AUC 0.500 [0.500, 0.500] (3s)
+  tetra  tfidf_k3      RF   AUC 0.500 [0.500, 0.500] (13s)
+  tetra  tfidf_k3      MLP  AUC 0.500 [0.500, 0.500] (3s)
+  tetra  bow_k6        LR   AUC 0.822 [0.812, 0.831] (2s)
+  tetra  bow_k6        Tree AUC 0.643 [0.636, 0.652] (2s)
+  tetra  bow_k6        RF   AUC 0.824 [0.817, 0.831] (23s)
+  tetra  bow_k6        MLP  AUC 0.844 [0.835, 0.854] (20s)
+  tetra  tfidf_k6      LR   AUC 0.824 [0.815, 0.833] (3s)
+  tetra  tfidf_k6      Tree AUC 0.640 [0.630, 0.649] (9s)
+  tetra  tfidf_k6      RF   AUC 0.799 [0.791, 0.807] (26s)
+  tetra  tfidf_k6      MLP  AUC 0.839 [0.832, 0.848] (14s)
+  tetra  tfidf_k8      LR   AUC 0.825 [0.818, 0.834] (3s)
+  tetra  tfidf_k8      Tree AUC 0.555 [0.551, 0.561] (8s)
+  tetra  tfidf_k8      MLP  AUC 0.858 [0.851, 0.865] (98s)
+  tetra  w2v_k3        LR   AUC 0.500 [0.500, 0.500] (2s)
+  tetra  w2v_k3        Tree AUC 0.500 [0.500, 0.500] (2s)
+  tetra  w2v_k3        RF   AUC 0.500 [0.500, 0.500] (7s)
+  tetra  w2v_k3        MLP  AUC 0.500 [0.500, 0.500] (3s)
+  tetra  w2v_k4        LR   AUC 0.500 [0.500, 0.500] (3s)
+  tetra  w2v_k4        Tree AUC 0.500 [0.500, 0.500] (4s)
+  tetra  w2v_k4        RF   AUC 0.500 [0.500, 0.500] (9s)
+  tetra  w2v_k4        MLP  AUC 0.500 [0.500, 0.500] (5s)
+  tetra  w2v_k6        LR   AUC 0.637 [0.629, 0.647] (4s)
+  tetra  w2v_k6        Tree AUC 0.566 [0.559, 0.579] (4s)
+  tetra  w2v_k6        RF   AUC 0.634 [0.628, 0.639] (8s)
+  tetra  w2v_k6        MLP  AUC 0.656 [0.649, 0.667] (6s)
+  tetra  w2v_tfidf_k6  LR   AUC 0.635 [0.628, 0.644] (3s)
+  tetra  w2v_tfidf_k6  Tree AUC 0.560 [0.549, 0.572] (4s)
+  tetra  w2v_tfidf_k6  RF   AUC 0.634 [0.625, 0.641] (8s)
+  tetra  w2v_tfidf_k6  MLP  AUC 0.654 [0.647, 0.663] (6s)
+  penta  bow_k3        LR   AUC 0.500 [0.500, 0.500] (1s)
+  penta  bow_k3        Tree AUC 0.500 [0.500, 0.500] (1s)
+  penta  bow_k3        RF   AUC 0.500 [0.500, 0.500] (8s)
+  penta  bow_k3        MLP  AUC 0.500 [0.500, 0.500] (3s)
+  penta  tfidf_k3      LR   AUC 0.500 [0.500, 0.500] (1s)
+  penta  tfidf_k3      Tree AUC 0.500 [0.500, 0.500] (3s)
+  penta  tfidf_k3      RF   AUC 0.500 [0.500, 0.500] (13s)
+  penta  tfidf_k3      MLP  AUC 0.500 [0.500, 0.500] (5s)
+  penta  bow_k6        LR   AUC 0.597 [0.589, 0.604] (2s)
+  penta  bow_k6        Tree AUC 0.552 [0.546, 0.557] (2s)
+  penta  bow_k6        RF   AUC 0.624 [0.616, 0.631] (24s)
+  penta  bow_k6        MLP  AUC 0.579 [0.570, 0.588] (8s)
+  penta  tfidf_k6      LR   AUC 0.598 [0.590, 0.607] (2s)
+  penta  tfidf_k6      Tree AUC 0.551 [0.544, 0.559] (9s)
+  penta  tfidf_k6      RF   AUC 0.605 [0.599, 0.613] (30s)
+  penta  tfidf_k6      MLP  AUC 0.577 [0.569, 0.584] (10s)
+  penta  tfidf_k8      LR   AUC 0.635 [0.628, 0.643] (3s)
+  penta  tfidf_k8      Tree AUC 0.522 [0.517, 0.527] (6s)
+  penta  tfidf_k8      MLP  AUC 0.679 [0.672, 0.685] (228s)
+  penta  w2v_k3        LR   AUC 0.500 [0.500, 0.500] (2s)
+  penta  w2v_k3        Tree AUC 0.500 [0.500, 0.500] (2s)
+  penta  w2v_k3        RF   AUC 0.500 [0.500, 0.500] (7s)
+  penta  w2v_k3        MLP  AUC 0.500 [0.500, 0.500] (3s)
+  penta  w2v_k4        LR   AUC 0.500 [0.500, 0.500] (2s)
+  penta  w2v_k4        Tree AUC 0.500 [0.500, 0.500] (3s)
+  penta  w2v_k4        RF   AUC 0.500 [0.500, 0.500] (11s)
+  penta  w2v_k4        MLP  AUC 0.500 [0.500, 0.500] (4s)
+  penta  w2v_k6        LR   AUC 0.516 [0.512, 0.520] (3s)
+  penta  w2v_k6        Tree AUC 0.504 [0.499, 0.508] (4s)
+  penta  w2v_k6        RF   AUC 0.518 [0.513, 0.525] (9s)
+  penta  w2v_k6        MLP  AUC 0.512 [0.510, 0.515] (4s)
+  penta  w2v_tfidf_k6  LR   AUC 0.516 [0.512, 0.519] (4s)
+  penta  w2v_tfidf_k6  Tree AUC 0.505 [0.499, 0.512] (4s)
+  penta  w2v_tfidf_k6  RF   AUC 0.517 [0.509, 0.525] (11s)
+  penta  w2v_tfidf_k6  MLP  AUC 0.513 [0.510, 0.516] (4s)
+
+Outputs written to analysis/experiment_4/representation_grid/
+=== 06_visualize_space  21:05:20
+A. Genome space (HP vs NHP) ...
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+        representation      attribute  neighbour_agreement  chance  lift
+     6-mer frequencies label (HP/NHP)                0.612   0.495 1.236
+     6-mer frequencies        project                0.138   0.075 1.831
+     6-mer frequencies     phylogroup                0.700   0.192 3.655
+      TF-IDF of 8-mers label (HP/NHP)                0.606   0.495 1.224
+      TF-IDF of 8-mers        project                0.150   0.075 1.991
+      TF-IDF of 8-mers     phylogroup                0.808   0.192 4.219
+mean word2vec (6-mers) label (HP/NHP)                0.556   0.495 1.123
+mean word2vec (6-mers)        project                0.120   0.075 1.592
+mean word2vec (6-mers)     phylogroup                0.382   0.192 1.995
+
+B. Window space (real vs shuffled) ...
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+         task                       space  dims  neighbour_agreement  chance
+real_vs_penta         input: 6-mer counts  2080                0.498   0.500
+real_vs_penta      mean word2vec (6-mers)    64                0.499   0.500
+real_vs_penta                learned: CNN   128                0.745   0.500
+real_vs_penta learned: transformer (kmer)   128                0.506   0.500
+real_vs_penta   learned: transformer (nt)   128                0.499   0.500
+
+Outputs written to analysis/experiment_4/space/
+=== 07_interpret  21:06:37
+A. Disease model words ...
+  word pushes_toward  coefficient  freq_HP  freq_NHP  within_class_project_R2 known_element
+AACATG            HP     0.161982 0.000487  0.000483                 0.550056              
+AGGAAG            HP     0.141977 0.000496  0.000490                 0.671882              
+AGGCAA            HP     0.125337 0.000550  0.000549                 0.679298              
+GGAAGA            HP     0.123763 0.000744  0.000740                 0.571154              
+CTAGAG            HP     0.117280 0.000016  0.000015                 0.529008              
+CAGGCA            HP     0.110030 0.000915  0.000908                 0.702644              
+AATCCT            HP     0.106487 0.000388  0.000383                 0.664455              
+CCCCAG            HP     0.102978 0.000472  0.000468                 0.452251              
+CCAGGA            HP     0.098762 0.000528  0.000522                 0.296268              
+CCTTAG            HP     0.094302 0.000100  0.000099                 0.607299              
+                   scheme  folds  mean_jaccard_top50_between_folds  mean_overlap_with_full_model_top50
+   S1 random genome folds      5                          0.278112                               0.608
+S3 lab + lineage held out     11                          0.294203                               0.520
+
+B. analysis/experiment_3/cnn/models/cnn_L200_penta.pt
+  cnn_L200_penta: test AUC 0.912 on these windows; 22/64 filters with period-3 excess > 0.05; 4 filters match a known element. Top filter importance 0.005.
+
+B. analysis/experiment_3/cnn/models/cnn_L200_tetra.pt
+  cnn_L200_tetra: test AUC 0.932 on these windows; 19/64 filters with period-3 excess > 0.05; 2 filters match a known element. Top filter importance 0.006.
+
+B. analysis/experiment_3/cnn/models/cnn_L200_tri.pt
+  cnn_L200_tri: test AUC 0.962 on these windows; 17/64 filters with period-3 excess > 0.05; 4 filters match a known element. Top filter importance 0.004.
+
+B. analysis/experiment_3/cnn/models/cnn_L500_penta.pt
+  cnn_L500_penta: test AUC 0.887 on these windows; 29/64 filters with period-3 excess > 0.05; 1 filters match a known element. Top filter importance 0.001.
+
+B. analysis/experiment_3/cnn/models/cnn_L500_tetra.pt
+  cnn_L500_tetra: test AUC 0.912 on these windows; 26/64 filters with period-3 excess > 0.05; 0 filters match a known element. Top filter importance 0.002.
+
+B. analysis/experiment_3/cnn/models/cnn_L500_tri.pt
+  cnn_L500_tri: test AUC 0.940 on these windows; 23/64 filters with period-3 excess > 0.05; 1 filters match a known element. Top filter importance 0.003.
+
+B. analysis/experiment_3/cnn_15ep/models/cnn_L200_penta.pt
+  cnn_15ep_L200_penta: test AUC 0.903 on these windows; 27/64 filters with period-3 excess > 0.05; 2 filters match a known element. Top filter importance 0.001.
+
+B. analysis/experiment_3/cnn_15ep/models/cnn_L200_tetra.pt
+  cnn_15ep_L200_tetra: test AUC 0.921 on these windows; 22/64 filters with period-3 excess > 0.05; 1 filters match a known element. Top filter importance 0.003.
+
+B. analysis/experiment_3/cnn_15ep/models/cnn_L200_tri.pt
+  cnn_15ep_L200_tri: test AUC 0.950 on these windows; 18/64 filters with period-3 excess > 0.05; 3 filters match a known element. Top filter importance 0.002.
+
+B. analysis/experiment_3/cnn_15ep/models/cnn_L500_penta.pt
+  cnn_15ep_L500_penta: test AUC 0.875 on these windows; 37/64 filters with period-3 excess > 0.05; 3 filters match a known element. Top filter importance 0.002.
+
+B. analysis/experiment_3/cnn_15ep/models/cnn_L500_tetra.pt
+  cnn_15ep_L500_tetra: test AUC 0.894 on these windows; 25/64 filters with period-3 excess > 0.05; 1 filters match a known element. Top filter importance 0.001.
+
+B. analysis/experiment_3/cnn_15ep/models/cnn_L500_tri.pt
+  cnn_15ep_L500_tri: test AUC 0.930 on these windows; 27/64 filters with period-3 excess > 0.05; 3 filters match a known element. Top filter importance 0.005.
+
+B. analysis/experiment_3/cnn_coding/models/cnn_L100_tetra.pt
+  cnn_coding_L100_tetra: test AUC 0.922 on these windows; 19/64 filters with period-3 excess > 0.05; 4 filters match a known element. Top filter importance 0.003.
+
+B. analysis/experiment_3/cnn_coding/models/cnn_L100_tri.pt
+  cnn_coding_L100_tri: test AUC 0.954 on these windows; 17/64 filters with period-3 excess > 0.05; 2 filters match a known element. Top filter importance 0.005.
+
+B. analysis/experiment_3/cnn_coding/models/cnn_L200_tetra.pt
+  cnn_coding_L200_tetra: test AUC 0.918 on these windows; 17/64 filters with period-3 excess > 0.05; 2 filters match a known element. Top filter importance 0.004.
+
+B. analysis/experiment_3/cnn_coding/models/cnn_L200_tri.pt
+  cnn_coding_L200_tri: test AUC 0.947 on these windows; 22/64 filters with period-3 excess > 0.05; 2 filters match a known element. Top filter importance 0.005.
+
+B. analysis/experiment_3/cnn_intergenic/models/cnn_L100_tetra.pt
+  cnn_intergenic_L100_tetra: test AUC 0.661 on these windows; 10/64 filters with period-3 excess > 0.05; 2 filters match a known element. Top filter importance 0.008.
+
+B. analysis/experiment_3/cnn_intergenic/models/cnn_L100_tri.pt
+  cnn_intergenic_L100_tri: test AUC 0.841 on these windows; 12/64 filters with period-3 excess > 0.05; 4 filters match a known element. Top filter importance 0.007.
+
+B. analysis/experiment_3/cnn_intergenic/models/cnn_L200_tetra.pt
+  cnn_intergenic_L200_tetra: test AUC 0.699 on these windows; 18/64 filters with period-3 excess > 0.05; 3 filters match a known element. Top filter importance 0.007.
+
+B. analysis/experiment_3/cnn_intergenic/models/cnn_L200_tri.pt
+  cnn_intergenic_L200_tri: test AUC 0.844 on these windows; 19/64 filters with period-3 excess > 0.05; 2 filters match a known element. Top filter importance 0.005.
+
+Outputs written to analysis/experiment_4/interpret/
+Wrote docs/ai_explanations/prompt.md with 10 observations, and docs/ai_explanations/claims_log.csv.
+Finished Sat Nov 21 21:11:42 UTC 2026

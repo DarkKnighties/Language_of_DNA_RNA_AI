@@ -1,0 +1,491 @@
+nohup: ignoring input
+V1. Transformers and position ...
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/10_verify_ai_claims.py:138: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  emb_norm = float(m.emb.weight.norm(dim=1).mean())
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+         task tokens  test_auc  test_auc_without_position  corr_with_without_position  max_abs_change  train_auc  pred_sd_test  token_embedding_norm  position_embedding_norm
+  real_vs_tri     nt  0.501664                   0.499528                    0.984792        0.002059   0.504252      0.001608              7.884747                 0.163313
+  real_vs_tri   kmer  0.934893                   0.935163                    0.996752        0.241290   0.962601      0.421831              7.869074                 0.434254
+real_vs_tetra     nt  0.492030                   0.493848                    0.988488        0.000722   0.499865      0.000729              7.860665                 0.172299
+real_vs_tetra   kmer  0.830447                   0.830631                    0.990249        0.381938   0.883368      0.330927              7.837119                 0.609250
+real_vs_penta     nt  0.492256                   0.494075                    0.936135        0.000283   0.493184      0.000088              7.710511                 0.196712
+real_vs_penta   kmer  0.598045                   0.604070                    0.975162        0.172915   0.644084      0.117641              7.752066                 0.777019
+
+V2. Shuffles identical to their source ...
+ length shuffle  windows  identical_to_source  share_identical
+    200    mono    30000                    0              0.0
+    200      di    30000                    0              0.0
+    200     tri    30000                    0              0.0
+    200   tetra    30000                    0              0.0
+    200   penta    30000                    0              0.0
+    500    mono    15000                    0              0.0
+    500      di    15000                    0              0.0
+    500     tri    15000                    0              0.0
+    500   tetra    15000                    0              0.0
+    500   penta    15000                    0              0.0
+
+V3. Period control (p = 2..6) ...
+  penta period 1: AUC 0.500
+  penta period 2: AUC 0.507
+  penta period 3: AUC 0.879
+  penta period 4: AUC 0.509
+  penta period 5: AUC 0.511
+  penta period 6: AUC 0.824
+  tetra period 1: AUC 0.500
+  tetra period 2: AUC 0.503
+  tetra period 3: AUC 0.891
+  tetra period 4: AUC 0.512
+  tetra period 5: AUC 0.504
+  tetra period 6: AUC 0.835
+
+V4/V5. Gene prediction ...
+  E. coli 1/20: 5046 genes
+  E. coli 2/20: 4817 genes
+  E. coli 3/20: 4953 genes
+  E. coli 4/20: 5216 genes
+  E. coli 5/20: 5001 genes
+  E. coli 6/20: 5007 genes
+  E. coli 7/20: 4595 genes
+  E. coli 8/20: 5326 genes
+  E. coli 9/20: 4374 genes
+  E. coli 10/20: 4942 genes
+  E. coli 11/20: 5396 genes
+  E. coli 12/20: 5377 genes
+  E. coli 13/20: 5219 genes
+  E. coli 14/20: 4827 genes
+  E. coli 15/20: 4018 genes
+  E. coli 16/20: 4663 genes
+  E. coli 17/20: 5387 genes
+  E. coli 18/20: 5337 genes
+  E. coli 19/20: 5263 genes
+  E. coli 20/20: 5060 genes
+word  whole_genome_free  intergenic_free  genes_register0_phase_aware  genes_register1_phase_aware  genes_register2_phase_aware
+CTAG           0.297016         0.485730                     0.398383                     0.277482                     0.406738
+GGCC           0.572119         0.735988                     0.597014                     0.685044                     0.468761
+TATA           0.719283         0.848523                     0.788853                     0.583740                     0.741747
+GATC           0.787613         0.613174                     0.808062                     0.554664                     0.802806
+CTAC           1.357167         1.386575                     1.393717                     1.065293                     1.128469
+CTTC           1.329426         1.112645                     0.809332                     1.215882                     1.442049
+CGCC           1.251393         1.151447                     1.205580                     1.017244                     1.293925
+CCAG           1.218818         1.173326                     1.056512                     1.107323                     1.137204
+  Pseudomonas: 5681 genes, GC3-GC12 0.310
+  Salmonella: 4629 genes, GC3-GC12 0.093
+  Bacillus: 4226 genes, GC3-GC12 0.005
+  Staphylococcus: 2631 genes, GC3-GC12 -0.165
+  Mycobacterium: 4084 genes, GC3-GC12 0.209
+  Klebsiella: 5452 genes, GC3-GC12 0.183
+     GC1      GC2      GC3  GC3_minus_GC12  phase_contrast                    genome  cnn_auc_penta  cnn_auc_tetra  genome_gc
+0.587302 0.408098 0.554879        0.057180        0.126879 E. coli (20 test genomes)       0.912559       0.934474   0.505740
+0.686738 0.450558 0.878190        0.309542        0.253045               Pseudomonas       0.971489       0.977444   0.665557
+0.593133 0.412556 0.595767        0.092922        0.138805                Salmonella       0.921767       0.951900   0.522389
+0.523179 0.358353 0.445336        0.004569        0.112000                  Bacillus       0.816767       0.822144   0.435144
+0.457114 0.324358 0.225728       -0.165008        0.147164            Staphylococcus       0.728356       0.746778   0.328683
+0.678787 0.500009 0.798407        0.209009        0.202181             Mycobacterium       0.939567       0.943000   0.656147
+0.621918 0.422630 0.705314        0.183040        0.183985                Klebsiella       0.928689       0.936878   0.571215
+     predictor       cnn_auc  spearman_rho        p  genomes
+GC3_minus_GC12 cnn_auc_penta      1.000000 0.000000        7
+GC3_minus_GC12 cnn_auc_tetra      0.892857 0.006807        7
+phase_contrast cnn_auc_penta      0.785714 0.036238        7
+phase_contrast cnn_auc_tetra      0.607143 0.148231        7
+     genome_gc cnn_auc_penta      1.000000 0.000000        7
+     genome_gc cnn_auc_tetra      0.892857 0.006807        7
+           GC3 cnn_auc_penta      1.000000 0.000000        7
+           GC3 cnn_auc_tetra      0.892857 0.006807        7
+
+Outputs written to analysis/experiment_4/ai_claims/
+Device: cuda, torch 2.11.0+cu128
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs tetra: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7029 | val AUC 0.4974 (19s)
+  epoch  2: loss 0.6964 | val AUC 0.4966 (19s)
+  epoch  3: loss 0.6955 | val AUC 0.4916 (18s)
+  epoch  4: loss 0.6942 | val AUC 0.4877 (19s)
+  epoch  5: loss 0.6937 | val AUC 0.4913 (18s)
+  epoch  6: loss 0.6938 | val AUC 0.4965 (18s)
+  TEST AUC 0.504 [0.500, 0.510]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== kmer transformer (0.41 M params) L=200 real vs tetra: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.6396 | val AUC 0.8158 (18s)
+  epoch  2: loss 0.5290 | val AUC 0.8411 (18s)
+  epoch  3: loss 0.4914 | val AUC 0.8437 (18s)
+  epoch  4: loss 0.4749 | val AUC 0.8452 (18s)
+  epoch  5: loss 0.4550 | val AUC 0.8442 (17s)
+  epoch  6: loss 0.4418 | val AUC 0.8379 (18s)
+  epoch  7: loss 0.4223 | val AUC 0.8345 (18s)
+  epoch  8: loss 0.4001 | val AUC 0.8351 (17s)
+  epoch  9: loss 0.3817 | val AUC 0.8341 (18s)
+  TEST AUC 0.836 [0.828, 0.843]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== conv transformer (0.15 M params) L=200 real vs tetra: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7028 | val AUC 0.6696 (18s)
+  epoch  2: loss 0.6783 | val AUC 0.7488 (18s)
+  epoch  3: loss 0.6220 | val AUC 0.7797 (18s)
+  epoch  4: loss 0.5893 | val AUC 0.7953 (18s)
+  epoch  5: loss 0.5740 | val AUC 0.8015 (18s)
+  epoch  6: loss 0.5543 | val AUC 0.8088 (18s)
+  epoch  7: loss 0.5445 | val AUC 0.8149 (18s)
+  epoch  8: loss 0.5397 | val AUC 0.8167 (18s)
+  epoch  9: loss 0.5282 | val AUC 0.8244 (18s)
+  epoch 10: loss 0.5170 | val AUC 0.8238 (18s)
+  epoch 11: loss 0.5115 | val AUC 0.8292 (18s)
+  epoch 12: loss 0.5140 | val AUC 0.8284 (18s)
+  epoch 13: loss 0.5006 | val AUC 0.8307 (18s)
+  epoch 14: loss 0.4981 | val AUC 0.8313 (18s)
+  epoch 15: loss 0.4903 | val AUC 0.8336 (19s)
+  epoch 16: loss 0.4838 | val AUC 0.8338 (18s)
+  epoch 17: loss 0.4865 | val AUC 0.8342 (18s)
+  epoch 18: loss 0.4780 | val AUC 0.8356 (18s)
+  epoch 19: loss 0.4740 | val AUC 0.8353 (18s)
+  epoch 20: loss 0.4748 | val AUC 0.8362 (18s)
+  epoch 21: loss 0.4708 | val AUC 0.8347 (18s)
+  epoch 22: loss 0.4660 | val AUC 0.8355 (19s)
+  epoch 23: loss 0.4603 | val AUC 0.8382 (18s)
+  epoch 24: loss 0.4575 | val AUC 0.8402 (19s)
+  epoch 25: loss 0.4478 | val AUC 0.8354 (18s)
+  epoch 26: loss 0.4589 | val AUC 0.8415 (18s)
+  epoch 27: loss 0.4562 | val AUC 0.8386 (18s)
+  epoch 28: loss 0.4484 | val AUC 0.8449 (18s)
+  epoch 29: loss 0.4398 | val AUC 0.8423 (18s)
+  epoch 30: loss 0.4359 | val AUC 0.8417 (18s)
+  TEST AUC 0.833 [0.828, 0.837]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== nt transformer (0.15 M params) L=200 real vs penta: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7029 | val AUC 0.4984 (18s)
+  epoch  2: loss 0.6965 | val AUC 0.5018 (18s)
+  epoch  3: loss 0.6953 | val AUC 0.5006 (18s)
+  epoch  4: loss 0.6941 | val AUC 0.4968 (18s)
+  epoch  5: loss 0.6937 | val AUC 0.4993 (18s)
+  epoch  6: loss 0.6938 | val AUC 0.4981 (18s)
+  epoch  7: loss 0.6937 | val AUC 0.5038 (18s)
+  epoch  8: loss 0.6938 | val AUC 0.5044 (18s)
+  epoch  9: loss 0.6937 | val AUC 0.5092 (18s)
+  epoch 10: loss 0.6937 | val AUC 0.5052 (18s)
+  epoch 11: loss 0.6936 | val AUC 0.4992 (18s)
+  epoch 12: loss 0.6934 | val AUC 0.5029 (18s)
+  epoch 13: loss 0.6936 | val AUC 0.4957 (18s)
+  epoch 14: loss 0.6934 | val AUC 0.4936 (18s)
+  TEST AUC 0.512 [0.502, 0.524]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== kmer transformer (0.41 M params) L=200 real vs penta: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7027 | val AUC 0.5339 (18s)
+  epoch  2: loss 0.6960 | val AUC 0.5622 (18s)
+  epoch  3: loss 0.6948 | val AUC 0.5849 (18s)
+  epoch  4: loss 0.6886 | val AUC 0.5892 (18s)
+  epoch  5: loss 0.6820 | val AUC 0.6056 (18s)
+  epoch  6: loss 0.6765 | val AUC 0.6084 (18s)
+  epoch  7: loss 0.6673 | val AUC 0.6096 (18s)
+  epoch  8: loss 0.6564 | val AUC 0.6071 (18s)
+  epoch  9: loss 0.6398 | val AUC 0.5942 (18s)
+  epoch 10: loss 0.6222 | val AUC 0.5927 (18s)
+  epoch 11: loss 0.6056 | val AUC 0.5908 (18s)
+  epoch 12: loss 0.5805 | val AUC 0.5840 (18s)
+  TEST AUC 0.599 [0.590, 0.608]
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+
+=== conv transformer (0.15 M params) L=200 real vs penta: fit 42000, val 6000, test 12000
+  epoch  1: loss 0.7039 | val AUC 0.5151 (18s)
+  epoch  2: loss 0.6958 | val AUC 0.5348 (18s)
+  epoch  3: loss 0.6950 | val AUC 0.5362 (18s)
+  epoch  4: loss 0.6941 | val AUC 0.5429 (18s)
+  epoch  5: loss 0.6935 | val AUC 0.5466 (18s)
+  epoch  6: loss 0.6937 | val AUC 0.5582 (18s)
+  epoch  7: loss 0.6938 | val AUC 0.5573 (18s)
+  epoch  8: loss 0.6937 | val AUC 0.5628 (18s)
+  epoch  9: loss 0.6936 | val AUC 0.5705 (18s)
+  epoch 10: loss 0.6936 | val AUC 0.5757 (18s)
+  epoch 11: loss 0.6926 | val AUC 0.5624 (18s)
+  epoch 12: loss 0.6891 | val AUC 0.5982 (18s)
+  epoch 13: loss 0.6852 | val AUC 0.6038 (18s)
+  epoch 14: loss 0.6766 | val AUC 0.6119 (18s)
+  epoch 15: loss 0.6719 | val AUC 0.6155 (18s)
+  epoch 16: loss 0.6673 | val AUC 0.6255 (18s)
+  epoch 17: loss 0.6646 | val AUC 0.6290 (18s)
+  epoch 18: loss 0.6596 | val AUC 0.6261 (18s)
+  epoch 19: loss 0.6557 | val AUC 0.6265 (18s)
+  epoch 20: loss 0.6542 | val AUC 0.6242 (18s)
+  epoch 21: loss 0.6499 | val AUC 0.6249 (18s)
+  epoch 22: loss 0.6488 | val AUC 0.6229 (18s)
+  TEST AUC 0.623 [0.615, 0.632]
+
+           model  length          task  test_auc  ci_low  ci_high  best_val_auc  epochs_run  params  minutes
+  transformer_nt     200 real_vs_tetra     0.504   0.500    0.510         0.497           6  147201    1.907
+transformer_kmer     200 real_vs_tetra     0.836   0.828    0.843         0.845           9  408769    2.740
+transformer_conv     200 real_vs_tetra     0.833   0.828    0.837         0.845          30  149569    9.113
+  transformer_nt     200 real_vs_penta     0.512   0.502    0.524         0.509          14  147201    4.218
+transformer_kmer     200 real_vs_penta     0.599   0.590    0.608         0.610          12  408769    3.643
+transformer_conv     200 real_vs_penta     0.623   0.615    0.632         0.629          22  149569    6.699
+
+Outputs written to analysis/experiment_4/transformer_fixed/
+V1. Transformers and position ...
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/10_verify_ai_claims.py:138: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  emb_norm = float(m.emb.weight.norm(dim=1).mean())
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+         task tokens  test_auc  test_auc_without_position  corr_with_without_position  max_abs_change  train_auc  pred_sd_test  token_embedding_norm  position_embedding_norm
+real_vs_tetra     nt  0.502543                   0.501220                    0.723883        0.002904   0.493400      0.000928              0.153125                 0.161427
+real_vs_tetra   kmer  0.829112                   0.829376                    0.963812        0.562503   0.873185      0.306142              0.247607                 0.198322
+real_vs_tetra   conv  0.811591                   0.828074                    0.917363        0.760312   0.882564      0.332289              0.158572                 0.517710
+real_vs_penta     nt  0.510486                   0.495392                    0.060906        0.001336   0.495256      0.000115              0.154858                 0.171685
+real_vs_penta   kmer  0.598649                   0.589772                    0.778582        0.499622   0.673930      0.096981              0.297407                 0.280372
+real_vs_penta   conv  0.619483                   0.626345                    0.879035        0.217532   0.648988      0.099308              0.158572                 0.545078
+
+V2. Shuffles identical to their source ...
+ length shuffle  windows  identical_to_source  share_identical
+    200    mono    30000                    0              0.0
+    200      di    30000                    0              0.0
+    200     tri    30000                    0              0.0
+    200   tetra    30000                    0              0.0
+    200   penta    30000                    0              0.0
+    500    mono    15000                    0              0.0
+    500      di    15000                    0              0.0
+    500     tri    15000                    0              0.0
+    500   tetra    15000                    0              0.0
+    500   penta    15000                    0              0.0
+
+V3. Period control (p = 2..6) ...
+  penta period 1: AUC 0.500
+  penta period 2: AUC 0.507
+  penta period 3: AUC 0.879
+  penta period 4: AUC 0.509
+  penta period 5: AUC 0.511
+  penta period 6: AUC 0.824
+  tetra period 1: AUC 0.500
+  tetra period 2: AUC 0.503
+  tetra period 3: AUC 0.891
+  tetra period 4: AUC 0.512
+  tetra period 5: AUC 0.504
+  tetra period 6: AUC 0.835
+
+V4/V5. Gene prediction ...
+  E. coli 1/20: 5046 genes
+  E. coli 2/20: 4817 genes
+  E. coli 3/20: 4953 genes
+  E. coli 4/20: 5216 genes
+  E. coli 5/20: 5001 genes
+  E. coli 6/20: 5007 genes
+  E. coli 7/20: 4595 genes
+  E. coli 8/20: 5326 genes
+  E. coli 9/20: 4374 genes
+  E. coli 10/20: 4942 genes
+  E. coli 11/20: 5396 genes
+  E. coli 12/20: 5377 genes
+  E. coli 13/20: 5219 genes
+  E. coli 14/20: 4827 genes
+  E. coli 15/20: 4018 genes
+  E. coli 16/20: 4663 genes
+  E. coli 17/20: 5387 genes
+  E. coli 18/20: 5337 genes
+  E. coli 19/20: 5263 genes
+  E. coli 20/20: 5060 genes
+word  whole_genome_free  intergenic_free  genes_register0_phase_aware  genes_register1_phase_aware  genes_register2_phase_aware
+CTAG           0.297016         0.485730                     0.398383                     0.277482                     0.406738
+GGCC           0.572119         0.735988                     0.597014                     0.685044                     0.468761
+TATA           0.719283         0.848523                     0.788853                     0.583740                     0.741747
+GATC           0.787613         0.613174                     0.808062                     0.554664                     0.802806
+CTAC           1.357167         1.386575                     1.393717                     1.065293                     1.128469
+CTTC           1.329426         1.112645                     0.809332                     1.215882                     1.442049
+CGCC           1.251393         1.151447                     1.205580                     1.017244                     1.293925
+CCAG           1.218818         1.173326                     1.056512                     1.107323                     1.137204
+  Pseudomonas: 5681 genes, GC3-GC12 0.310
+  Salmonella: 4629 genes, GC3-GC12 0.093
+  Bacillus: 4226 genes, GC3-GC12 0.005
+  Staphylococcus: 2631 genes, GC3-GC12 -0.165
+  Mycobacterium: 4084 genes, GC3-GC12 0.209
+  Klebsiella: 5452 genes, GC3-GC12 0.183
+     GC1      GC2      GC3  GC3_minus_GC12  phase_contrast                    genome  cnn_auc_penta  cnn_auc_tetra  genome_gc
+0.587302 0.408098 0.554879        0.057180        0.126879 E. coli (20 test genomes)       0.912559       0.934474   0.505740
+0.686738 0.450558 0.878190        0.309542        0.253045               Pseudomonas       0.971489       0.977444   0.665557
+0.593133 0.412556 0.595767        0.092922        0.138805                Salmonella       0.921767       0.951900   0.522389
+0.523179 0.358353 0.445336        0.004569        0.112000                  Bacillus       0.816767       0.822144   0.435144
+0.457114 0.324358 0.225728       -0.165008        0.147164            Staphylococcus       0.728356       0.746778   0.328683
+0.678787 0.500009 0.798407        0.209009        0.202181             Mycobacterium       0.939567       0.943000   0.656147
+0.621918 0.422630 0.705314        0.183040        0.183985                Klebsiella       0.928689       0.936878   0.571215
+     predictor       cnn_auc  spearman_rho        p  genomes
+GC3_minus_GC12 cnn_auc_penta      1.000000 0.000000        7
+GC3_minus_GC12 cnn_auc_tetra      0.892857 0.006807        7
+phase_contrast cnn_auc_penta      0.785714 0.036238        7
+phase_contrast cnn_auc_tetra      0.607143 0.148231        7
+     genome_gc cnn_auc_penta      1.000000 0.000000        7
+     genome_gc cnn_auc_tetra      0.892857 0.006807        7
+           GC3 cnn_auc_penta      1.000000 0.000000        7
+           GC3 cnn_auc_tetra      0.892857 0.006807        7
+
+Outputs written to analysis/experiment_4/ai_claims_fixed/
+Sampling windows ...
+  Pseudomonas: 6,264,404 bp, GC 66.6%, 300 windows
+  Salmonella: 4,951,383 bp, GC 52.2%, 300 windows
+  Bacillus: 4,215,606 bp, GC 43.5%, 300 windows
+  Staphylococcus: 2,821,360 bp, GC 32.9%, 300 windows
+  Mycobacterium: 4,411,532 bp, GC 65.6%, 300 windows
+  Klebsiella: 5,682,321 bp, GC 57.1%, 300 windows
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+  tetra  E. coli (20 test genomes)    CNN                  AUC 0.934
+  tetra  E. coli (20 test genomes)    transformer (kmer)   AUC 0.836
+  tetra  E. coli (20 test genomes)    transformer (nt)     AUC 0.504
+  tetra  E. coli (20 test genomes)    transformer (conv)   AUC 0.833
+  tetra  E. coli (20 test genomes)    6-mer LR             AUC 0.824
+  tetra  Pseudomonas                  CNN                  AUC 0.977
+  tetra  Pseudomonas                  transformer (kmer)   AUC 0.730
+  tetra  Pseudomonas                  transformer (nt)     AUC 0.503
+  tetra  Pseudomonas                  transformer (conv)   AUC 0.878
+  tetra  Pseudomonas                  6-mer LR             AUC 0.689
+  tetra  Salmonella                   CNN                  AUC 0.952
+  tetra  Salmonella                   transformer (kmer)   AUC 0.785
+  tetra  Salmonella                   transformer (nt)     AUC 0.500
+  tetra  Salmonella                   transformer (conv)   AUC 0.820
+  tetra  Salmonella                   6-mer LR             AUC 0.773
+  tetra  Bacillus                     CNN                  AUC 0.822
+  tetra  Bacillus                     transformer (kmer)   AUC 0.555
+  tetra  Bacillus                     transformer (nt)     AUC 0.523
+  tetra  Bacillus                     transformer (conv)   AUC 0.630
+  tetra  Bacillus                     6-mer LR             AUC 0.571
+  tetra  Staphylococcus               CNN                  AUC 0.747
+  tetra  Staphylococcus               transformer (kmer)   AUC 0.537
+  tetra  Staphylococcus               transformer (nt)     AUC 0.505
+  tetra  Staphylococcus               transformer (conv)   AUC 0.580
+  tetra  Staphylococcus               6-mer LR             AUC 0.530
+  tetra  Mycobacterium                CNN                  AUC 0.943
+  tetra  Mycobacterium                transformer (kmer)   AUC 0.634
+  tetra  Mycobacterium                transformer (nt)     AUC 0.485
+  tetra  Mycobacterium                transformer (conv)   AUC 0.767
+  tetra  Mycobacterium                6-mer LR             AUC 0.622
+  tetra  Klebsiella                   CNN                  AUC 0.937
+  tetra  Klebsiella                   transformer (kmer)   AUC 0.679
+  tetra  Klebsiella                   transformer (nt)     AUC 0.488
+  tetra  Klebsiella                   transformer (conv)   AUC 0.800
+  tetra  Klebsiella                   6-mer LR             AUC 0.684
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+  penta  E. coli (20 test genomes)    CNN                  AUC 0.913
+  penta  E. coli (20 test genomes)    transformer (kmer)   AUC 0.599
+  penta  E. coli (20 test genomes)    transformer (nt)     AUC 0.512
+  penta  E. coli (20 test genomes)    transformer (conv)   AUC 0.623
+  penta  E. coli (20 test genomes)    6-mer LR             AUC 0.607
+  penta  Pseudomonas                  CNN                  AUC 0.971
+  penta  Pseudomonas                  transformer (kmer)   AUC 0.543
+  penta  Pseudomonas                  transformer (nt)     AUC 0.502
+  penta  Pseudomonas                  transformer (conv)   AUC 0.725
+  penta  Pseudomonas                  6-mer LR             AUC 0.552
+  penta  Salmonella                   CNN                  AUC 0.922
+  penta  Salmonella                   transformer (kmer)   AUC 0.572
+  penta  Salmonella                   transformer (nt)     AUC 0.503
+  penta  Salmonella                   transformer (conv)   AUC 0.613
+  penta  Salmonella                   6-mer LR             AUC 0.582
+  penta  Bacillus                     CNN                  AUC 0.817
+  penta  Bacillus                     transformer (kmer)   AUC 0.540
+  penta  Bacillus                     transformer (nt)     AUC 0.496
+  penta  Bacillus                     transformer (conv)   AUC 0.549
+  penta  Bacillus                     6-mer LR             AUC 0.536
+  penta  Staphylococcus               CNN                  AUC 0.728
+  penta  Staphylococcus               transformer (kmer)   AUC 0.544
+  penta  Staphylococcus               transformer (nt)     AUC 0.500
+  penta  Staphylococcus               transformer (conv)   AUC 0.535
+  penta  Staphylococcus               6-mer LR             AUC 0.507
+  penta  Mycobacterium                CNN                  AUC 0.940
+  penta  Mycobacterium                transformer (kmer)   AUC 0.512
+  penta  Mycobacterium                transformer (nt)     AUC 0.486
+  penta  Mycobacterium                transformer (conv)   AUC 0.650
+  penta  Mycobacterium                6-mer LR             AUC 0.519
+  penta  Klebsiella                   CNN                  AUC 0.929
+  penta  Klebsiella                   transformer (kmer)   AUC 0.546
+  penta  Klebsiella                   transformer (nt)     AUC 0.491
+  penta  Klebsiella                   transformer (conv)   AUC 0.651
+  penta  Klebsiella                   6-mer LR             AUC 0.547
+
+Outputs written to analysis/experiment_4/unseen_genomes_fixed/
+A. Genome space (HP vs NHP) ...
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+        representation      attribute  neighbour_agreement  chance  lift
+     6-mer frequencies label (HP/NHP)                0.612   0.495 1.236
+     6-mer frequencies        project                0.138   0.075 1.831
+     6-mer frequencies     phylogroup                0.700   0.192 3.655
+      TF-IDF of 8-mers label (HP/NHP)                0.606   0.495 1.224
+      TF-IDF of 8-mers        project                0.150   0.075 1.991
+      TF-IDF of 8-mers     phylogroup                0.808   0.192 4.219
+mean word2vec (6-mers) label (HP/NHP)                0.556   0.495 1.123
+mean word2vec (6-mers)        project                0.120   0.075 1.592
+mean word2vec (6-mers)     phylogroup                0.382   0.192 1.995
+
+B. Window space (real vs shuffled) ...
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:405: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:4160: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.fit(X, y, ensure_all_finite, **kwargs)
+/home/rajvi/Language_of_DNA_RNA/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+         task                       space  dims  neighbour_agreement  chance
+real_vs_penta         input: 6-mer counts  2080                0.498   0.500
+real_vs_penta      mean word2vec (6-mers)    64                0.499   0.500
+real_vs_penta                learned: CNN   128                0.745   0.500
+real_vs_penta learned: transformer (kmer)   128                0.510   0.500
+real_vs_penta   learned: transformer (nt)   128                0.508   0.500
+real_vs_penta learned: transformer (conv)   128                0.521   0.500
+
+Outputs written to analysis/experiment_4/space_fixed/
+Finished Sun Nov 22 01:27:45 UTC 2026

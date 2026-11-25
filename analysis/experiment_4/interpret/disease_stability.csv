@@ -1,0 +1,3 @@
+scheme,folds,mean_jaccard_top50_between_folds,mean_overlap_with_full_model_top50
+S1 random genome folds,5,0.27811170210813385,0.608
+S3 lab + lineage held out,11,0.2942028186053233,0.52

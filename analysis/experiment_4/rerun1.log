@@ -1,0 +1,257 @@
+nohup: ignoring input
+Building corpora (training genomes only) ...
+Training word2vec ...
+  codon: 80,000 sentences, 24,466,066 tokens, vocab 64 (144s)
+  codon_control: 80,000 sentences, 24,466,066 tokens, vocab 64 (132s)
+  codon_control_global: 80,000 sentences, 24,466,066 tokens, vocab 64 (141s)
+  genome_k3: loaded from data/processed/experiment_4/w2v_genome_k3.kv
+  genome_k4: loaded from data/processed/experiment_4/w2v_genome_k4.kv
+  genome_k6: loaded from data/processed/experiment_4/w2v_genome_k6.kv
+
+                        corpus vectors  mean_cos_synonymous  mean_cos_other  T1_auc_synonymous  T1_p  T1_auc_same_first_two_letters  T1_nn_hit_rate  T1_nn_chance  T2_auc_same_aa_class
+                    codon text centred                0.175          -0.024              0.723 0.000                          0.635           0.441         0.049                 0.558
+ control: shuffled within gene centred                0.149          -0.017              0.621 0.000                          0.447           0.203         0.049                 0.568
+control: shuffled across genes centred               -0.038          -0.015              0.464 0.870                          0.571           0.017         0.049                 0.479
+               genome text k=3 centred                0.217          -0.028              0.786 0.000                          0.376           0.339         0.049                 0.547
+                    codon text     raw                0.930           0.920              0.620 0.000                          0.590           0.407         0.049                 0.539
+ control: shuffled within gene     raw                0.984           0.983              0.580 0.006                          0.524           0.203         0.049                 0.579
+control: shuffled across genes     raw                0.998           0.998              0.426 0.990                          0.519           0.051         0.049                 0.535
+               genome text k=3     raw                0.961           0.951              0.696 0.000                          0.392           0.271         0.049                 0.549
+
+         corpus  T3_mean_cos_revcomp  T3_mean_cos_random  T3_auc_revcomp
+genome text k=3               -0.018              -0.000           0.485
+genome text k=4               -0.022               0.002           0.472
+genome text k=6                0.036               0.001           0.547
+
+Done in 7.7 min. Outputs in analysis/experiment_4/embeddings/
+Keeping 70 earlier result rows for tasks not re-run.
+=== Disease task (HP vs NHP) ===
+  noise_k0      LR   S1 random genome folds     AUC 0.618 [0.50, 0.74] (1s)
+  noise_k0      LR   S2 projects held out       AUC 0.663 [0.53, 0.77] (1s)
+  noise_k0      LR   S3 lab + lineage held out  AUC 0.527 [0.41, 0.66] (1s)
+  noise_k0      LR   S4 held-out test genomes   AUC 0.500
+  noise_k0      Tree S1 random genome folds     AUC 0.544 [0.41, 0.66] (2s)
+  noise_k0      Tree S2 projects held out       AUC 0.507 [0.37, 0.63] (2s)
+  noise_k0      Tree S3 lab + lineage held out  AUC 0.514 [0.39, 0.66] (3s)
+  noise_k0      Tree S4 held-out test genomes   AUC 0.580
+  noise_k0      RF   S1 random genome folds     AUC 0.609 [0.48, 0.73] (6s)
+  noise_k0      RF   S2 projects held out       AUC 0.736 [0.63, 0.83] (6s)
+  noise_k0      RF   S3 lab + lineage held out  AUC 0.555 [0.42, 0.67] (13s)
+  noise_k0      RF   S4 held-out test genomes   AUC 0.400
+  noise_k0      MLP  S1 random genome folds     AUC 0.618 [0.45, 0.73] (4s)
+  noise_k0      MLP  S2 projects held out       AUC 0.719 [0.63, 0.82] (3s)
+  noise_k0      MLP  S3 lab + lineage held out  AUC 0.459 [0.33, 0.57] (4s)
+  noise_k0      MLP  S4 held-out test genomes   AUC 0.310
+  bow_k3        LR   S1 random genome folds     AUC 0.539 [0.42, 0.64] (1s)
+  bow_k3        LR   S2 projects held out       AUC 0.529 [0.41, 0.67] (1s)
+  bow_k3        LR   S3 lab + lineage held out  AUC 0.527 [0.40, 0.65] (1s)
+  bow_k3        LR   S4 held-out test genomes   AUC 0.270
+  bow_k3        Tree S1 random genome folds     AUC 0.536 [0.40, 0.68] (1s)
+  bow_k3        Tree S2 projects held out       AUC 0.613 [0.48, 0.73] (1s)
+  bow_k3        Tree S3 lab + lineage held out  AUC 0.412 [0.28, 0.54] (2s)
+  bow_k3        Tree S4 held-out test genomes   AUC 0.560
+  bow_k3        RF   S1 random genome folds     AUC 0.557 [0.44, 0.70] (7s)
+  bow_k3        RF   S2 projects held out       AUC 0.536 [0.41, 0.66] (7s)
+  bow_k3        RF   S3 lab + lineage held out  AUC 0.506 [0.37, 0.62] (13s)
+  bow_k3        RF   S4 held-out test genomes   AUC 0.330
+  bow_k3        MLP  S1 random genome folds     AUC 0.517 [0.40, 0.66] (4s)
+  bow_k3        MLP  S2 projects held out       AUC 0.738 [0.62, 0.84] (3s)
+  bow_k3        MLP  S3 lab + lineage held out  AUC 0.421 [0.29, 0.54] (6s)
+  bow_k3        MLP  S4 held-out test genomes   AUC 0.240
+  tfidf_k3      LR   S1 random genome folds     AUC 0.542 [0.42, 0.66] (1s)
+  tfidf_k3      LR   S2 projects held out       AUC 0.515 [0.40, 0.64] (1s)
+  tfidf_k3      LR   S3 lab + lineage held out  AUC 0.537 [0.43, 0.67] (1s)
+  tfidf_k3      LR   S4 held-out test genomes   AUC 0.260
+  tfidf_k3      Tree S1 random genome folds     AUC 0.546 [0.43, 0.66] (2s)
+  tfidf_k3      Tree S2 projects held out       AUC 0.605 [0.47, 0.72] (2s)
+  tfidf_k3      Tree S3 lab + lineage held out  AUC 0.583 [0.45, 0.68] (2s)
+  tfidf_k3      Tree S4 held-out test genomes   AUC 0.480
+  tfidf_k3      RF   S1 random genome folds     AUC 0.609 [0.48, 0.74] (8s)
+  tfidf_k3      RF   S2 projects held out       AUC 0.538 [0.38, 0.66] (7s)
+  tfidf_k3      RF   S3 lab + lineage held out  AUC 0.508 [0.40, 0.63] (15s)
+  tfidf_k3      RF   S4 held-out test genomes   AUC 0.300
+  tfidf_k3      MLP  S1 random genome folds     AUC 0.502 [0.37, 0.61] (4s)
+  tfidf_k3      MLP  S2 projects held out       AUC 0.634 [0.51, 0.75] (4s)
+  tfidf_k3      MLP  S3 lab + lineage held out  AUC 0.495 [0.37, 0.61] (6s)
+  tfidf_k3      MLP  S4 held-out test genomes   AUC 0.250
+  bow_k6        LR   S1 random genome folds     AUC 0.708 [0.60, 0.81] (5s)
+  bow_k6        LR   S2 projects held out       AUC 0.627 [0.51, 0.74] (5s)
+  bow_k6        LR   S3 lab + lineage held out  AUC 0.631 [0.52, 0.75] (9s)
+  bow_k6        LR   S4 held-out test genomes   AUC 0.460
+  bow_k6        Tree S1 random genome folds     AUC 0.520 [0.39, 0.65] (9s)
+  bow_k6        Tree S2 projects held out       AUC 0.495 [0.36, 0.62] (9s)
+  bow_k6        Tree S3 lab + lineage held out  AUC 0.398 [0.28, 0.53] (19s)
+  bow_k6        Tree S4 held-out test genomes   AUC 0.520
+  bow_k6        RF   S1 random genome folds     AUC 0.554 [0.42, 0.67] (21s)
+  bow_k6        RF   S2 projects held out       AUC 0.474 [0.35, 0.60] (18s)
+  bow_k6        RF   S3 lab + lineage held out  AUC 0.505 [0.39, 0.64] (37s)
+  bow_k6        RF   S4 held-out test genomes   AUC 0.670
+  bow_k6        MLP  S1 random genome folds     AUC 0.592 [0.47, 0.70] (36s)
+  bow_k6        MLP  S2 projects held out       AUC 0.496 [0.37, 0.64] (23s)
+  bow_k6        MLP  S3 lab + lineage held out  AUC 0.539 [0.42, 0.66] (56s)
+  bow_k6        MLP  S4 held-out test genomes   AUC 0.520
+  tfidf_k6      LR   S1 random genome folds     AUC 0.706 [0.60, 0.81] (4s)
+  tfidf_k6      LR   S2 projects held out       AUC 0.626 [0.50, 0.76] (6s)
+  tfidf_k6      LR   S3 lab + lineage held out  AUC 0.627 [0.50, 0.76] (10s)
+  tfidf_k6      LR   S4 held-out test genomes   AUC 0.440
+  tfidf_k6      Tree S1 random genome folds     AUC 0.604 [0.48, 0.73] (31s)
+  tfidf_k6      Tree S2 projects held out       AUC 0.633 [0.52, 0.74] (26s)
+  tfidf_k6      Tree S3 lab + lineage held out  AUC 0.649 [0.52, 0.78] (53s)
+  tfidf_k6      Tree S4 held-out test genomes   AUC 0.440
+  tfidf_k6      RF   S1 random genome folds     AUC 0.589 [0.46, 0.73] (28s)
+  tfidf_k6      RF   S2 projects held out       AUC 0.396 [0.28, 0.53] (24s)
+  tfidf_k6      RF   S3 lab + lineage held out  AUC 0.484 [0.32, 0.61] (48s)
+  tfidf_k6      RF   S4 held-out test genomes   AUC 0.690
+  tfidf_k6      MLP  S1 random genome folds     AUC 0.564 [0.46, 0.67] (38s)
+  tfidf_k6      MLP  S2 projects held out       AUC 0.562 [0.44, 0.69] (20s)
+  tfidf_k6      MLP  S3 lab + lineage held out  AUC 0.571 [0.46, 0.67] (62s)
+  tfidf_k6      MLP  S4 held-out test genomes   AUC 0.480
+  tfidf_k8      LR   S1 random genome folds     AUC 0.487 [0.35, 0.60] (7s)
+  tfidf_k8      LR   S2 projects held out       AUC 0.436 [0.33, 0.54] (9s)
+  tfidf_k8      LR   S3 lab + lineage held out  AUC 0.561 [0.42, 0.69] (14s)
+  tfidf_k8      LR   S4 held-out test genomes   AUC 0.500
+  tfidf_k8      Tree S1 random genome folds     AUC 0.627 [0.51, 0.72] (31s)
+  tfidf_k8      Tree S2 projects held out       AUC 0.554 [0.41, 0.69] (27s)
+  tfidf_k8      Tree S3 lab + lineage held out  AUC 0.434 [0.32, 0.57] (55s)
+  tfidf_k8      Tree S4 held-out test genomes   AUC 0.450
+  tfidf_k8      MLP  S1 random genome folds     AUC 0.512 [0.39, 0.62] (203s)
+  tfidf_k8      MLP  S2 projects held out       AUC 0.548 [0.43, 0.67] (175s)
+  tfidf_k8      MLP  S3 lab + lineage held out  AUC 0.460 [0.33, 0.57] (335s)
+  tfidf_k8      MLP  S4 held-out test genomes   AUC 0.530
+  w2v_k3        LR   S1 random genome folds     AUC 0.649 [0.52, 0.77] (1s)
+  w2v_k3        LR   S2 projects held out       AUC 0.614 [0.50, 0.74] (1s)
+  w2v_k3        LR   S3 lab + lineage held out  AUC 0.546 [0.42, 0.67] (1s)
+  w2v_k3        LR   S4 held-out test genomes   AUC 0.390
+  w2v_k3        Tree S1 random genome folds     AUC 0.555 [0.43, 0.69] (2s)
+  w2v_k3        Tree S2 projects held out       AUC 0.569 [0.46, 0.69] (2s)
+  w2v_k3        Tree S3 lab + lineage held out  AUC 0.595 [0.48, 0.72] (3s)
+  w2v_k3        Tree S4 held-out test genomes   AUC 0.800
+  w2v_k3        RF   S1 random genome folds     AUC 0.630 [0.52, 0.75] (6s)
+  w2v_k3        RF   S2 projects held out       AUC 0.579 [0.46, 0.69] (7s)
+  w2v_k3        RF   S3 lab + lineage held out  AUC 0.438 [0.31, 0.57] (14s)
+  w2v_k3        RF   S4 held-out test genomes   AUC 0.590
+  w2v_k3        MLP  S1 random genome folds     AUC 0.624 [0.50, 0.75] (3s)
+  w2v_k3        MLP  S2 projects held out       AUC 0.747 [0.61, 0.84] (2s)
+  w2v_k3        MLP  S3 lab + lineage held out  AUC 0.509 [0.35, 0.63] (6s)
+  w2v_k3        MLP  S4 held-out test genomes   AUC 0.450
+  w2v_k4        LR   S1 random genome folds     AUC 0.669 [0.54, 0.78] (1s)
+  w2v_k4        LR   S2 projects held out       AUC 0.628 [0.51, 0.74] (1s)
+  w2v_k4        LR   S3 lab + lineage held out  AUC 0.547 [0.42, 0.66] (10s)
+  w2v_k4        LR   S4 held-out test genomes   AUC 0.420
+  w2v_k4        Tree S1 random genome folds     AUC 0.515 [0.37, 0.64] (3s)
+  w2v_k4        Tree S2 projects held out       AUC 0.499 [0.35, 0.64] (3s)
+  w2v_k4        Tree S3 lab + lineage held out  AUC 0.551 [0.42, 0.67] (4s)
+  w2v_k4        Tree S4 held-out test genomes   AUC 0.590
+  w2v_k4        RF   S1 random genome folds     AUC 0.493 [0.37, 0.62] (9s)
+  w2v_k4        RF   S2 projects held out       AUC 0.477 [0.35, 0.59] (8s)
+  w2v_k4        RF   S3 lab + lineage held out  AUC 0.437 [0.31, 0.56] (15s)
+  w2v_k4        RF   S4 held-out test genomes   AUC 0.460
+  w2v_k4        MLP  S1 random genome folds     AUC 0.592 [0.47, 0.71] (5s)
+  w2v_k4        MLP  S2 projects held out       AUC 0.421 [0.28, 0.55] (5s)
+  w2v_k4        MLP  S3 lab + lineage held out  AUC 0.432 [0.30, 0.55] (9s)
+  w2v_k4        MLP  S4 held-out test genomes   AUC 0.630
+  w2v_k6        LR   S1 random genome folds     AUC 0.531 [0.40, 0.67] (1s)
+  w2v_k6        LR   S2 projects held out       AUC 0.509 [0.40, 0.63] (2s)
+  w2v_k6        LR   S3 lab + lineage held out  AUC 0.483 [0.34, 0.61] (7s)
+  w2v_k6        LR   S4 held-out test genomes   AUC 0.390
+  w2v_k6        Tree S1 random genome folds     AUC 0.463 [0.32, 0.60] (4s)
+  w2v_k6        Tree S2 projects held out       AUC 0.413 [0.30, 0.55] (3s)
+  w2v_k6        Tree S3 lab + lineage held out  AUC 0.506 [0.37, 0.64] (6s)
+  w2v_k6        Tree S4 held-out test genomes   AUC 0.420
+  w2v_k6        RF   S1 random genome folds     AUC 0.512 [0.39, 0.63] (9s)
+  w2v_k6        RF   S2 projects held out       AUC 0.534 [0.43, 0.66] (9s)
+  w2v_k6        RF   S3 lab + lineage held out  AUC 0.382 [0.27, 0.49] (19s)
+  w2v_k6        RF   S4 held-out test genomes   AUC 0.480
+  w2v_k6        MLP  S1 random genome folds     AUC 0.546 [0.44, 0.67] (9s)
+  w2v_k6        MLP  S2 projects held out       AUC 0.425 [0.32, 0.56] (8s)
+  w2v_k6        MLP  S3 lab + lineage held out  AUC 0.489 [0.37, 0.60] (13s)
+  w2v_k6        MLP  S4 held-out test genomes   AUC 0.390
+  w2v_tfidf_k6  LR   S1 random genome folds     AUC 0.530 [0.40, 0.66] (3s)
+  w2v_tfidf_k6  LR   S2 projects held out       AUC 0.512 [0.36, 0.62] (3s)
+  w2v_tfidf_k6  LR   S3 lab + lineage held out  AUC 0.499 [0.39, 0.62] (10s)
+  w2v_tfidf_k6  LR   S4 held-out test genomes   AUC 0.410
+  w2v_tfidf_k6  Tree S1 random genome folds     AUC 0.444 [0.33, 0.57] (4s)
+  w2v_tfidf_k6  Tree S2 projects held out       AUC 0.536 [0.41, 0.67] (4s)
+  w2v_tfidf_k6  Tree S3 lab + lineage held out  AUC 0.542 [0.43, 0.64] (7s)
+  w2v_tfidf_k6  Tree S4 held-out test genomes   AUC 0.400
+  w2v_tfidf_k6  RF   S1 random genome folds     AUC 0.503 [0.37, 0.62] (10s)
+  w2v_tfidf_k6  RF   S2 projects held out       AUC 0.469 [0.35, 0.59] (10s)
+  w2v_tfidf_k6  RF   S3 lab + lineage held out  AUC 0.438 [0.33, 0.56] (19s)
+  w2v_tfidf_k6  RF   S4 held-out test genomes   AUC 0.390
+  w2v_tfidf_k6  MLP  S1 random genome folds     AUC 0.549 [0.41, 0.67] (8s)
+  w2v_tfidf_k6  MLP  S2 projects held out       AUC 0.592 [0.46, 0.73] (9s)
+  w2v_tfidf_k6  MLP  S3 lab + lineage held out  AUC 0.549 [0.41, 0.66] (15s)
+  w2v_tfidf_k6  MLP  S4 held-out test genomes   AUC 0.390
+
+Outputs written to analysis/experiment_4/representation_grid/
+Sampling windows ...
+  Pseudomonas: 6,264,404 bp, GC 66.6%, 300 windows
+  Salmonella: 4,951,383 bp, GC 52.2%, 300 windows
+  Bacillus: 4,215,606 bp, GC 43.5%, 300 windows
+  Staphylococcus: 2,821,360 bp, GC 32.9%, 300 windows
+  Mycobacterium: 4,411,532 bp, GC 65.6%, 300 windows
+  Klebsiella: 5,682,321 bp, GC 57.1%, 300 windows
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+  tetra  E. coli (20 test genomes)    CNN                  AUC 0.934
+  tetra  E. coli (20 test genomes)    transformer (kmer)   AUC 0.836
+  tetra  E. coli (20 test genomes)    transformer (nt)     AUC 0.497
+  tetra  E. coli (20 test genomes)    6-mer LR             AUC 0.824
+  tetra  Pseudomonas                  CNN                  AUC 0.977
+  tetra  Pseudomonas                  transformer (kmer)   AUC 0.735
+  tetra  Pseudomonas                  transformer (nt)     AUC 0.511
+  tetra  Pseudomonas                  6-mer LR             AUC 0.689
+  tetra  Salmonella                   CNN                  AUC 0.952
+  tetra  Salmonella                   transformer (kmer)   AUC 0.777
+  tetra  Salmonella                   transformer (nt)     AUC 0.484
+  tetra  Salmonella                   6-mer LR             AUC 0.773
+  tetra  Bacillus                     CNN                  AUC 0.822
+  tetra  Bacillus                     transformer (kmer)   AUC 0.553
+  tetra  Bacillus                     transformer (nt)     AUC 0.504
+  tetra  Bacillus                     6-mer LR             AUC 0.571
+  tetra  Staphylococcus               CNN                  AUC 0.747
+  tetra  Staphylococcus               transformer (kmer)   AUC 0.545
+  tetra  Staphylococcus               transformer (nt)     AUC 0.500
+  tetra  Staphylococcus               6-mer LR             AUC 0.530
+  tetra  Mycobacterium                CNN                  AUC 0.943
+  tetra  Mycobacterium                transformer (kmer)   AUC 0.626
+  tetra  Mycobacterium                transformer (nt)     AUC 0.499
+  tetra  Mycobacterium                6-mer LR             AUC 0.622
+  tetra  Klebsiella                   CNN                  AUC 0.937
+  tetra  Klebsiella                   transformer (kmer)   AUC 0.695
+  tetra  Klebsiella                   transformer (nt)     AUC 0.507
+  tetra  Klebsiella                   6-mer LR             AUC 0.684
+/home/rajvi/Language_of_DNA_RNA/scripts/experiment_4/lang_common.py:397: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.enc = nn.TransformerEncoder(layer, layers)
+  penta  E. coli (20 test genomes)    CNN                  AUC 0.913
+  penta  E. coli (20 test genomes)    transformer (kmer)   AUC 0.603
+  penta  E. coli (20 test genomes)    transformer (nt)     AUC 0.492
+  penta  E. coli (20 test genomes)    6-mer LR             AUC 0.607
+  penta  Pseudomonas                  CNN                  AUC 0.971
+  penta  Pseudomonas                  transformer (kmer)   AUC 0.551
+  penta  Pseudomonas                  transformer (nt)     AUC 0.510
+  penta  Pseudomonas                  6-mer LR             AUC 0.552
+  penta  Salmonella                   CNN                  AUC 0.922
+  penta  Salmonella                   transformer (kmer)   AUC 0.580
+  penta  Salmonella                   transformer (nt)     AUC 0.486
+  penta  Salmonella                   6-mer LR             AUC 0.582
+  penta  Bacillus                     CNN                  AUC 0.817
+  penta  Bacillus                     transformer (kmer)   AUC 0.550
+  penta  Bacillus                     transformer (nt)     AUC 0.490
+  penta  Bacillus                     6-mer LR             AUC 0.536
+  penta  Staphylococcus               CNN                  AUC 0.728
+  penta  Staphylococcus               transformer (kmer)   AUC 0.502
+  penta  Staphylococcus               transformer (nt)     AUC 0.510
+  penta  Staphylococcus               6-mer LR             AUC 0.507
+  penta  Mycobacterium                CNN                  AUC 0.940
+  penta  Mycobacterium                transformer (kmer)   AUC 0.506
+  penta  Mycobacterium                transformer (nt)     AUC 0.501
+  penta  Mycobacterium                6-mer LR             AUC 0.519
+  penta  Klebsiella                   CNN                  AUC 0.929
+  penta  Klebsiella                   transformer (kmer)   AUC 0.533
+  penta  Klebsiella                   transformer (nt)     AUC 0.493
+  penta  Klebsiella                   6-mer LR             AUC 0.547
+
+Outputs written to analysis/experiment_4/unseen_genomes/
+Wrote docs/ai_explanations/prompt.md with 11 observations, and docs/ai_explanations/claims_log.csv.
+Finished Sat Nov 21 22:21:07 UTC 2026

@@ -1,0 +1,71 @@
+task,genome,gc,model,auc,windows
+real_vs_tetra,E. coli (20 test genomes),0.50574,CNN,0.9344744583333332,6000
+real_vs_tetra,E. coli (20 test genomes),0.50574,transformer (kmer),0.8358254722222223,6000
+real_vs_tetra,E. coli (20 test genomes),0.50574,transformer (nt),0.504327388888889,6000
+real_vs_tetra,E. coli (20 test genomes),0.50574,transformer (conv),0.832674125,6000
+real_vs_tetra,E. coli (20 test genomes),0.50574,6-mer LR,0.8235893194444444,6000
+real_vs_tetra,Pseudomonas,0.6655573299550923,CNN,0.9774444444444443,300
+real_vs_tetra,Pseudomonas,0.6655573299550923,transformer (kmer),0.7301777777777778,300
+real_vs_tetra,Pseudomonas,0.6655573299550923,transformer (nt),0.5030222222222223,300
+real_vs_tetra,Pseudomonas,0.6655573299550923,transformer (conv),0.8777444444444444,300
+real_vs_tetra,Pseudomonas,0.6655573299550923,6-mer LR,0.6890444444444443,300
+real_vs_tetra,Salmonella,0.5223887952113582,CNN,0.9519,300
+real_vs_tetra,Salmonella,0.5223887952113582,transformer (kmer),0.7852666666666668,300
+real_vs_tetra,Salmonella,0.5223887952113582,transformer (nt),0.5002444444444445,300
+real_vs_tetra,Salmonella,0.5223887952113582,transformer (conv),0.8200222222222223,300
+real_vs_tetra,Salmonella,0.5223887952113582,6-mer LR,0.7727222222222222,300
+real_vs_tetra,Bacillus,0.43514408130171556,CNN,0.8221444444444446,300
+real_vs_tetra,Bacillus,0.43514408130171556,transformer (kmer),0.5549333333333334,300
+real_vs_tetra,Bacillus,0.43514408130171556,transformer (nt),0.5233777777777778,300
+real_vs_tetra,Bacillus,0.43514408130171556,transformer (conv),0.6299666666666667,300
+real_vs_tetra,Bacillus,0.43514408130171556,6-mer LR,0.5705666666666667,300
+real_vs_tetra,Staphylococcus,0.3286826211472481,CNN,0.7467777777777778,300
+real_vs_tetra,Staphylococcus,0.3286826211472481,transformer (kmer),0.5374111111111112,300
+real_vs_tetra,Staphylococcus,0.3286826211472481,transformer (nt),0.505261111111111,300
+real_vs_tetra,Staphylococcus,0.3286826211472481,transformer (conv),0.5796777777777777,300
+real_vs_tetra,Staphylococcus,0.3286826211472481,6-mer LR,0.5302222222222223,300
+real_vs_tetra,Mycobacterium,0.6561466628826449,CNN,0.943,300
+real_vs_tetra,Mycobacterium,0.6561466628826449,transformer (kmer),0.6337777777777779,300
+real_vs_tetra,Mycobacterium,0.6561466628826449,transformer (nt),0.48512222222222223,300
+real_vs_tetra,Mycobacterium,0.6561466628826449,transformer (conv),0.7671111111111111,300
+real_vs_tetra,Mycobacterium,0.6561466628826449,6-mer LR,0.6220111111111111,300
+real_vs_tetra,Klebsiella,0.5712153537260567,CNN,0.9368777777777777,300
+real_vs_tetra,Klebsiella,0.5712153537260567,transformer (kmer),0.6787444444444445,300
+real_vs_tetra,Klebsiella,0.5712153537260567,transformer (nt),0.4883055555555556,300
+real_vs_tetra,Klebsiella,0.5712153537260567,transformer (conv),0.7995111111111111,300
+real_vs_tetra,Klebsiella,0.5712153537260567,6-mer LR,0.6836555555555556,300
+real_vs_penta,E. coli (20 test genomes),0.50574,CNN,0.9125589583333336,6000
+real_vs_penta,E. coli (20 test genomes),0.50574,transformer (kmer),0.5993267361111111,6000
+real_vs_penta,E. coli (20 test genomes),0.50574,transformer (nt),0.5116890555555555,6000
+real_vs_penta,E. coli (20 test genomes),0.50574,transformer (conv),0.6234942222222223,6000
+real_vs_penta,E. coli (20 test genomes),0.50574,6-mer LR,0.6068874166666667,6000
+real_vs_penta,Pseudomonas,0.6655573299550923,CNN,0.9714888888888888,300
+real_vs_penta,Pseudomonas,0.6655573299550923,transformer (kmer),0.5434888888888889,300
+real_vs_penta,Pseudomonas,0.6655573299550923,transformer (nt),0.5017722222222223,300
+real_vs_penta,Pseudomonas,0.6655573299550923,transformer (conv),0.7252555555555555,300
+real_vs_penta,Pseudomonas,0.6655573299550923,6-mer LR,0.5520888888888889,300
+real_vs_penta,Salmonella,0.5223887952113582,CNN,0.9217666666666666,300
+real_vs_penta,Salmonella,0.5223887952113582,transformer (kmer),0.5720888888888889,300
+real_vs_penta,Salmonella,0.5223887952113582,transformer (nt),0.5028666666666667,300
+real_vs_penta,Salmonella,0.5223887952113582,transformer (conv),0.6125333333333334,300
+real_vs_penta,Salmonella,0.5223887952113582,6-mer LR,0.5815,300
+real_vs_penta,Bacillus,0.43514408130171556,CNN,0.8167666666666666,300
+real_vs_penta,Bacillus,0.43514408130171556,transformer (kmer),0.5395000000000001,300
+real_vs_penta,Bacillus,0.43514408130171556,transformer (nt),0.4958611111111111,300
+real_vs_penta,Bacillus,0.43514408130171556,transformer (conv),0.5485666666666666,300
+real_vs_penta,Bacillus,0.43514408130171556,6-mer LR,0.5363777777777778,300
+real_vs_penta,Staphylococcus,0.3286826211472481,CNN,0.7283555555555556,300
+real_vs_penta,Staphylococcus,0.3286826211472481,transformer (kmer),0.5443666666666667,300
+real_vs_penta,Staphylococcus,0.3286826211472481,transformer (nt),0.5003111111111112,300
+real_vs_penta,Staphylococcus,0.3286826211472481,transformer (conv),0.5348222222222222,300
+real_vs_penta,Staphylococcus,0.3286826211472481,6-mer LR,0.5065222222222222,300
+real_vs_penta,Mycobacterium,0.6561466628826449,CNN,0.9395666666666667,300
+real_vs_penta,Mycobacterium,0.6561466628826449,transformer (kmer),0.5115000000000001,300
+real_vs_penta,Mycobacterium,0.6561466628826449,transformer (nt),0.4861111111111111,300
+real_vs_penta,Mycobacterium,0.6561466628826449,transformer (conv),0.6503222222222222,300
+real_vs_penta,Mycobacterium,0.6561466628826449,6-mer LR,0.5187333333333333,300
+real_vs_penta,Klebsiella,0.5712153537260567,CNN,0.928688888888889,300
+real_vs_penta,Klebsiella,0.5712153537260567,transformer (kmer),0.5461777777777778,300
+real_vs_penta,Klebsiella,0.5712153537260567,transformer (nt),0.49096666666666666,300
+real_vs_penta,Klebsiella,0.5712153537260567,transformer (conv),0.6507333333333334,300
+real_vs_penta,Klebsiella,0.5712153537260567,6-mer LR,0.5469888888888889,300

@@ -1,0 +1,7 @@
+task,space,dims,neighbour_agreement,chance
+real_vs_penta,input: 6-mer counts,2080,0.4981,0.49987496874218557
+real_vs_penta,mean word2vec (6-mers),64,0.4992,0.49987496874218557
+real_vs_penta,learned: CNN,128,0.74515,0.49987496874218557
+real_vs_penta,learned: transformer (kmer),128,0.5098,0.49987496874218557
+real_vs_penta,learned: transformer (nt),128,0.50765,0.49987496874218557
+real_vs_penta,learned: transformer (conv),128,0.5214,0.49987496874218557

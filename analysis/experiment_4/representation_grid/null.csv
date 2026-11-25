@@ -1,0 +1,801 @@
+scheme,rep,auc
+S1 random genome folds,0,0.523125
+S2 projects held out,0,0.599375
+S3 lab + lineage held out,0,0.5075
+S4 held-out test genomes,0,0.5
+S1 random genome folds,1,0.4325
+S2 projects held out,1,0.37125
+S3 lab + lineage held out,1,0.37437499999999996
+S4 held-out test genomes,1,0.44
+S1 random genome folds,2,0.6575
+S2 projects held out,2,0.67375
+S3 lab + lineage held out,2,0.633125
+S4 held-out test genomes,2,0.45000000000000007
+S1 random genome folds,3,0.485
+S2 projects held out,3,0.4925
+S3 lab + lineage held out,3,0.43750000000000006
+S4 held-out test genomes,3,0.34
+S1 random genome folds,4,0.474375
+S2 projects held out,4,0.48937499999999995
+S3 lab + lineage held out,4,0.47875
+S4 held-out test genomes,4,0.53
+S1 random genome folds,5,0.441875
+S2 projects held out,5,0.43562500000000004
+S3 lab + lineage held out,5,0.34687500000000004
+S4 held-out test genomes,5,0.44
+S1 random genome folds,6,0.44687499999999997
+S2 projects held out,6,0.46562500000000007
+S3 lab + lineage held out,6,0.44125000000000003
+S4 held-out test genomes,6,0.38
+S1 random genome folds,7,0.5806250000000001
+S2 projects held out,7,0.650625
+S3 lab + lineage held out,7,0.52
+S4 held-out test genomes,7,0.48
+S1 random genome folds,8,0.535
+S2 projects held out,8,0.451875
+S3 lab + lineage held out,8,0.5737500000000001
+S4 held-out test genomes,8,0.62
+S1 random genome folds,9,0.485625
+S2 projects held out,9,0.524375
+S3 lab + lineage held out,9,0.49374999999999997
+S4 held-out test genomes,9,0.55
+S1 random genome folds,10,0.48187500000000005
+S2 projects held out,10,0.47125
+S3 lab + lineage held out,10,0.494375
+S4 held-out test genomes,10,0.74
+S1 random genome folds,11,0.558125
+S2 projects held out,11,0.52
+S3 lab + lineage held out,11,0.3775
+S4 held-out test genomes,11,0.54
+S1 random genome folds,12,0.45437500000000003
+S2 projects held out,12,0.4875
+S3 lab + lineage held out,12,0.4425
+S4 held-out test genomes,12,0.35
+S1 random genome folds,13,0.411875
+S2 projects held out,13,0.465
+S3 lab + lineage held out,13,0.45812499999999995
+S4 held-out test genomes,13,0.5499999999999999
+S1 random genome folds,14,0.615
+S2 projects held out,14,0.610625
+S3 lab + lineage held out,14,0.5656249999999999
+S4 held-out test genomes,14,0.41999999999999993
+S1 random genome folds,15,0.479375
+S2 projects held out,15,0.4149999999999999
+S3 lab + lineage held out,15,0.478125
+S4 held-out test genomes,15,0.65
+S1 random genome folds,16,0.5856250000000001
+S2 projects held out,16,0.6531250000000001
+S3 lab + lineage held out,16,0.6331249999999999
+S4 held-out test genomes,16,0.4
+S1 random genome folds,17,0.36875
+S2 projects held out,17,0.3325
+S3 lab + lineage held out,17,0.328125
+S4 held-out test genomes,17,0.33
+S1 random genome folds,18,0.551875
+S2 projects held out,18,0.5118749999999999
+S3 lab + lineage held out,18,0.44375000000000003
+S4 held-out test genomes,18,0.39
+S1 random genome folds,19,0.670625
+S2 projects held out,19,0.576875
+S3 lab + lineage held out,19,0.58125
+S4 held-out test genomes,19,0.38
+S1 random genome folds,20,0.41500000000000004
+S2 projects held out,20,0.474375
+S3 lab + lineage held out,20,0.449375
+S4 held-out test genomes,20,0.35
+S1 random genome folds,21,0.50375
+S2 projects held out,21,0.464375
+S3 lab + lineage held out,21,0.496875
+S4 held-out test genomes,21,0.6400000000000001
+S1 random genome folds,22,0.44375
+S2 projects held out,22,0.49875
+S3 lab + lineage held out,22,0.455625
+S4 held-out test genomes,22,0.62
+S1 random genome folds,23,0.671875
+S2 projects held out,23,0.611875
+S3 lab + lineage held out,23,0.66375
+S4 held-out test genomes,23,0.44000000000000006
+S1 random genome folds,24,0.5737499999999999
+S2 projects held out,24,0.48562500000000003
+S3 lab + lineage held out,24,0.5599999999999999
+S4 held-out test genomes,24,0.44000000000000006
+S1 random genome folds,25,0.4837499999999999
+S2 projects held out,25,0.5743750000000001
+S3 lab + lineage held out,25,0.541875
+S4 held-out test genomes,25,0.5899999999999999
+S1 random genome folds,26,0.51125
+S2 projects held out,26,0.49124999999999996
+S3 lab + lineage held out,26,0.5843750000000001
+S4 held-out test genomes,26,0.38
+S1 random genome folds,27,0.525625
+S2 projects held out,27,0.47
+S3 lab + lineage held out,27,0.515
+S4 held-out test genomes,27,0.4
+S1 random genome folds,28,0.49687499999999996
+S2 projects held out,28,0.4900000000000001
+S3 lab + lineage held out,28,0.49187499999999995
+S4 held-out test genomes,28,0.6300000000000001
+S1 random genome folds,29,0.463125
+S2 projects held out,29,0.49312500000000004
+S3 lab + lineage held out,29,0.503125
+S4 held-out test genomes,29,0.4600000000000001
+S1 random genome folds,30,0.5700000000000001
+S2 projects held out,30,0.625
+S3 lab + lineage held out,30,0.6018749999999999
+S4 held-out test genomes,30,0.39
+S1 random genome folds,31,0.610625
+S2 projects held out,31,0.5987499999999999
+S3 lab + lineage held out,31,0.5962500000000001
+S4 held-out test genomes,31,0.51
+S1 random genome folds,32,0.53875
+S2 projects held out,32,0.5262499999999999
+S3 lab + lineage held out,32,0.5562499999999999
+S4 held-out test genomes,32,0.5000000000000001
+S1 random genome folds,33,0.41437500000000005
+S2 projects held out,33,0.42624999999999996
+S3 lab + lineage held out,33,0.341875
+S4 held-out test genomes,33,0.7100000000000001
+S1 random genome folds,34,0.47937499999999994
+S2 projects held out,34,0.45375
+S3 lab + lineage held out,34,0.5025
+S4 held-out test genomes,34,0.59
+S1 random genome folds,35,0.5593750000000001
+S2 projects held out,35,0.6012500000000001
+S3 lab + lineage held out,35,0.566875
+S4 held-out test genomes,35,0.45999999999999996
+S1 random genome folds,36,0.48437500000000006
+S2 projects held out,36,0.5900000000000001
+S3 lab + lineage held out,36,0.516875
+S4 held-out test genomes,36,0.47
+S1 random genome folds,37,0.5612499999999999
+S2 projects held out,37,0.6124999999999999
+S3 lab + lineage held out,37,0.61625
+S4 held-out test genomes,37,0.66
+S1 random genome folds,38,0.366875
+S2 projects held out,38,0.225625
+S3 lab + lineage held out,38,0.439375
+S4 held-out test genomes,38,0.37
+S1 random genome folds,39,0.4375
+S2 projects held out,39,0.4575
+S3 lab + lineage held out,39,0.5499999999999999
+S4 held-out test genomes,39,0.53
+S1 random genome folds,40,0.478125
+S2 projects held out,40,0.39437500000000003
+S3 lab + lineage held out,40,0.5193749999999999
+S4 held-out test genomes,40,0.67
+S1 random genome folds,41,0.5
+S2 projects held out,41,0.4975
+S3 lab + lineage held out,41,0.568125
+S4 held-out test genomes,41,0.61
+S1 random genome folds,42,0.26625
+S2 projects held out,42,0.35
+S3 lab + lineage held out,42,0.374375
+S4 held-out test genomes,42,0.51
+S1 random genome folds,43,0.5974999999999999
+S2 projects held out,43,0.60875
+S3 lab + lineage held out,43,0.548125
+S4 held-out test genomes,43,0.64
+S1 random genome folds,44,0.41125
+S2 projects held out,44,0.44875
+S3 lab + lineage held out,44,0.425625
+S4 held-out test genomes,44,0.39
+S1 random genome folds,45,0.50875
+S2 projects held out,45,0.4600000000000001
+S3 lab + lineage held out,45,0.36125
+S4 held-out test genomes,45,0.76
+S1 random genome folds,46,0.34687500000000004
+S2 projects held out,46,0.328125
+S3 lab + lineage held out,46,0.35125
+S4 held-out test genomes,46,0.26
+S1 random genome folds,47,0.484375
+S2 projects held out,47,0.384375
+S3 lab + lineage held out,47,0.34
+S4 held-out test genomes,47,0.33999999999999997
+S1 random genome folds,48,0.6093750000000001
+S2 projects held out,48,0.62875
+S3 lab + lineage held out,48,0.530625
+S4 held-out test genomes,48,0.64
+S1 random genome folds,49,0.531875
+S2 projects held out,49,0.464375
+S3 lab + lineage held out,49,0.444375
+S4 held-out test genomes,49,0.37
+S1 random genome folds,50,0.39749999999999996
+S2 projects held out,50,0.360625
+S3 lab + lineage held out,50,0.40374999999999994
+S4 held-out test genomes,50,0.39
+S1 random genome folds,51,0.698125
+S2 projects held out,51,0.61
+S3 lab + lineage held out,51,0.6924999999999999
+S4 held-out test genomes,51,0.38
+S1 random genome folds,52,0.44437499999999996
+S2 projects held out,52,0.5037499999999999
+S3 lab + lineage held out,52,0.56
+S4 held-out test genomes,52,0.39
+S1 random genome folds,53,0.48625
+S2 projects held out,53,0.5606249999999999
+S3 lab + lineage held out,53,0.561875
+S4 held-out test genomes,53,0.51
+S1 random genome folds,54,0.37125
+S2 projects held out,54,0.519375
+S3 lab + lineage held out,54,0.4
+S4 held-out test genomes,54,0.35
+S1 random genome folds,55,0.423125
+S2 projects held out,55,0.346875
+S3 lab + lineage held out,55,0.3825
+S4 held-out test genomes,55,0.16000000000000003
+S1 random genome folds,56,0.548125
+S2 projects held out,56,0.566875
+S3 lab + lineage held out,56,0.51125
+S4 held-out test genomes,56,0.6
+S1 random genome folds,57,0.53125
+S2 projects held out,57,0.536875
+S3 lab + lineage held out,57,0.516875
+S4 held-out test genomes,57,0.47
+S1 random genome folds,58,0.4425
+S2 projects held out,58,0.510625
+S3 lab + lineage held out,58,0.538125
+S4 held-out test genomes,58,0.30999999999999994
+S1 random genome folds,59,0.5575
+S2 projects held out,59,0.5175
+S3 lab + lineage held out,59,0.509375
+S4 held-out test genomes,59,0.51
+S1 random genome folds,60,0.45
+S2 projects held out,60,0.39625
+S3 lab + lineage held out,60,0.423125
+S4 held-out test genomes,60,0.53
+S1 random genome folds,61,0.534375
+S2 projects held out,61,0.57875
+S3 lab + lineage held out,61,0.515
+S4 held-out test genomes,61,0.20999999999999996
+S1 random genome folds,62,0.365
+S2 projects held out,62,0.34750000000000003
+S3 lab + lineage held out,62,0.410625
+S4 held-out test genomes,62,0.31999999999999995
+S1 random genome folds,63,0.555625
+S2 projects held out,63,0.40375
+S3 lab + lineage held out,63,0.5231250000000001
+S4 held-out test genomes,63,0.81
+S1 random genome folds,64,0.65
+S2 projects held out,64,0.62625
+S3 lab + lineage held out,64,0.65125
+S4 held-out test genomes,64,0.64
+S1 random genome folds,65,0.558125
+S2 projects held out,65,0.5956250000000001
+S3 lab + lineage held out,65,0.45562500000000006
+S4 held-out test genomes,65,0.41999999999999993
+S1 random genome folds,66,0.364375
+S2 projects held out,66,0.525
+S3 lab + lineage held out,66,0.42625
+S4 held-out test genomes,66,0.54
+S1 random genome folds,67,0.4131250000000001
+S2 projects held out,67,0.531875
+S3 lab + lineage held out,67,0.50875
+S4 held-out test genomes,67,0.42
+S1 random genome folds,68,0.40937500000000004
+S2 projects held out,68,0.463125
+S3 lab + lineage held out,68,0.51
+S4 held-out test genomes,68,0.29000000000000004
+S1 random genome folds,69,0.588125
+S2 projects held out,69,0.599375
+S3 lab + lineage held out,69,0.59875
+S4 held-out test genomes,69,0.33999999999999997
+S1 random genome folds,70,0.559375
+S2 projects held out,70,0.618125
+S3 lab + lineage held out,70,0.588125
+S4 held-out test genomes,70,0.6000000000000001
+S1 random genome folds,71,0.44625
+S2 projects held out,71,0.424375
+S3 lab + lineage held out,71,0.5049999999999999
+S4 held-out test genomes,71,0.37
+S1 random genome folds,72,0.47875
+S2 projects held out,72,0.4625
+S3 lab + lineage held out,72,0.445625
+S4 held-out test genomes,72,0.64
+S1 random genome folds,73,0.346875
+S2 projects held out,73,0.43937499999999996
+S3 lab + lineage held out,73,0.314375
+S4 held-out test genomes,73,0.27999999999999997
+S1 random genome folds,74,0.46062499999999995
+S2 projects held out,74,0.5425
+S3 lab + lineage held out,74,0.5774999999999999
+S4 held-out test genomes,74,0.48
+S1 random genome folds,75,0.561875
+S2 projects held out,75,0.53625
+S3 lab + lineage held out,75,0.5875
+S4 held-out test genomes,75,0.53
+S1 random genome folds,76,0.38375
+S2 projects held out,76,0.408125
+S3 lab + lineage held out,76,0.44562499999999994
+S4 held-out test genomes,76,0.47
+S1 random genome folds,77,0.551875
+S2 projects held out,77,0.443125
+S3 lab + lineage held out,77,0.5175000000000001
+S4 held-out test genomes,77,0.51
+S1 random genome folds,78,0.375625
+S2 projects held out,78,0.36375
+S3 lab + lineage held out,78,0.395
+S4 held-out test genomes,78,0.53
+S1 random genome folds,79,0.394375
+S2 projects held out,79,0.385
+S3 lab + lineage held out,79,0.405625
+S4 held-out test genomes,79,0.51
+S1 random genome folds,80,0.49374999999999997
+S2 projects held out,80,0.5106249999999999
+S3 lab + lineage held out,80,0.431875
+S4 held-out test genomes,80,0.63
+S1 random genome folds,81,0.566875
+S2 projects held out,81,0.53375
+S3 lab + lineage held out,81,0.54375
+S4 held-out test genomes,81,0.53
+S1 random genome folds,82,0.6074999999999999
+S2 projects held out,82,0.595625
+S3 lab + lineage held out,82,0.5606249999999999
+S4 held-out test genomes,82,0.53
+S1 random genome folds,83,0.5325
+S2 projects held out,83,0.5925
+S3 lab + lineage held out,83,0.51125
+S4 held-out test genomes,83,0.65
+S1 random genome folds,84,0.491875
+S2 projects held out,84,0.489375
+S3 lab + lineage held out,84,0.55875
+S4 held-out test genomes,84,0.42999999999999994
+S1 random genome folds,85,0.530625
+S2 projects held out,85,0.5487500000000001
+S3 lab + lineage held out,85,0.5162500000000001
+S4 held-out test genomes,85,0.30000000000000004
+S1 random genome folds,86,0.460625
+S2 projects held out,86,0.369375
+S3 lab + lineage held out,86,0.393125
+S4 held-out test genomes,86,0.79
+S1 random genome folds,87,0.38062500000000005
+S2 projects held out,87,0.4175
+S3 lab + lineage held out,87,0.35624999999999996
+S4 held-out test genomes,87,0.5099999999999999
+S1 random genome folds,88,0.39812500000000006
+S2 projects held out,88,0.358125
+S3 lab + lineage held out,88,0.45
+S4 held-out test genomes,88,0.43000000000000005
+S1 random genome folds,89,0.540625
+S2 projects held out,89,0.49500000000000005
+S3 lab + lineage held out,89,0.523125
+S4 held-out test genomes,89,0.30000000000000004
+S1 random genome folds,90,0.519375
+S2 projects held out,90,0.470625
+S3 lab + lineage held out,90,0.556875
+S4 held-out test genomes,90,0.37
+S1 random genome folds,91,0.5843750000000001
+S2 projects held out,91,0.5293749999999999
+S3 lab + lineage held out,91,0.555625
+S4 held-out test genomes,91,0.6100000000000001
+S1 random genome folds,92,0.415625
+S2 projects held out,92,0.48187500000000005
+S3 lab + lineage held out,92,0.459375
+S4 held-out test genomes,92,0.61
+S1 random genome folds,93,0.5462500000000001
+S2 projects held out,93,0.5793750000000001
+S3 lab + lineage held out,93,0.57375
+S4 held-out test genomes,93,0.5
+S1 random genome folds,94,0.555
+S2 projects held out,94,0.46624999999999994
+S3 lab + lineage held out,94,0.47875
+S4 held-out test genomes,94,0.62
+S1 random genome folds,95,0.358125
+S2 projects held out,95,0.35625
+S3 lab + lineage held out,95,0.419375
+S4 held-out test genomes,95,0.53
+S1 random genome folds,96,0.451875
+S2 projects held out,96,0.45312500000000006
+S3 lab + lineage held out,96,0.535625
+S4 held-out test genomes,96,0.71
+S1 random genome folds,97,0.3925
+S2 projects held out,97,0.444375
+S3 lab + lineage held out,97,0.440625
+S4 held-out test genomes,97,0.76
+S1 random genome folds,98,0.495625
+S2 projects held out,98,0.4575000000000001
+S3 lab + lineage held out,98,0.56
+S4 held-out test genomes,98,0.64
+S1 random genome folds,99,0.541875
+S2 projects held out,99,0.63125
+S3 lab + lineage held out,99,0.568125
+S4 held-out test genomes,99,0.28
+S1 random genome folds,100,0.42
+S2 projects held out,100,0.523125
+S3 lab + lineage held out,100,0.544375
+S4 held-out test genomes,100,0.36
+S1 random genome folds,101,0.590625
+S2 projects held out,101,0.564375
+S3 lab + lineage held out,101,0.5487500000000001
+S4 held-out test genomes,101,0.5900000000000001
+S1 random genome folds,102,0.48124999999999996
+S2 projects held out,102,0.4425
+S3 lab + lineage held out,102,0.49999999999999994
+S4 held-out test genomes,102,0.31
+S1 random genome folds,103,0.47687500000000005
+S2 projects held out,103,0.534375
+S3 lab + lineage held out,103,0.649375
+S4 held-out test genomes,103,0.47000000000000003
+S1 random genome folds,104,0.511875
+S2 projects held out,104,0.47687499999999994
+S3 lab + lineage held out,104,0.385625
+S4 held-out test genomes,104,0.35
+S1 random genome folds,105,0.604375
+S2 projects held out,105,0.5637500000000001
+S3 lab + lineage held out,105,0.60625
+S4 held-out test genomes,105,0.71
+S1 random genome folds,106,0.535
+S2 projects held out,106,0.520625
+S3 lab + lineage held out,106,0.52125
+S4 held-out test genomes,106,0.5
+S1 random genome folds,107,0.5193749999999999
+S2 projects held out,107,0.6275
+S3 lab + lineage held out,107,0.5731250000000001
+S4 held-out test genomes,107,0.44
+S1 random genome folds,108,0.434375
+S2 projects held out,108,0.47687500000000005
+S3 lab + lineage held out,108,0.505625
+S4 held-out test genomes,108,0.44999999999999996
+S1 random genome folds,109,0.474375
+S2 projects held out,109,0.489375
+S3 lab + lineage held out,109,0.458125
+S4 held-out test genomes,109,0.33999999999999997
+S1 random genome folds,110,0.506875
+S2 projects held out,110,0.4587500000000001
+S3 lab + lineage held out,110,0.47625
+S4 held-out test genomes,110,0.41000000000000003
+S1 random genome folds,111,0.555625
+S2 projects held out,111,0.503125
+S3 lab + lineage held out,111,0.6081249999999999
+S4 held-out test genomes,111,0.68
+S1 random genome folds,112,0.3375
+S2 projects held out,112,0.41187500000000005
+S3 lab + lineage held out,112,0.42374999999999996
+S4 held-out test genomes,112,0.42999999999999994
+S1 random genome folds,113,0.5625
+S2 projects held out,113,0.61625
+S3 lab + lineage held out,113,0.58375
+S4 held-out test genomes,113,0.37
+S1 random genome folds,114,0.44625000000000004
+S2 projects held out,114,0.423125
+S3 lab + lineage held out,114,0.49000000000000005
+S4 held-out test genomes,114,0.65
+S1 random genome folds,115,0.30374999999999996
+S2 projects held out,115,0.47687499999999994
+S3 lab + lineage held out,115,0.47000000000000003
+S4 held-out test genomes,115,0.67
+S1 random genome folds,116,0.51
+S2 projects held out,116,0.41125
+S3 lab + lineage held out,116,0.523125
+S4 held-out test genomes,116,0.32999999999999996
+S1 random genome folds,117,0.649375
+S2 projects held out,117,0.690625
+S3 lab + lineage held out,117,0.6481250000000001
+S4 held-out test genomes,117,0.31999999999999995
+S1 random genome folds,118,0.45937500000000003
+S2 projects held out,118,0.44562500000000005
+S3 lab + lineage held out,118,0.50875
+S4 held-out test genomes,118,0.24
+S1 random genome folds,119,0.599375
+S2 projects held out,119,0.5275000000000001
+S3 lab + lineage held out,119,0.5225
+S4 held-out test genomes,119,0.43999999999999995
+S1 random genome folds,120,0.32624999999999993
+S2 projects held out,120,0.3868750000000001
+S3 lab + lineage held out,120,0.4325
+S4 held-out test genomes,120,0.39999999999999997
+S1 random genome folds,121,0.49187499999999995
+S2 projects held out,121,0.54
+S3 lab + lineage held out,121,0.5650000000000001
+S4 held-out test genomes,121,0.6
+S1 random genome folds,122,0.59125
+S2 projects held out,122,0.5793750000000001
+S3 lab + lineage held out,122,0.5275
+S4 held-out test genomes,122,0.54
+S1 random genome folds,123,0.47625000000000006
+S2 projects held out,123,0.49
+S3 lab + lineage held out,123,0.524375
+S4 held-out test genomes,123,0.45
+S1 random genome folds,124,0.44875
+S2 projects held out,124,0.5531250000000001
+S3 lab + lineage held out,124,0.48062499999999997
+S4 held-out test genomes,124,0.33999999999999997
+S1 random genome folds,125,0.5750000000000001
+S2 projects held out,125,0.555625
+S3 lab + lineage held out,125,0.664375
+S4 held-out test genomes,125,0.43000000000000005
+S1 random genome folds,126,0.4175
+S2 projects held out,126,0.46687500000000004
+S3 lab + lineage held out,126,0.34625000000000006
+S4 held-out test genomes,126,0.48
+S1 random genome folds,127,0.459375
+S2 projects held out,127,0.409375
+S3 lab + lineage held out,127,0.47062499999999996
+S4 held-out test genomes,127,0.41
+S1 random genome folds,128,0.504375
+S2 projects held out,128,0.514375
+S3 lab + lineage held out,128,0.505625
+S4 held-out test genomes,128,0.5800000000000001
+S1 random genome folds,129,0.516875
+S2 projects held out,129,0.47625
+S3 lab + lineage held out,129,0.47875
+S4 held-out test genomes,129,0.36
+S1 random genome folds,130,0.576875
+S2 projects held out,130,0.574375
+S3 lab + lineage held out,130,0.585625
+S4 held-out test genomes,130,0.67
+S1 random genome folds,131,0.5243749999999999
+S2 projects held out,131,0.5643750000000001
+S3 lab + lineage held out,131,0.5287499999999999
+S4 held-out test genomes,131,0.55
+S1 random genome folds,132,0.52
+S2 projects held out,132,0.505625
+S3 lab + lineage held out,132,0.673125
+S4 held-out test genomes,132,0.28
+S1 random genome folds,133,0.485625
+S2 projects held out,133,0.47187500000000004
+S3 lab + lineage held out,133,0.508125
+S4 held-out test genomes,133,0.37
+S1 random genome folds,134,0.506875
+S2 projects held out,134,0.4774999999999999
+S3 lab + lineage held out,134,0.48625
+S4 held-out test genomes,134,0.37
+S1 random genome folds,135,0.35625
+S2 projects held out,135,0.31625
+S3 lab + lineage held out,135,0.37
+S4 held-out test genomes,135,0.59
+S1 random genome folds,136,0.5493750000000001
+S2 projects held out,136,0.489375
+S3 lab + lineage held out,136,0.39375000000000004
+S4 held-out test genomes,136,0.57
+S1 random genome folds,137,0.579375
+S2 projects held out,137,0.53875
+S3 lab + lineage held out,137,0.596875
+S4 held-out test genomes,137,0.49
+S1 random genome folds,138,0.5656249999999999
+S2 projects held out,138,0.498125
+S3 lab + lineage held out,138,0.42062499999999997
+S4 held-out test genomes,138,0.48
+S1 random genome folds,139,0.6531250000000001
+S2 projects held out,139,0.58125
+S3 lab + lineage held out,139,0.59375
+S4 held-out test genomes,139,0.49
+S1 random genome folds,140,0.35437499999999994
+S2 projects held out,140,0.443125
+S3 lab + lineage held out,140,0.41937500000000005
+S4 held-out test genomes,140,0.72
+S1 random genome folds,141,0.520625
+S2 projects held out,141,0.460625
+S3 lab + lineage held out,141,0.55375
+S4 held-out test genomes,141,0.47
+S1 random genome folds,142,0.46937500000000004
+S2 projects held out,142,0.558125
+S3 lab + lineage held out,142,0.550625
+S4 held-out test genomes,142,0.54
+S1 random genome folds,143,0.6375
+S2 projects held out,143,0.60375
+S3 lab + lineage held out,143,0.5706249999999999
+S4 held-out test genomes,143,0.6300000000000001
+S1 random genome folds,144,0.504375
+S2 projects held out,144,0.544375
+S3 lab + lineage held out,144,0.435
+S4 held-out test genomes,144,0.4600000000000001
+S1 random genome folds,145,0.479375
+S2 projects held out,145,0.48250000000000004
+S3 lab + lineage held out,145,0.5625
+S4 held-out test genomes,145,0.39
+S1 random genome folds,146,0.590625
+S2 projects held out,146,0.48687499999999995
+S3 lab + lineage held out,146,0.605
+S4 held-out test genomes,146,0.69
+S1 random genome folds,147,0.660625
+S2 projects held out,147,0.6781250000000001
+S3 lab + lineage held out,147,0.6212500000000001
+S4 held-out test genomes,147,0.38
+S1 random genome folds,148,0.413125
+S2 projects held out,148,0.436875
+S3 lab + lineage held out,148,0.433125
+S4 held-out test genomes,148,0.42999999999999994
+S1 random genome folds,149,0.318125
+S2 projects held out,149,0.44625000000000004
+S3 lab + lineage held out,149,0.536875
+S4 held-out test genomes,149,0.45999999999999996
+S1 random genome folds,150,0.5262500000000001
+S2 projects held out,150,0.585
+S3 lab + lineage held out,150,0.4325
+S4 held-out test genomes,150,0.46
+S1 random genome folds,151,0.34625
+S2 projects held out,151,0.37625000000000003
+S3 lab + lineage held out,151,0.35562499999999997
+S4 held-out test genomes,151,0.57
+S1 random genome folds,152,0.470625
+S2 projects held out,152,0.448125
+S3 lab + lineage held out,152,0.54125
+S4 held-out test genomes,152,0.63
+S1 random genome folds,153,0.49812500000000004
+S2 projects held out,153,0.4625
+S3 lab + lineage held out,153,0.390625
+S4 held-out test genomes,153,0.25
+S1 random genome folds,154,0.581875
+S2 projects held out,154,0.5425
+S3 lab + lineage held out,154,0.609375
+S4 held-out test genomes,154,0.43000000000000005
+S1 random genome folds,155,0.41312499999999996
+S2 projects held out,155,0.44812499999999994
+S3 lab + lineage held out,155,0.35875
+S4 held-out test genomes,155,0.47
+S1 random genome folds,156,0.43875000000000003
+S2 projects held out,156,0.431875
+S3 lab + lineage held out,156,0.46875000000000006
+S4 held-out test genomes,156,0.44999999999999996
+S1 random genome folds,157,0.5725
+S2 projects held out,157,0.625
+S3 lab + lineage held out,157,0.611875
+S4 held-out test genomes,157,0.5
+S1 random genome folds,158,0.63875
+S2 projects held out,158,0.5175
+S3 lab + lineage held out,158,0.6168750000000001
+S4 held-out test genomes,158,0.49
+S1 random genome folds,159,0.48500000000000004
+S2 projects held out,159,0.520625
+S3 lab + lineage held out,159,0.56375
+S4 held-out test genomes,159,0.2799999999999999
+S1 random genome folds,160,0.416875
+S2 projects held out,160,0.46499999999999997
+S3 lab + lineage held out,160,0.490625
+S4 held-out test genomes,160,0.5
+S1 random genome folds,161,0.6475000000000001
+S2 projects held out,161,0.6481250000000001
+S3 lab + lineage held out,161,0.6275000000000001
+S4 held-out test genomes,161,0.54
+S1 random genome folds,162,0.570625
+S2 projects held out,162,0.48687500000000006
+S3 lab + lineage held out,162,0.5343749999999999
+S4 held-out test genomes,162,0.44999999999999996
+S1 random genome folds,163,0.538125
+S2 projects held out,163,0.533125
+S3 lab + lineage held out,163,0.539375
+S4 held-out test genomes,163,0.5700000000000001
+S1 random genome folds,164,0.4475
+S2 projects held out,164,0.395625
+S3 lab + lineage held out,164,0.421875
+S4 held-out test genomes,164,0.3
+S1 random genome folds,165,0.45625
+S2 projects held out,165,0.548125
+S3 lab + lineage held out,165,0.46562499999999996
+S4 held-out test genomes,165,0.5399999999999999
+S1 random genome folds,166,0.5675
+S2 projects held out,166,0.5806250000000001
+S3 lab + lineage held out,166,0.586875
+S4 held-out test genomes,166,0.42
+S1 random genome folds,167,0.5662499999999999
+S2 projects held out,167,0.529375
+S3 lab + lineage held out,167,0.5618750000000001
+S4 held-out test genomes,167,0.58
+S1 random genome folds,168,0.5037499999999999
+S2 projects held out,168,0.490625
+S3 lab + lineage held out,168,0.486875
+S4 held-out test genomes,168,0.49
+S1 random genome folds,169,0.54
+S2 projects held out,169,0.501875
+S3 lab + lineage held out,169,0.5093749999999999
+S4 held-out test genomes,169,0.39
+S1 random genome folds,170,0.503125
+S2 projects held out,170,0.49625
+S3 lab + lineage held out,170,0.49999999999999994
+S4 held-out test genomes,170,0.37
+S1 random genome folds,171,0.601875
+S2 projects held out,171,0.66375
+S3 lab + lineage held out,171,0.588125
+S4 held-out test genomes,171,0.53
+S1 random genome folds,172,0.34500000000000003
+S2 projects held out,172,0.41
+S3 lab + lineage held out,172,0.45875000000000005
+S4 held-out test genomes,172,0.6200000000000001
+S1 random genome folds,173,0.54375
+S2 projects held out,173,0.541875
+S3 lab + lineage held out,173,0.5225
+S4 held-out test genomes,173,0.38
+S1 random genome folds,174,0.7031250000000001
+S2 projects held out,174,0.6768750000000001
+S3 lab + lineage held out,174,0.720625
+S4 held-out test genomes,174,0.6000000000000001
+S1 random genome folds,175,0.5549999999999999
+S2 projects held out,175,0.56375
+S3 lab + lineage held out,175,0.588125
+S4 held-out test genomes,175,0.47
+S1 random genome folds,176,0.46562499999999996
+S2 projects held out,176,0.47687500000000005
+S3 lab + lineage held out,176,0.45062500000000005
+S4 held-out test genomes,176,0.44999999999999996
+S1 random genome folds,177,0.45375
+S2 projects held out,177,0.4175
+S3 lab + lineage held out,177,0.37312500000000004
+S4 held-out test genomes,177,0.6200000000000001
+S1 random genome folds,178,0.5706249999999999
+S2 projects held out,178,0.5950000000000001
+S3 lab + lineage held out,178,0.5325
+S4 held-out test genomes,178,0.46
+S1 random genome folds,179,0.5850000000000001
+S2 projects held out,179,0.6612500000000001
+S3 lab + lineage held out,179,0.5943750000000001
+S4 held-out test genomes,179,0.7300000000000001
+S1 random genome folds,180,0.6475
+S2 projects held out,180,0.569375
+S3 lab + lineage held out,180,0.509375
+S4 held-out test genomes,180,0.39
+S1 random genome folds,181,0.47187500000000004
+S2 projects held out,181,0.4575
+S3 lab + lineage held out,181,0.48000000000000004
+S4 held-out test genomes,181,0.72
+S1 random genome folds,182,0.541875
+S2 projects held out,182,0.426875
+S3 lab + lineage held out,182,0.45937500000000003
+S4 held-out test genomes,182,0.38
+S1 random genome folds,183,0.55125
+S2 projects held out,183,0.6025
+S3 lab + lineage held out,183,0.526875
+S4 held-out test genomes,183,0.26999999999999996
+S1 random genome folds,184,0.55625
+S2 projects held out,184,0.5531249999999999
+S3 lab + lineage held out,184,0.526875
+S4 held-out test genomes,184,0.62
+S1 random genome folds,185,0.5675
+S2 projects held out,185,0.474375
+S3 lab + lineage held out,185,0.574375
+S4 held-out test genomes,185,0.5900000000000001
+S1 random genome folds,186,0.6537499999999999
+S2 projects held out,186,0.6893750000000001
+S3 lab + lineage held out,186,0.538125
+S4 held-out test genomes,186,0.63
+S1 random genome folds,187,0.5575
+S2 projects held out,187,0.45062500000000005
+S3 lab + lineage held out,187,0.506875
+S4 held-out test genomes,187,0.36
+S1 random genome folds,188,0.46625000000000005
+S2 projects held out,188,0.55875
+S3 lab + lineage held out,188,0.500625
+S4 held-out test genomes,188,0.5299999999999999
+S1 random genome folds,189,0.6087499999999999
+S2 projects held out,189,0.60125
+S3 lab + lineage held out,189,0.556875
+S4 held-out test genomes,189,0.53
+S1 random genome folds,190,0.534375
+S2 projects held out,190,0.576875
+S3 lab + lineage held out,190,0.594375
+S4 held-out test genomes,190,0.5700000000000001
+S1 random genome folds,191,0.6356249999999999
+S2 projects held out,191,0.5956250000000001
+S3 lab + lineage held out,191,0.6918749999999999
+S4 held-out test genomes,191,0.27
+S1 random genome folds,192,0.42875
+S2 projects held out,192,0.435
+S3 lab + lineage held out,192,0.4375
+S4 held-out test genomes,192,0.51
+S1 random genome folds,193,0.42062499999999997
+S2 projects held out,193,0.42875
+S3 lab + lineage held out,193,0.49687499999999996
+S4 held-out test genomes,193,0.36000000000000004
+S1 random genome folds,194,0.36125
+S2 projects held out,194,0.416875
+S3 lab + lineage held out,194,0.396875
+S4 held-out test genomes,194,0.74
+S1 random genome folds,195,0.500625
+S2 projects held out,195,0.57125
+S3 lab + lineage held out,195,0.5387500000000001
+S4 held-out test genomes,195,0.6
+S1 random genome folds,196,0.545
+S2 projects held out,196,0.481875
+S3 lab + lineage held out,196,0.46249999999999997
+S4 held-out test genomes,196,0.56
+S1 random genome folds,197,0.32875
+S2 projects held out,197,0.255625
+S3 lab + lineage held out,197,0.446875
+S4 held-out test genomes,197,0.6
+S1 random genome folds,198,0.405625
+S2 projects held out,198,0.506875
+S3 lab + lineage held out,198,0.5093749999999999
+S4 held-out test genomes,198,0.32999999999999996
+S1 random genome folds,199,0.438125
+S2 projects held out,199,0.43624999999999997
+S3 lab + lineage held out,199,0.43625
+S4 held-out test genomes,199,0.52
