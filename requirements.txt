@@ -1,0 +1,26 @@
+# Language of DNA/RNA — Python dependencies (Python 3.11 recommended)
+# Install:  python -m pip install -r requirements.txt
+#
+# Core (Parts 1, 2, 5)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+biopython          # Part 1: GenBank fallback download, FASTA parsing
+openpyxl           # Part 5: reads the avian supplementary .xlsx
+
+# NLP / language toolkit (Parts 3, 4)
+gensim             # word2vec
+umap-learn         # UMAP maps of the sequence space
+pyrodigal          # gene prediction (coding vs intergenic, codon text)
+tabulate           # markdown tables in reports
+
+# Deep learning (Parts 3, 4) — install separately so you get the right CUDA build:
+#   CPU only:            pip install torch
+#   RTX 50-series GPU:   pip install torch --index-url https://download.pytorch.org/whl/cu128
+#
+# Non-Python tools (only needed to RE-RUN lineage steps; results are already committed):
+#   mash 2.x              conda install -c bioconda mash          (Part 2 step 03, Part 5 step 09)
+#   ezclermont==0.7.0     pip install ezclermont==0.7.0            (Part 2 step 03; 1.0.0 is broken)
+#   ncbi-datasets-cli     conda install -c conda-forge ncbi-datasets-cli   (Part 1 genome download)

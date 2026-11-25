@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Large biological data (genomes incl. avian .fas, BacSPaD/Figshare raw downloads)
+data/genomes/
+data/archive/
+data/raw/
+*.fna
+*.fasta
+*.fa
+*.fas
+*.fastq
+*.fastq.gz
+*.zip
+*.gz
+
+# Generated full sequence representation
+data/processed/midsem/midsem_dataset.csv
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+tree.txt
+
+# Generated Experiment 1 k-mer feature matrices (large) are ignored,
+# but the small window inventories ARE tracked (every later experiment reads them).
+data/processed/experiment_1/**
+!data/processed/experiment_1/**/
+!data/processed/experiment_1/**/window_inventory_by_*.csv
+
+*.msh
+data/processed/experiment_3/
+
+
+# Model checkpoints (03_cnn.py)
+*.pt
+*.pth
+*.ckpt
+
+# Array dumps
+*.npy
+*.npz
+*.parquet
+
+# Local tool installs (mash, etc.)
+tools/
+data/processed/experiment_4/
+
+# Windows alternate-data-stream markers
+*Zone.Identifier
+
+# Generated Experiment 5 k-mer feature matrices
+data/processed/experiment_5/
+analysis/experiment_5/mash/mash_dist.tsv

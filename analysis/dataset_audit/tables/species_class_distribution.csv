@@ -1,0 +1,533 @@
+species,HP,NHP,total
+Escherichia coli,608,83,691
+Klebsiella pneumoniae,599,10,609
+Bordetella pertussis,549,0,549
+Staphylococcus aureus,329,22,351
+Salmonella enterica,314,0,314
+Mycobacterium tuberculosis,271,0,271
+Pseudomonas aeruginosa,219,0,219
+Acinetobacter baumannii,205,0,205
+Helicobacter pylori,173,0,173
+Neisseria gonorrhoeae,118,0,118
+Streptococcus pyogenes,103,0,103
+Listeria monocytogenes,81,0,81
+Brucella melitensis,80,0,80
+Enterococcus faecium,70,5,75
+Corynebacterium diphtheriae,68,0,68
+Burkholderia pseudomallei,63,0,63
+Clostridioides difficile,53,1,54
+Staphylococcus epidermidis,39,14,53
+Enterococcus faecalis,40,12,52
+Haemophilus influenzae,51,0,51
+Treponema pallidum,48,0,48
+Streptococcus pneumoniae,46,0,46
+Enterobacter hormaechei,40,0,40
+Neisseria meningitidis,37,1,38
+Mycobacteroides abscessus,33,0,33
+Mycoplasmoides pneumoniae,33,0,33
+Streptococcus agalactiae,33,0,33
+Elizabethkingia anophelis,29,0,29
+Citrobacter freundii,28,0,28
+Serratia marcescens,27,1,28
+Enterobacter cloacae,17,10,27
+Shigella sonnei,26,0,26
+Shigella flexneri,25,0,25
+Vibrio cholerae,24,0,24
+Klebsiella quasipneumoniae,24,0,24
+Borreliella garinii,23,0,23
+Proteus mirabilis,22,0,22
+Klebsiella oxytoca,10,12,22
+Aeromonas veronii,21,0,21
+Campylobacter jejuni,19,0,19
+Streptococcus suis,18,0,18
+Bifidobacterium longum,0,17,17
+Leptospira interrogans,17,0,17
+Porphyromonas gingivalis,17,0,17
+Aggregatibacter actinomycetemcomitans,16,0,16
+Chlamydia trachomatis,15,0,15
+Klebsiella michiganensis,14,0,14
+Mycobacterium intracellulare,14,0,14
+Francisella tularensis,14,0,14
+Bacteroides thetaiotaomicron,1,12,13
+Streptococcus dysgalactiae,12,0,12
+Haemophilus parainfluenzae,11,1,12
+Acinetobacter seifertii,12,0,12
+Prevotella intermedia,11,0,11
+Staphylococcus lugdunensis,9,2,11
+Burkholderia multivorans,11,0,11
+Borreliella afzelii,11,0,11
+Klebsiella aerogenes,9,1,10
+Coxiella burnetii,10,0,10
+Streptococcus salivarius,2,7,9
+Shigella boydii,9,0,9
+Stenotrophomonas maltophilia,9,0,9
+Fusobacterium periodonticum,5,4,9
+Gardnerella vaginalis,8,1,9
+Mycobacterium avium,9,0,9
+Oscillospiraceae bacterium,0,9,9
+Treponema denticola,9,0,9
+Acinetobacter pittii,9,0,9
+Morganella morganii,8,0,8
+Parabacteroides distasonis,2,6,8
+Auritidibacter ignavus,8,0,8
+Providencia rettgeri,8,0,8
+Staphylococcus saprophyticus,8,0,8
+Enterobacter asburiae,8,0,8
+Klebsiella variicola,8,0,8
+Prevotella melaninogenica,6,2,8
+Aeromonas caviae,8,0,8
+Streptococcus oralis,6,1,7
+Bacillus anthracis,7,0,7
+Staphylococcus haemolyticus,6,1,7
+Shewanella algae,7,0,7
+Bifidobacterium pseudocatenulatum,0,7,7
+Acinetobacter haemolyticus,7,0,7
+Streptococcus mutans,7,0,7
+Legionella pneumophila,7,0,7
+Mycobacterium paraintracellulare,7,0,7
+Moraxella catarrhalis,6,1,7
+Leptospira borgpetersenii,7,0,7
+Lactiplantibacillus plantarum,0,7,7
+Acinetobacter nosocomialis,6,0,6
+Aeromonas dhakensis,6,0,6
+Providencia stuartii,6,0,6
+Burkholderia cenocepacia,6,0,6
+Bacteroides uniformis,0,6,6
+Akkermansia muciniphila,0,6,6
+Treponema vincentii,6,0,6
+Mycobacteroides chelonae,6,0,6
+Granulibacter bethesdensis,6,0,6
+Aeromonas hydrophila,5,0,5
+Bifidobacterium animalis,0,5,5
+Shigella dysenteriae,5,0,5
+Alistipes onderdonkii,0,5,5
+Streptococcus gordonii,5,0,5
+Clostridium botulinum,5,0,5
+Vibrio vulnificus,5,0,5
+Achromobacter xylosoxidans,5,0,5
+Lacticaseibacillus rhamnosus,1,4,5
+Enterobacter roggenkampii,5,0,5
+Prevotella denticola,2,3,5
+Lactobacillus crispatus,1,4,5
+Bacteroides ovatus,1,4,5
+Bartonella quintana,5,0,5
+Bacteroides salyersiae,2,3,5
+Bacteroides fragilis,3,2,5
+Borrelia miyamotoi,5,0,5
+Bartonella henselae,5,0,5
+Vibrio parahaemolyticus,4,0,4
+Cutibacterium acnes,3,1,4
+Cutibacterium avidum,1,3,4
+Treponema putidum,4,0,4
+Leclercia adecarboxylata,4,0,4
+Cronobacter sakazakii,4,0,4
+Streptococcus sobrinus,4,0,4
+Borreliella burgdorferi,4,0,4
+Staphylococcus argenteus,4,0,4
+Staphylococcus caprae,4,0,4
+Corynebacterium ulcerans,4,0,4
+Citrobacter koseri,3,1,4
+Lactobacillus iners,0,4,4
+Limosilactobacillus fermentum,0,4,4
+Mycolicibacterium fortuitum,4,0,4
+Phocaeicola dorei,0,4,4
+Vibrio fluvialis,4,0,4
+Streptococcus equi,4,0,4
+Bacteroides xylanisolvens,1,3,4
+Streptococcus mitis,1,2,3
+Staphylococcus capitis,3,0,3
+Campylobacter fetus,3,0,3
+Enterobacter cloacae complex sp.,3,0,3
+[Ruminococcus] gnavus,0,3,3
+Lactococcus garvieae,1,2,3
+Lachnospiraceae bacterium,0,3,3
+Neoehrlichia mikurensis,3,0,3
+Pasteurella multocida,3,0,3
+Legionella longbeachae,3,0,3
+Collinsella aerofaciens,0,3,3
+Acinetobacter bereziniae,3,0,3
+Weissella cibaria,0,3,3
+Lactobacillus gasseri,0,3,3
+Prevotella nigrescens,2,1,3
+Parabacteroides merdae,1,2,3
+Burkholderia mallei,3,0,3
+Bacteroides caccae,1,2,3
+Bifidobacterium breve,0,3,3
+Campylobacter concisus,3,0,3
+Bergeyella cardium,3,0,3
+Streptococcus intermedius,2,0,2
+Streptococcus thermophilus,0,2,2
+Alistipes indistinctus,0,2,2
+Alistipes communis,0,2,2
+Streptococcus sanguinis,2,0,2
+Anaerostipes caccae,0,2,2
+Arachnia propionica,1,1,2
+Bacillus paranthracis,2,0,2
+Ralstonia mannitolilytica,2,0,2
+Pseudomonas putida,2,0,2
+Burkholderia thailandensis,2,0,2
+Segatella copri,0,2,2
+Salmonella sp. FORC89,2,0,2
+Selenomonas sputigena,2,0,2
+Borreliella bavariensis,2,0,2
+Rickettsia rickettsii,2,0,2
+Borrelia hermsii,2,0,2
+Bacteroides intestinalis,0,2,2
+Bacteroides cellulosilyticus,1,1,2
+Bacteroides faecis,1,1,2
+Staphylococcus pseudintermedius,2,0,2
+Staphylococcus hominis,1,1,2
+Bifidobacterium bifidum,0,2,2
+Bordetella holmesii,2,0,2
+Bacteroides stercoris,1,1,2
+Streptococcus constellatus,2,0,2
+Streptobacillus moniliformis,2,0,2
+Raoultella ornithinolytica,2,0,2
+Capnocytophaga ochracea,2,0,2
+Capnocytophaga canimorsus,2,0,2
+Prevotella jejuni,0,2,2
+Citrobacter braakii,2,0,2
+Phocaeicola vulgatus,1,1,2
+Pasteurella canis,2,0,2
+Citrobacter portucalensis,2,0,2
+Mycobacterium ulcerans,2,0,2
+Mycolicibacterium farcinogenes,2,0,2
+Nocardia huaxiensis,2,0,2
+Neisseria sicca,2,0,2
+Nocardia cyriacigeorgica,2,0,2
+Leptotrichia trevisanii,2,0,2
+Leptospira weilii,2,0,2
+Corynebacterium striatum,2,0,2
+Corynebacterium pseudogenitalium,0,2,2
+Corynebacterium kroppenstedtii,2,0,2
+Corynebacterium aurimucosum,2,0,2
+Limosilactobacillus reuteri,0,2,2
+Mammaliicoccus sciuri,2,0,2
+Clostridium perfringens,0,2,2
+Clostridium butyricum,2,0,2
+Lawsonella clevelandensis,2,0,2
+Leclercia pneumoniae,2,0,2
+Lacticaseibacillus paracasei,1,1,2
+Enterobacter kobei,2,0,2
+Enterobacter bugandensis,2,0,2
+Klebsiella quasivariicola,2,0,2
+Kalamiella piersonii,1,1,2
+Enterococcus raffinosus,2,0,2
+Enterococcus durans,0,2,2
+Enterococcus casseliflavus,1,1,2
+Klebsiella grimontii,2,0,2
+Fusobacterium nucleatum,1,1,2
+Escherichia fergusonii,2,0,2
+Faecalibacterium prausnitzii,0,2,2
+Fusobacterium varium,1,1,2
+Flavonifractor plautii,0,2,2
+Fusobacterium hwasookii,2,0,2
+Fusobacterium necrophorum,2,0,2
+Ureaplasma urealyticum,2,0,2
+Vibrio diabolicus,2,0,2
+Yersinia pestis,2,0,2
+Yersinia pseudotuberculosis,2,0,2
+Alistipes dispar,0,1,1
+Alistipes ihumii,0,1,1
+Alistipes senegalensis,0,1,1
+Alistipes shahii,0,1,1
+Amedibacterium intestinale,0,1,1
+Abyssicoccus albus,0,1,1
+Streptococcus sp. NPS 308,1,0,1
+Streptococcus sp. oral taxon 061,0,1,1
+Streptococcus uberis,1,0,1
+Streptomyces sp. MRC013,1,0,1
+Streptomyces sudanensis,1,0,1
+Stutzerimonas stutzeri,1,0,1
+Subdoligranulum variabile,0,1,1
+Sutterella faecalis,0,1,1
+Sutterella megalosphaeroides,0,1,1
+Tannerella serpentiformis,1,0,1
+Finegoldia magna,1,0,1
+Francisella philomiragia,1,0,1
+Francisella salimarina,1,0,1
+Enterobacter chengduensis,1,0,1
+Fusobacterium polymorphum,0,1,1
+Fusobacterium vincentii,1,0,1
+Gardnerella piotii,1,0,1
+Gardnerella swidsinskii,1,0,1
+Gordonibacter massiliensis (ex Traore et al. 2017),0,1,1
+Granulicatella adiacens,0,1,1
+Grimontia hollisae,1,0,1
+Haemophilus sp. oral taxon 036,0,1,1
+Halomonas sp. 18071143,1,0,1
+Erysipelothrix rhusiopathiae,1,0,1
+Treponema peruense,0,1,1
+Treponema sp. OMZ 855,1,0,1
+Enterococcus gallinarum,1,0,1
+Enterococcus sp. M190262,1,0,1
+Helicobacter cinaedi,1,0,1
+Herbaspirillum seropedicae,1,0,1
+Hoylesella buccalis,0,1,1
+Hungatella hathewayi,0,1,1
+Intestinibacter bartlettii,0,1,1
+Janibacter terrae,1,0,1
+Kerstersia gyiorum,1,0,1
+Kingella kingae,1,0,1
+Klebsiella africana,1,0,1
+Erysipelotrichaceae bacterium GAM147,0,1,1
+Escherichia albertii,1,0,1
+Eubacterium sp. c-25,0,1,1
+Eubacterium ventriosum,0,1,1
+Faecalibacillus intestinalis,0,1,1
+Dialister hominis,0,1,1
+Dorea formicigenerans,0,1,1
+Dorea longicatena,0,1,1
+Coprococcus comes,0,1,1
+Kosakonia radicincitans,1,0,1
+Lachnospiraceae bacterium Choco86,0,1,1
+Lachnospiraceae bacterium GAM79,0,1,1
+Lachnospiraceae bacterium KGMB03038,0,1,1
+Lachnospiraceae bacterium oral taxon 096,1,0,1
+Lachnospiraceae bacterium oral taxon 500,1,0,1
+Lacticaseibacillus casei,0,1,1
+Lactiplantibacillus pentosus,0,1,1
+Helcococcus kunzii,1,0,1
+Enterobacter cloacae complex sp. R_G8,1,0,1
+Enterobacter mori,1,0,1
+Enterocloster asparagiformis,0,1,1
+Ligilactobacillus ruminis,0,1,1
+Ligilactobacillus salivarius,0,1,1
+Lactobacillus acidophilus,0,1,1
+Lactobacillus helveticus,0,1,1
+Lactobacillus jensenii,0,1,1
+Lactococcus petauri,1,0,1
+Lactococcus sp. LG1074,0,1,1
+Lactococcus sp. LG1267,0,1,1
+Lactococcus sp. LG592,0,1,1
+Lactococcus sp. LG606,0,1,1
+Laribacter hongkongensis,1,0,1
+Cruoricaptor ignavus,1,0,1
+Cutibacterium granulosum,1,0,1
+Dermabacter jinjuensis,1,0,1
+Desulfobulbus oralis,1,0,1
+Desulfomicrobium orale,1,0,1
+Coriobacteriaceae bacterium,0,1,1
+Corynebacterium aquatimens,1,0,1
+Corynebacterium auris,1,0,1
+Corynebacterium canis,1,0,1
+Corynebacterium freneyi,1,0,1
+Corynebacterium hansenii,1,0,1
+Corynebacterium incognita,1,0,1
+Corynebacterium massiliense,1,0,1
+Corynebacterium sp. CNCTC7651,1,0,1
+Legionella clemsonensis,1,0,1
+Leptospira kirschneri,1,0,1
+Leptospira kmetyi,1,0,1
+Leptotrichia sp. oral taxon 218,0,1,1
+Leptotrichia sp. oral taxon 221,0,1,1
+Leptotrichia sp. oral taxon 498,0,1,1
+Leptotrichia wadei,1,0,1
+Collinsella stercoris,0,1,1
+Comamonas kerstersii,1,0,1
+Coprobacter secundus,0,1,1
+Capnocytophaga sp. ChDC OS43,1,0,1
+Limosilactobacillus portuensis,0,1,1
+Limosilactobacillus vaginalis,0,1,1
+Longicatena caecimuris,0,1,1
+Macrococcus bovicus,1,0,1
+Macrococcus canis,1,0,1
+Marvinbryantia formatexigens,0,1,1
+Megamonas funiformis,0,1,1
+Megasphaera massiliensis,0,1,1
+Metamycoplasma hominis,1,0,1
+Monoglobus pectinilyticus,0,1,1
+Legionella cardiaca,1,0,1
+Coprococcus eutactus,0,1,1
+Nocardia brasiliensis,1,0,1
+Mycobacterium gordonae,1,0,1
+Mycobacterium heckeshornense,1,0,1
+Mycobacterium marinum,1,0,1
+Mycobacterium orygis,1,0,1
+Mycobacterium riyadhense,1,0,1
+Mycobacterium sp. SMC-2,1,0,1
+Mycobacterium sp. SMC-4,1,0,1
+Mycobacterium sp. SMC-8,1,0,1
+Mycobacteroides saopaulense,1,0,1
+Citrobacter pasteurii,1,0,1
+Citrobacter sedlakii,1,0,1
+Citrobacter werkmanii,1,0,1
+Clostridiaceae bacterium,0,1,1
+Clostridiales bacterium,0,1,1
+Cohnella cholangitidis,1,0,1
+Olsenella timonensis,0,1,1
+Oscillibacter sp. PEA192,0,1,1
+Ottowia sp. oral taxon 894,0,1,1
+Oxalobacter formigenes,1,0,1
+Paenibacillus glucanolyticus,0,1,1
+Paenibacillus thiaminolyticus,1,0,1
+Paludibacterium sp. B53371,1,0,1
+Pandoraea commovens,1,0,1
+Pandoraea pulmonicola,1,0,1
+Mycolicibacter heraklionensis,0,1,1
+Mycolicibacterium litorale,1,0,1
+Mycolicibacterium monacense,1,0,1
+Mycolicibacterium mucogenicum,1,0,1
+Myroides odoratimimus,1,0,1
+Neisseria animaloris,1,0,1
+Neisseria brasiliensis,1,0,1
+Capnocytophaga sp. FDAARGOS_737,0,1,1
+Capnocytophaga sp. oral taxon 864,0,1,1
+Capnocytophaga sp. oral taxon 878,0,1,1
+Capnocytophaga sp. oral taxon 902,0,1,1
+Capnocytophaga sputigena,1,0,1
+Catenibacterium mitsuokai,0,1,1
+Cellulosimicrobium cellulans,0,1,1
+Chryseobacterium gleum,1,0,1
+Chryseobacterium manosquense,0,1,1
+Chryseobacterium nakagawai,1,0,1
+Chryseobacterium sp. 6424,1,0,1
+Citrobacter farmeri,1,0,1
+Nocardia sputorum,1,0,1
+Nocardia terpenica,1,0,1
+Nocardiopsis dassonvillei,1,0,1
+Olsenella sp. GAM18,0,1,1
+Prevotella sp. oral taxon 475,1,0,1
+Prevotella veroralis,0,1,1
+Propionibacterium acidifaciens,1,0,1
+Proteus sp. GOKU,1,0,1
+Proteus vulgaris,1,0,1
+Providencia alcalifaciens,1,0,1
+Parabacteroides goldsteinii,1,0,1
+Parabacteroides johnsonii,0,1,1
+Parolsenella catena,0,1,1
+Parvimonas micra,1,0,1
+Peptoniphilus harei,1,0,1
+Peptoniphilus ivorii,1,0,1
+Phoenicibacter congonensis,0,1,1
+Planococcus glaciei,1,0,1
+Porphyromonas sp. oral taxon 275,0,1,1
+Nocardia farcinica,1,0,1
+Campylobacter sp. CFSAN093226,1,0,1
+Campylobacter sp. CFSAN093227,1,0,1
+Campylobacter sp. CFSAN093238,1,0,1
+Campylobacter sp. CFSAN093241,1,0,1
+Campylobacter sp. CFSAN093246,1,0,1
+Campylobacter sp. CFSAN093256,1,0,1
+Campylobacter sp. CFSAN093259,1,0,1
+Campylobacter sp. CFSAN093260,1,0,1
+Campylobacter ureolyticus,1,0,1
+Candidatus Campylobacter infans,1,0,1
+Candidatus Ornithobacterium hominis,1,0,1
+Brucella suis,1,0,1
+Prevotella fusca,1,0,1
+Prevotella histicola,1,0,1
+Prevotella multiformis,1,0,1
+Prevotella scopos,1,0,1
+Butyrivibrio crossotus,0,1,1
+Caballeronia sp. M1242,1,0,1
+Campylobacter coli,1,0,1
+Bordetella parapertussis,1,0,1
+Providencia sp. 1709051003,1,0,1
+Providencia vermicola,1,0,1
+Pseudescherichia vulneris,0,1,1
+Pseudoclavibacter triregionum,1,0,1
+Pseudomonas juntendi,1,0,1
+Pseudomonas qingdaonensis,1,0,1
+Pseudomonas sp. FDAARGOS_380,1,0,1
+Pseudomonas sp. FDAARGOS_761,0,1,1
+Pseudomonas sp. TUM22785,0,1,1
+Ralstonia pickettii,1,0,1
+Campylobacter showae,1,0,1
+Campylobacter sp. CFSAN093224,1,0,1
+Brucella sp. BO2,1,0,1
+Brucella sp. BO3,1,0,1
+Roseburia intestinalis,0,1,1
+Ruminococcus gauvreauii,0,1,1
+Salmonella sp. SAL-007,1,0,1
+Salmonella sp. SAL-020,1,0,1
+Salmonella sp. SAL-045,1,0,1
+Scandinavium goeteborgense,1,0,1
+Schaalia odontolytica,0,1,1
+Schaalia turicensis,1,0,1
+Selenomonas timonae,0,1,1
+Burkholderia ambifaria,1,0,1
+Burkholderia cepacia,1,0,1
+Burkholderia contaminans,1,0,1
+Burkholderia lata,1,0,1
+Butyricimonas virosa,0,1,1
+Blautia hansenii,0,1,1
+Blautia obeum,0,1,1
+Blautia sp. KLE_1732_HM_1032,0,1,1
+Blautia wexlerae,0,1,1
+Serratia sp. K-M0706,1,0,1
+Solibaculum mannosilyticum,0,1,1
+Sphingobacterium daejeonense,1,0,1
+Sphingobacterium sp. UDSM-2020,1,0,1
+Sporosarcina sp. Marseille-Q4063,0,1,1
+Staphylococcus condimenti,1,0,1
+Rickettsia conorii,1,0,1
+Bordetella trematum,1,0,1
+Borreliella mayonii,1,0,1
+Brucella abortus,1,0,1
+Brucella sp. 2280,1,0,1
+Brucella sp. 6810,1,0,1
+Bacillus velezensis,0,1,1
+Staphylococcus pettenkoferi,1,0,1
+Staphylococcus saccharolyticus,1,0,1
+Staphylococcus warneri,0,1,1
+Stenotrophomonas acidaminiphila,1,0,1
+Streptococcus anginosus,1,0,1
+Serratia sp. K-E0102,1,0,1
+Bacteroides eggerthii,0,1,1
+Bacteroides heparinolyticus,1,0,1
+Bacteroides nordii,0,1,1
+Bacteroides sp. D2,0,1,1
+Bacteroides zoogleoformans,1,0,1
+Anaerococcus mediterraneensis,0,1,1
+Bifidobacteriaceae bacterium,0,1,1
+Bifidobacterium adolescentis,0,1,1
+Bifidobacterium dentium,1,0,1
+Thomasclavelia spiroformis,0,1,1
+Trabulsiella odontotermitis,1,0,1
+Streptococcus gallolyticus,1,0,1
+Streptococcus gwangjuense,1,0,1
+Streptococcus koreensis,1,0,1
+Streptococcus parasuis,1,0,1
+Streptococcus periodonticum,1,0,1
+Anaerostipes hadrus,0,1,1
+Anaerotruncus colihominis,0,1,1
+Arachnia rubra,0,1,1
+Arthrobacter woluwensis,1,0,1
+Atlantibacter hermannii,1,0,1
+Bacillus licheniformis,1,0,1
+Bacillus pacificus,1,0,1
+Bacillus pumilus,0,1,1
+Bacillus sp. FDAARGOS_235,1,0,1
+Treponema medium,1,0,1
+Acinetobacter dispersus,1,0,1
+Acinetobacter gyllenbergii,1,0,1
+Acinetobacter junii,1,0,1
+Acinetobacter radioresistens,0,1,1
+Acinetobacter sp. CS-2,1,0,1
+Acinetobacter variabilis,1,0,1
+Actinomadura madurae,1,0,1
+Actinomyces israelii,1,0,1
+Actinomyces naeslundii,1,0,1
+[Ruminococcus] lactaris,0,1,1
+Streptococcus sp. 1643,1,0,1
+Aeromonas jandaei,1,0,1
+Aggregatibacter sp. 2125159857,1,0,1
+Aggregatibacter sp. oral taxon 513,0,1,1
+Agrococcus sp. Marseille-Q4369,0,1,1
+Treponema sp. OMZ 857,1,0,1
+Trueperella bernardiae,0,1,1
+Ureaplasma parvum,1,0,1
+Veillonella nakazawae,1,0,1
+Veillonella rogosae,1,0,1
+Veillonella sp. S12025-13,1,0,1
+Veillonellaceae bacterium,0,1,1
+Acidaminococcus intestini,0,1,1
+Vibrio navarrensis,1,0,1
+Winkia neuii,1,0,1
+Yersinia canariae,1,0,1
+Yersinia enterocolitica,1,0,1
+Yersinia kristensenii,1,0,1
+[Bacteroides] pectinophilus,0,1,1
+[Eubacterium] siraeum,0,1,1
+[Eubacterium] sulci,1,0,1
