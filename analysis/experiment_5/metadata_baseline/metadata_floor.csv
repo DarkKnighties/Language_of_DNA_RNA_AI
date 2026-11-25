@@ -1,0 +1,4 @@
+scheme,auc,sd
+random genome folds (5-fold x3),0.6798880842659645,0.007592603514583383
+leave-one-phylogroup-out,0.57096225587009,0.0
+leave-one-ST-out,0.6191024797015581,0.0

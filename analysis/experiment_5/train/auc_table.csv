@@ -1,0 +1,5 @@
+model,n_features,phylogroup,random,st
+kmer_k6,2080,0.4421,0.6788,0.6031
+meta+kmer_k6,2086,0.607,0.7269,0.6921
+metadata,6,0.571,0.6799,0.6604
+metadata_no_amb,5,0.5354,0.6462,0.6231
